@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'real-estate-sales-training',
+    title: 'Real Estate Sales Training: Programs, Costs and the Conversations Agents Should Practice',
+    excerpt:
+      'Published prices from $20 a month to $1,500, why 74% of buyers interview one agent, the buyer agreement required since August 2024, the commission question and six role plays.',
+    category: 'Industry Guide',
+    readTime: '12 min read',
+    date: 'November 29, 2026',
+    featured: false,
+  },
+  {
+    slug: 'sales-role-play-rubric',
+    title: 'Sales Role Play Rubric: A Free Template, Levels You Can Hear, and How to Calibrate It',
+    excerpt:
+      'A five-criteria, four-level template, weights from collegiate sales competitions, pass or fail gates, a call to score yourself, and a one-hour calibration session for managers.',
+    category: 'Coaching Guide',
+    readTime: '12 min read',
+    date: 'November 29, 2026',
+    featured: false,
+  },
+  {
     slug: 'insurance-sales-training',
     title: 'Insurance Sales Training: Programs, Costs and How Agents Practice After the License',
     excerpt:

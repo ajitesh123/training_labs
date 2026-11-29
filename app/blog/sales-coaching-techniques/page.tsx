@@ -136,7 +136,7 @@ export default function SalesCoachingTechniquesPage() {
 
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
-        <RelatedReading slugs={['sales-coaching-framework', 'objection-handling-techniques', 'cold-call-practice', 'sales-training-roi']} />
+        <RelatedReading slugs={['sales-role-play-rubric', 'sales-coaching-framework', 'objection-handling-techniques', 'cold-call-practice']} />
       </section>
     </PostShell>
   )

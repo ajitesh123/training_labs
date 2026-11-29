@@ -65,8 +65,8 @@ Check both blog indexes each run; they publish daily.
 | 17 | done 2026-11-27 /blog/sales-onboarding-checklist | Sales Onboarding Checklist: The First 90 Days | sales onboarding checklist | Core sales | Autocomplete |
 | 18 | done 2026-11-28 /blog/insurance-sales-training | Insurance Sales Training: Building Agent Skills After the Classroom | insurance sales training | Insurance | Calls: insurance 3; autocomplete |
 | 19 | done 2026-11-28 /blog/chatgpt-sales-training | Build vs Buy: Can You Run Sales Roleplay on ChatGPT? | chatgpt sales training (row keyword had no autocomplete demand on 28 Nov) | AI roleplay | Calls: in-house build 4, existing tool 10 |
-| 20 | todo | Real Estate Sales Training: Scripts and Practice Plans | real estate sales training | Real estate | Autocomplete |
-| 21 | todo | Sales Role Play Rubric: Templates for Scoring Practice | sales role play rubric | Core coaching | Calls: scoring 12 |
+| 20 | done 2026-11-29 /blog/real-estate-sales-training | Real Estate Sales Training: Scripts and Practice Plans | real estate sales training | Real estate | Autocomplete |
+| 21 | done 2026-11-29 /blog/sales-role-play-rubric | Sales Role Play Rubric: Templates for Scoring Practice | sales role play rubric (no autocomplete on 29 Nov; head term role play rubric has demand) | Core coaching | Calls: scoring 12 |
 | 22 | todo | BPO Training Program: From New Hire to Live Calls | bpo training program | BPO | Autocomplete; India |
 | 23 | todo | Does AI Roleplay Sound Real? Latency and Interruptions Explained | ai voice roleplay | AI roleplay | Calls: voice realism 14 |
 | 24 | todo | How to Have Difficult Conversations With Patients | how to have difficult conversations with patients | Healthcare | Autocomplete |
@@ -108,6 +108,7 @@ Check both blog indexes each run; they publish daily.
 | 60 | todo | Parent Communication Training for School Staff | parent communication training | Education | Autocomplete |
 | 61 | todo | Medicare Agent Training: The 2027 Sales Call Rules, Practiced | medicare agent training | Insurance | CMS CY2027 marketing changes in force 1 Oct 2026 (disclaimer before benefits, no 48-hour SOA wait); autocomplete 28 Nov: medicare agent training, courses, online, medicare broker training |
 | 62 | todo | Insurance Sales Objections: Replies for Life, P&C and Medicare | insurance sales objections | Insurance | Autocomplete 28 Nov: insurance sales objections, overcoming objections in insurance, life insurance sales objections |
+| 63 | todo | Real Estate Listing Presentation: What to Say and How to Practice It | listing presentation | Real estate | Autocomplete 29 Nov: listing presentation, listing presentation script, template, examples, mike ferry; real estate agent role play script; Mike Ferry sells a standalone listing presentation course ($700, Nov 2026) |
 
 ## Key Files
 
