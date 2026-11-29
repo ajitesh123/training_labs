@@ -55,7 +55,7 @@ export function ScoreItFigure() {
       caption="Example excerpt and example weights for a discovery call (opening 10, discovery 35, listening 20, objection 15, next step 20). Each criterion scores its weight times level over 4. The gate fails the attempt whatever the total."
     >
       <div ref={ref} className="grid gap-5 lg:grid-cols-[1fr_1.15fr]">
-        <ul className="space-y-1.5 border-2 border-ink bg-paper p-4">
+        <ul className="space-y-1.5 self-start border-2 border-ink bg-paper p-4">
           {EXCERPT.map((l, i) => (
             <li
               key={l.text}
@@ -74,7 +74,7 @@ export function ScoreItFigure() {
               const ours = OURS[c.key]
               return (
                 <li key={c.key} className="border-2 border-ink bg-sheet p-3">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between">
                     <p className="text-[13.5px] font-semibold text-ink">
                       {c.name} <span className="tl-mono text-[9.5px] font-normal text-ink-2">· {WEIGHTS[c.key]} pts</span>
                     </p>

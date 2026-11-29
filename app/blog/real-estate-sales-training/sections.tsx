@@ -90,8 +90,8 @@ export function AgreementSection() {
       </p>
       <BuyerAgreementFigure />
       <p>
-        The weak version is not illegal by itself, but it skips every part that makes a buyer
-        comfortable signing. The stronger one takes about forty seconds longer. It names the service, says
+        The weak version may come with a perfectly compliant form, but it skips every part that
+        makes a buyer comfortable signing. The stronger one takes about forty seconds longer. It names the service, says
         the fee as a number, explains what happens if a seller offers to pay, and invites the question
         rather than dodging it. That last line is the one new agents find hardest to say out loud, which
         is exactly why it belongs in a role play.

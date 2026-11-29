@@ -77,11 +77,11 @@ const PROGRAMS: Record<Tier, BarItem[]> = {
     { label: 'Buffini 100 Days to Greatness', value: 495, note: 'One-time list price' },
     { label: 'Mike Ferry Listing Presentation course', value: 700, note: '8 sessions' },
     { label: 'Mike Ferry New Agent course', value: 885, note: '3 months' },
-    { label: 'Tom Ferry Pivot group training', value: 1188, note: '$99 a month', highlight: true },
+    { label: 'Tom Ferry Pivot group training', value: 1188, note: '$99 a month' },
   ],
   coaching: [
     { label: 'Tom Ferry Core', value: 8988, note: '24 private sessions a year' },
-    { label: 'Tom Ferry Elite', value: 15588, note: '48 private sessions a year', highlight: true },
+    { label: 'Tom Ferry Elite', value: 15588, note: '48 private sessions a year' },
     { label: 'Sell It PRO Coaching', value: 18000, note: '$1,500 a month' },
   ],
 }
@@ -92,7 +92,7 @@ export function ProgramCostFigure() {
   return (
     <Figure
       title="First-year cost of published real estate training, by what you are buying"
-      caption="Monthly prices are multiplied by 12 at the monthly rate; annual billing is cheaper for some plans. Bars rescale when you switch views, because one year of one-to-one coaching costs more than every course in the first view combined."
+      caption="Monthly plans are counted as 12 monthly payments, except Ninja You, shown at its annual price; annual billing is cheaper for some plans. Fixed-length courses are shown at their full price. Bars rescale when you switch views, because one year of one-to-one coaching costs more than every course in the first view combined."
       source="Vendor pricing pages read November 2026 (Tom Ferry, Sell It, Mike Ferry Organization, Buffini & Company); Ninja You via Jamil Academy (September 2026)."
     >
       <div className="mb-5 flex flex-wrap items-center justify-between gap-3">

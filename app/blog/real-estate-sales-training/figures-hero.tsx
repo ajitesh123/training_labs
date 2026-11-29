@@ -73,7 +73,7 @@ export function BuyerPathHero() {
           Every box is a conversation an agent can rehearse. Since August 17, 2024, step 3 has to happen
           before step 4 for MLS participants working with a buyer.
         </p>
-        <span className="tl-stamp text-stamp-red" style={stampStyle(inView, GATE_AT + 0.4, '-5deg')}>
+        <span className="tl-stamp text-stamp-green" style={stampStyle(inView, GATE_AT + 0.4, '-5deg')}>
           Signed before touring
         </span>
       </div>

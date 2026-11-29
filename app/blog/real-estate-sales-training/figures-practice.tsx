@@ -14,8 +14,8 @@ const WEEKS_PER_QUARTER = 13
 const WEEKS_PER_MONTH = 52 / 12
 const TEAM_SIZE = 10
 
-const DRILLS = ['Buyer agreement', 'Listing appointment', 'Price talk', 'Commission question', 'Sphere call']
-const DRILL_FILL = ['bg-butter', 'bg-sky', 'bg-mint', 'bg-peach', 'bg-sheet']
+const DRILLS = ['Sphere call', 'Buyer agreement', 'Listing appointment', 'Price talk', 'Commission question', 'Offer and counter']
+const DRILL_FILL = ['bg-butter', 'bg-sky', 'bg-mint', 'bg-peach', 'bg-sheet', 'bg-sky-soft']
 
 function monthlyCost(who: Who, minutes: number) {
   const p = plans[who]
@@ -69,7 +69,7 @@ export function PracticePlanFigure() {
               </div>
             ))}
           </div>
-          <p className="tl-mono mt-2 text-[9.5px] text-ink-2">Each block is one role play; colors rotate through {DRILLS.length} drills</p>
+          <p className="tl-mono mt-2 text-[9.5px] text-ink-2">Each block is one role play; colors rotate through the {DRILLS.length} role plays</p>
           <div className="mt-4 grid grid-cols-2 gap-3 border-t-2 border-ink pt-3 text-sm">
             <div>
               <p className="text-xs text-ink-2">Practice minutes a month{who === 'team' ? ', team' : ''}</p>
