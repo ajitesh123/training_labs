@@ -34,7 +34,11 @@ export function SetupSection() {
           <strong>Practice out loud.</strong> Typing lets you edit; a call does not.{' '}
           <ExtLink href={SRC.voice}>OpenAI’s Voice page</ExtLink> lists 3 hours of Live voice in a
           rolling 24 hours on Plus and on Business Standard seats, which is more than any rep will use
-          for practice.
+          for practice. If replies feel slow or it jumps in when you pause, our guide to{' '}
+          <Link href="/blog/voice-ai-latency" className={LINK}>
+            voice AI latency
+          </Link>{' '}
+          explains why and how to test for it.
         </li>
       </ol>
       <p>The brief is what separates useful practice from a friendly chat. Compare the two:</p>
