@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'bpo-training-program',
+    title: 'BPO Training Program: A New-Hire Curriculum From Classroom to Live Calls',
+    excerpt:
+      'Orientation to nesting in 4 to 10 weeks, India’s 450-hour voice standard, a mock call scored on a QA form, nesting exit rules, attrition benchmarks and a batch calculator.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'November 30, 2026',
+    featured: false,
+  },
+  {
+    slug: 'voice-ai-latency',
+    title: 'Voice AI Latency: Why AI Roleplay Feels Real or Robotic, and How to Test It',
+    excerpt:
+      'People reply in about 200 ms; voice agents measured in 2026 took 1.3 to 1.7 s. Claimed vs measured latency, speech-to-speech vs cascaded, pauses, interruptions and a 10-minute test.',
+    category: 'Buyer’s Guide',
+    readTime: '12 min read',
+    date: 'November 30, 2026',
+    featured: false,
+  },
+  {
     slug: 'real-estate-sales-training',
     title: 'Real Estate Sales Training: Programs, Costs and the Conversations Agents Should Practice',
     excerpt:

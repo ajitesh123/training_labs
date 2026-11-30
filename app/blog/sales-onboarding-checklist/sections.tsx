@@ -150,6 +150,14 @@ export function RoleSection() {
           ['Day-90 gate', 'AEs accept the quality of booked meetings', 'Forecast stages hold under review'],
         ]}
       />
+      <p>
+        Onboarding agents for a contact center or outsourced voice process instead? The same gates
+        apply, with client certification and nesting in place of the first deal; our{' '}
+        <Link href="/blog/bpo-training-program" className={LINK}>
+          BPO training program guide
+        </Link>{' '}
+        covers both.
+      </p>
     </Section>
   )
 }
