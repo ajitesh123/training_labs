@@ -79,7 +79,7 @@ export function GapHero() {
                   </div>
                   {l.stamp && (
                     <span
-                      className="absolute top-1/2 z-20 -translate-x-1/2 -translate-y-1/2"
+                      className="absolute top-1/2 z-20 hidden -translate-x-1/2 -translate-y-1/2 sm:block"
                       style={{ left: l.gap > 2 ? at(SAY + l.gap * 0.8) : at(SAY + l.gap + REPLY + 1.7) }}
                     >
                       <span
