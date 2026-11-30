@@ -20,7 +20,7 @@ const SAY = 2.2
 const REPLY = 1.6
 const AXIS = 8.4
 const at = (s: number) => `${(s / AXIS) * 100}%`
-const LANE_STEP = 0.9
+const LANE_STEP = 0.7
 
 export function GapHero() {
   const { ref, inView } = useInView<HTMLDivElement>(0.2)
@@ -72,7 +72,7 @@ export function GapHero() {
                       left: at(SAY + l.gap),
                       width: at(REPLY),
                       transform: inView ? 'scaleX(1)' : 'scaleX(0)',
-                      transitionDelay: `${t0 + 0.7 + l.gap * 0.25}s`,
+                      transitionDelay: `${t0 + 0.6 + l.gap * 0.15}s`,
                     }}
                   >
                     <span className="tl-mono absolute left-1.5 top-1/2 -translate-y-1/2 text-[9px] text-ink">Reply</span>
@@ -80,11 +80,11 @@ export function GapHero() {
                   {l.stamp && (
                     <span
                       className="absolute top-1/2 z-20 -translate-x-1/2 -translate-y-1/2"
-                      style={{ left: l.gap > 2 ? at(SAY + l.gap * 0.68) : at(SAY + l.gap + REPLY + 0.9) }}
+                      style={{ left: l.gap > 2 ? at(SAY + l.gap * 0.8) : at(SAY + l.gap + REPLY + 1.7) }}
                     >
                       <span
                         className={`tl-stamp text-[9px] sm:text-[10px] ${l.stamp.good ? 'text-stamp-green' : 'text-stamp-red'}`}
-                        style={stampStyle(inView, t0 + 1.6 + l.gap * 0.25, l.stamp.good ? '-4deg' : '5deg')}
+                        style={stampStyle(inView, t0 + 1.4 + l.gap * 0.15, l.stamp.good ? '-4deg' : '5deg')}
                       >
                         {l.stamp.text}
                       </span>

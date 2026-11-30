@@ -4,7 +4,9 @@ import { useState } from 'react'
 import { CountUp, Figure, Segmented, SliderField, useInView } from '@/components/blog/figures'
 import { stampStyle, useReplay } from './fx'
 
-type Block = { from: number; to: number; text: string }
+// `tag` labels the block on the lane; `text` is the full line for the transcript.
+type Block = { from: number; to: number; tag: string; text: string }
+type Said = Block & { who: string }
 
 const pos = (s: number, axis: number) => `${(s / axis) * 100}%`
 
@@ -32,7 +34,7 @@ function Lane({ who, blocks, axis, fill, on, overlaps = [] }: {
               transitionDelay: on ? `${0.15 + b.from * 0.28}s` : '0s',
             }}
           >
-            <span className="absolute inset-0 truncate px-1 pt-[7px] text-[10px] leading-none text-ink">{b.text}</span>
+            <span className="tl-mono absolute inset-0 hidden truncate px-1 pt-[9px] text-[9px] leading-none text-ink sm:block">{b.tag}</span>
           </div>
         ))}
         {overlaps.map((o) => (
@@ -61,18 +63,38 @@ function Ticks({ axis, step }: { axis: number; step: number }) {
   )
 }
 
+/** The lines on the lanes, in time order, so they stay readable on small screens. */
+function Transcript({ lines, on }: { lines: Said[]; on: boolean }) {
+  const sorted = [...lines].sort((a, b) => a.from - b.from)
+  return (
+    <ol className="mt-3 space-y-1 border-t-2 border-dashed border-ink/30 pt-3">
+      {sorted.map((l, i) => (
+        <li
+          key={`${l.who}-${l.from}`}
+          className={`grid grid-cols-[2.75rem_2.25rem_1fr] gap-1.5 text-[12.5px] leading-snug ${on ? 'blog-fade-up' : 'opacity-0'}`}
+          style={{ animationDelay: `${0.2 + i * 0.25}s` }}
+        >
+          <span className="tl-mono pt-0.5 text-[9.5px] text-ink-2">{l.from.toFixed(1)} s</span>
+          <span className="tl-mono pt-0.5 text-[9.5px] font-semibold text-ink">{l.who}</span>
+          <span className="text-ink">“{l.text}”</span>
+        </li>
+      ))}
+    </ol>
+  )
+}
+
 // ------------------------------------------------------------------------------
 // the end-of-turn wait: cut-offs vs dead air
 // ------------------------------------------------------------------------------
-const SAY_A: Block = { from: 0, to: 1.6, text: 'We could do fifteen seats…' }
-const SAY_B: Block = { from: 2.5, to: 4.6, text: '…if you match last year’s price.' }
+const SAY_A: Block = { from: 0, to: 1.6, tag: 'Part 1', text: 'We could do fifteen seats…' }
+const SAY_B: Block = { from: 2.5, to: 4.6, tag: 'Part 2', text: '…if you match last year’s price.' }
 const PAUSE = SAY_B.from - SAY_A.to
 const REPLY = 1.7
 const T_AXIS = 7
 const MARKS = [
-  { ms: 400, label: 'Vapi default' },
-  { ms: 600, label: 'Twilio minimum' },
-  { ms: 1000, label: 'Retell default' },
+  { ms: 400, label: 'Vapi default', row: 0 },
+  { ms: 600, label: 'Twilio minimum', row: 1 },
+  { ms: 1000, label: 'Retell default', row: 0 },
 ]
 
 export function EndpointFigure() {
@@ -81,8 +103,8 @@ export function EndpointFigure() {
   const live = useReplay(inView, String(wait > PAUSE * 1000))
   const cut = wait < PAUSE * 1000
   const start = cut ? SAY_A.to + wait / 1000 : SAY_B.to + wait / 1000
-  const ai: Block = { from: start, to: Math.min(start + REPLY, T_AXIS), text: cut ? 'So fifteen seats, great…' : 'I can match it if…' }
-  const overlap = cut ? [{ from: start, to: Math.min(SAY_B.to, ai.to), text: '' }] : []
+  const ai: Block = { from: start, to: Math.min(start + REPLY, T_AXIS), tag: 'Reply', text: cut ? 'So fifteen seats, great…' : 'I can match it if you sign this month.' }
+  const overlap = cut ? [{ from: start, to: Math.min(SAY_B.to, ai.to), tag: '', text: '' }] : []
 
   return (
     <Figure
@@ -105,8 +127,8 @@ export function EndpointFigure() {
             {MARKS.map((m) => (
               <span
                 key={m.label}
-                className="tl-mono absolute top-0 -translate-x-1/2 border-l-2 border-ink pl-1 text-[8.5px] leading-tight text-ink-2"
-                style={{ left: `${((m.ms - 200) / 1800) * 100}%` }}
+                className="tl-mono absolute whitespace-nowrap border-l-2 border-ink pl-1 text-[8.5px] leading-tight text-ink-2"
+                style={{ left: `${((m.ms - 200) / 1800) * 100}%`, top: m.row ? '14px' : '0' }}
               >
                 {m.label}
               </span>
@@ -118,6 +140,15 @@ export function EndpointFigure() {
           <Lane key={String(cut)} who="AI" blocks={[ai]} axis={T_AXIS} fill="bg-peach" on={live} overlaps={overlap} />
           <Ticks axis={T_AXIS} step={1} />
         </div>
+        <Transcript
+          key={`t-${cut}`}
+          on={live}
+          lines={[
+            { ...SAY_A, who: 'You' },
+            { ...SAY_B, who: 'You' },
+            { ...ai, who: 'AI' },
+          ]}
+        />
         <div className="mt-5 grid items-center gap-3 sm:grid-cols-[1fr_1fr_auto]">
           <div className="border-2 border-ink bg-paper px-3 py-2">
             <p className="tl-mono text-[9.5px] text-ink-2">Cut off mid-thought?</p>
@@ -127,7 +158,7 @@ export function EndpointFigure() {
             <p className="tl-mono text-[9.5px] text-ink-2">Silence added to every finished turn</p>
             <CountUp value={wait} start={inView} format={(n) => `${Math.round(n)} ms`} className="font-mono text-lg font-bold text-ink" />
           </div>
-          <span key={String(cut)} className={`tl-stamp ${cut ? 'text-stamp-red' : 'text-stamp-green'}`} style={stampStyle(live, 0.9, cut ? '5deg' : '-4deg')}>
+          <span key={String(cut)} className={`tl-stamp justify-self-start ${cut ? 'text-stamp-red' : 'text-stamp-green'}`} style={stampStyle(live, 0.9, cut ? '5deg' : '-4deg')}>
             {cut ? 'Cut you off' : 'Waited for you'}
           </span>
         </div>
@@ -142,20 +173,20 @@ export function EndpointFigure() {
 type Mode = 'none' | 'jumpy' | 'good'
 
 const YOU: Block[] = [
-  { from: 1.5, to: 2.0, text: 'mm-hm' },
-  { from: 3.2, to: 4.8, text: 'Sorry, I asked about monthly billing.' },
+  { from: 1.4, to: 2.1, tag: 'mm-hm', text: 'Mm-hm.' },
+  { from: 3.2, to: 4.8, tag: 'Question', text: 'Sorry, I asked about monthly billing.' },
 ]
 
 const AI: Record<Mode, Block[]> = {
-  none: [{ from: 0, to: 6.4, text: 'Our standard contract is twelve months, billed annually, and it includes onboarding and…' }],
+  none: [{ from: 0, to: 6.4, tag: 'Pitch', text: 'Our standard contract is twelve months, billed annually, and it includes onboarding and…' }],
   jumpy: [
-    { from: 0, to: 1.7, text: 'Our standard contract is…' },
-    { from: 2.4, to: 3.4, text: 'As I was saying…' },
-    { from: 5.3, to: 7.3, text: 'Monthly billing is available.' },
+    { from: 0, to: 1.6, tag: 'Pitch', text: 'Our standard contract is…' },
+    { from: 2.4, to: 3.4, tag: 'Restart', text: 'Sorry, as I was saying…' },
+    { from: 5.3, to: 7.3, tag: 'Answer', text: 'Yes, monthly billing is available.' },
   ],
   good: [
-    { from: 0, to: 3.6, text: 'Our standard contract is twelve months, billed…' },
-    { from: 5.3, to: 7.3, text: 'Monthly billing is available.' },
+    { from: 0, to: 3.6, tag: 'Pitch', text: 'Our standard contract is twelve months, billed…' },
+    { from: 5.3, to: 7.3, tag: 'Answer', text: 'Yes, monthly billing is available.' },
   ],
 }
 
@@ -170,7 +201,7 @@ function overlapsOf(a: Block[], b: Block[]): Block[] {
     b.flatMap((y) => {
       const from = Math.max(x.from, y.from)
       const to = Math.min(x.to, y.to)
-      return to > from ? [{ from, to, text: '' }] : []
+      return to > from ? [{ from, to, tag: '', text: '' }] : []
     })
   )
 }
@@ -205,6 +236,7 @@ export function InterruptionFigure() {
           <Lane who="You" blocks={YOU} axis={8} fill="bg-sky" on={inView} />
           <Ticks axis={8} step={2} />
         </div>
+        <Transcript key={`t-${mode}`} on={live} lines={[...AI[mode].map((b) => ({ ...b, who: 'AI' })), ...YOU.map((b) => ({ ...b, who: 'You' }))]} />
         <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
           <p className="max-w-md text-[13.5px] leading-snug text-ink-2">{v.note}</p>
           <span key={mode} className={`tl-stamp ${v.good ? 'text-stamp-green' : 'text-stamp-red'}`} style={stampStyle(live, 1.4, v.good ? '-4deg' : '5deg')}>
