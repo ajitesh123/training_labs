@@ -126,7 +126,7 @@ export default function SalesOnboardingChecklistPage() {
 
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
-        <RelatedReading slugs={['sales-training-roi', 'sales-coaching-framework', 'cold-call-practice', 'objection-handling-techniques']} />
+        <RelatedReading slugs={['sales-training-topics', 'sales-coaching-framework', 'cold-call-practice', 'objection-handling-techniques']} />
       </section>
     </PostShell>
   )

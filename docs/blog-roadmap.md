@@ -69,8 +69,8 @@ Check both blog indexes each run; they publish daily.
 | 21 | done 2026-11-29 /blog/sales-role-play-rubric | Sales Role Play Rubric: Templates for Scoring Practice | sales role play rubric (no autocomplete on 29 Nov; head term role play rubric has demand) | Core coaching | Calls: scoring 12 |
 | 22 | done 2026-11-30 /blog/bpo-training-program | BPO Training Program: From New Hire to Live Calls | bpo training program | BPO | Autocomplete; India |
 | 23 | done 2026-11-30 /blog/voice-ai-latency | Does AI Roleplay Sound Real? Latency and Interruptions Explained | voice ai latency (row keyword ai voice roleplay is consumer character-app intent on 30 Nov) | AI roleplay | Calls: voice realism 14; autocomplete 30 Nov: voice ai latency, voice ai delay, voice ai low latency |
-| 24 | todo | How to Have Difficult Conversations With Patients | how to have difficult conversations with patients | Healthcare | Autocomplete |
-| 25 | todo | Sales Training Topics: 40 Ideas by Role | sales training topics | Core sales | Autocomplete |
+| 24 | done 2026-12-01 /blog/difficult-conversations-with-patients | How to Have Difficult Conversations With Patients | how to have difficult conversations with patients | Healthcare | Autocomplete |
+| 25 | done 2026-12-01 /blog/sales-training-topics | Sales Training Topics: 40 Ideas by Role | sales training topics | Core sales | Autocomplete |
 | 26 | todo | Hospitality Training for Hotel Staff: Front Desk Role Plays | hospitality training for hotel staff | Hospitality | Autocomplete; calls: hospitality 1 |
 | 27 | todo | Sandler Sales Training Cost: What We Know | sandler sales training cost | Pricing | Autocomplete |
 | 28 | todo | Mock Interviews for College Students: A Placement Cell Playbook | mock interviews for college students | Education | Calls: business schools 7 |
@@ -110,6 +110,8 @@ Check both blog indexes each run; they publish daily.
 | 62 | todo | Insurance Sales Objections: Replies for Life, P&C and Medicare | insurance sales objections | Insurance | Autocomplete 28 Nov: insurance sales objections, overcoming objections in insurance, life insurance sales objections |
 | 63 | todo | Real Estate Listing Presentation: What to Say and How to Practice It | listing presentation | Real estate | Autocomplete 29 Nov: listing presentation, listing presentation script, template, examples, mike ferry; real estate agent role play script; Mike Ferry sells a standalone listing presentation course ($700, Nov 2026) |
 | 64 | todo | BPO Nesting: How to Run It and When Agents Exit | nesting in bpo | BPO | Autocomplete 30 Nov: nesting in bpo, nesting period in bpo, what is nesting in call center; top results (PITON-Global, Reliasourcing) define nesting but give no exit rules or scoring |
+| 65 | todo | Breaking Bad News to Families on the Phone | how to deliver bad news over the phone | Healthcare | Autocomplete 1 Dec: how to deliver bad news over the phone, do doctors deliver bad news over the phone, breaking bad news over the phone nhs, how to have difficult conversations with patients families; top results for the patient keyword (GPonline, Avant, AAFP) cover in-person visits only |
+| 66 | todo | Sales Training Ideas for Meetings: 30-Minute Drills | sales training ideas for meeting | Core sales | Autocomplete 1 Dec: sales training ideas for meeting, sales training ideas games, sales training activities; top lists (RAIN, Mindtickle, Scribe) give topics but no session format |
 
 ## Key Files
 

@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'difficult-conversations-with-patients',
+    title: 'How to Have Difficult Conversations With Patients: Six Conversations and the First Words for Each',
+    excerpt:
+      'Serious news, anger, refusals, requests, a dosing error and goals of care: the first move for each, why one visit in six feels difficult, CANDOR’s 60-minute rule and how to practice.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 1, 2026',
+    featured: false,
+  },
+  {
+    slug: 'sales-training-topics',
+    title: 'Sales Training Topics: 40 Ideas by Role, and Which Ones Need Practice',
+    excerpt:
+      '40 topics for new reps, SDRs, AEs, account managers and managers, tagged know, do or review, the skill gaps leaders name in 2026, a symptom picker and a 12-week meeting plan.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 1, 2026',
+    featured: false,
+  },
+  {
     slug: 'bpo-training-program',
     title: 'BPO Training Program: A New-Hire Curriculum From Classroom to Live Calls',
     excerpt:
