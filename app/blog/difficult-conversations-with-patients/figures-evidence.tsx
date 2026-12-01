@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { CountUp, Figure, Segmented, useInView } from '@/components/blog/figures'
-import { stampStyle, useReplay } from './fx'
+import { useReplay } from './fx'
 
 // ------------------------------------------------------------------------------
 // disclosure clock: CANDOR timing and the checklist for the first talk
@@ -65,14 +65,15 @@ export function DisclosureClock() {
           <ul className="grid gap-2 sm:grid-cols-2">
             {CHECKLIST.map((c, i) => (
               <li key={c} className="flex items-center gap-2.5 text-[13.5px] text-ink">
-                <span className="relative h-5 w-5 shrink-0 border-2 border-ink bg-sheet">
+                <span className="relative h-5 w-5 shrink-0 overflow-hidden border-2 border-ink bg-sheet" aria-hidden>
                   <span
-                    className="tl-stamp absolute -left-1 -top-2 border-0 bg-transparent p-0 text-[15px] text-stamp-green outline-0"
-                    style={stampStyle(inView, 1.8 + i * 0.25, '-8deg')}
-                    aria-hidden
-                  >
-                    ✓
-                  </span>
+                    className="absolute inset-0 origin-bottom-left bg-mint transition-transform duration-300 ease-out motion-reduce:transition-none"
+                    style={{ transform: inView ? 'scale(1)' : 'scale(0)', transitionDelay: `${1.8 + i * 0.25}s` }}
+                  />
+                  <span
+                    className="absolute left-[4px] top-0 h-[11px] w-[6px] rotate-45 border-b-2 border-r-2 border-ink transition-opacity duration-200 motion-reduce:transition-none"
+                    style={{ opacity: inView ? 1 : 0, transitionDelay: `${1.95 + i * 0.25}s` }}
+                  />
                 </span>
                 {c}
               </li>

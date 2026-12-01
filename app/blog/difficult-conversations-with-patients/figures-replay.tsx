@@ -39,7 +39,9 @@ export function AngryPatientReplay() {
   const step = useStepper(inView, turns.length, TICK_MS, `${path}-${run}`)
   const shown = turns.slice(0, step)
   const heat = shown.length ? shown[shown.length - 1].heat : 0
+  const prev = shown.length > 1 ? shown[shown.length - 2].heat : heat
   const hot = heat >= 70
+  const trend = step === 0 ? '...' : heat > prev ? 'Rising' : heat < prev ? 'Cooling' : 'Tense'
 
   return (
     <Figure
@@ -108,8 +110,12 @@ export function AngryPatientReplay() {
                 style={{ height: `${heat}%` }}
               />
             </div>
-            <p className={`tl-mono text-[10px] font-bold sm:text-center ${hot ? 'text-stamp-red' : 'text-stamp-green'}`}>
-              {step === 0 ? '...' : hot ? 'Rising' : 'Cooling'}
+            <p
+              className={`tl-mono text-[10px] font-bold sm:text-center ${
+                trend === 'Rising' ? 'text-stamp-red' : trend === 'Cooling' ? 'text-stamp-green' : 'text-ink-2'
+              }`}
+            >
+              {trend}
             </p>
           </div>
         </div>

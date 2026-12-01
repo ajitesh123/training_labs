@@ -34,7 +34,8 @@ export function TopicBoardHero() {
         {ROLES.map((r) => (
           <div key={r.id} className="min-w-0">
             <p className="tl-mono mb-2 truncate border-b-2 border-ink pb-1 text-[9px] font-semibold text-ink sm:text-[10.5px]">
-              {r.label}
+              <span className="sm:hidden">{r.id === 'am' ? 'AMs' : r.label}</span>
+              <span className="hidden sm:inline">{r.label}</span>
             </p>
             <ol className="space-y-1 sm:space-y-1.5">
               {TOPICS.filter((t) => t.role === r.id).map((t) => {

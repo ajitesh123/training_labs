@@ -168,7 +168,7 @@ export function FirstMovePicker() {
     <Figure
       title="Pick a conversation: the opening that shuts it down, and the one that opens it"
       caption="Example lines written for this post to show each move. The moves themselves come from the guides named under each card."
-      source={`Basis for this card: ${m.basis}.`}
+      source={`${m.basis}.`}
     >
       <div ref={ref}>
         <Segmented<Kind> label="Conversation type" value={kind} onChange={setKind} options={OPTIONS} />
@@ -200,7 +200,7 @@ export function FirstMovePicker() {
                   className={`flex gap-2 text-[13px] leading-snug text-ink ${live ? 'blog-fade-up' : 'opacity-0'}`}
                   style={{ animationDelay: `${0.9 + i * 0.25}s` }}
                 >
-                  <span className="tl-mono shrink-0 border-2 border-ink bg-mint px-1 text-[10px] font-bold leading-4">{i + 1}</span>
+                  <span className="tl-mono shrink-0 self-start border-2 border-ink bg-mint px-1 text-[10px] font-bold leading-4">{i + 1}</span>
                   {t}
                 </li>
               ))}

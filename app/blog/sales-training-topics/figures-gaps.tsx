@@ -63,7 +63,7 @@ export function ProofLadder() {
   return (
     <Figure
       title="Same topic, three levels of proof: talking about price"
-      caption="Our framing, not a study. Each step proves more than the one below it, and each needs the one below it first. Most topics stop at the first step because it is the cheapest to deliver."
+      caption="Our framing, not a study. Each step proves more than the one before it, and each needs the one before it first. Most topics stop at the first step because it is the cheapest to deliver."
     >
       <div ref={ref} className="flex h-64 items-end gap-2 border-b-2 border-ink sm:h-72 sm:gap-4">
         {RUNGS.map((r, i) => (
@@ -89,7 +89,7 @@ export function ProofLadder() {
               className={`tl-stamp px-1.5 py-0.5 text-[9px] ${i === 0 ? 'text-stamp-red' : 'text-stamp-green'}`}
               style={stampStyle(inView, 1.4 + i * 0.3, i === 0 ? '4deg' : '-4deg')}
             >
-              {i === 0 ? 'Not enough alone' : i === 1 ? 'Builds the habit' : 'Proves it stuck'}
+              {i === 0 ? 'Not enough' : i === 1 ? 'Builds habit' : 'Proves it'}
             </span>
           </div>
         ))}
