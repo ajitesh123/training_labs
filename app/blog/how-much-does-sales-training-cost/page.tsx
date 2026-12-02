@@ -113,7 +113,15 @@ export default function SalesTrainingCostPage() {
           and each local training center sets its own price. You will often see a $65,000 figure
           next to Sandler in search results. As{' '}
           <ExtLink href={SRC.kayvon}>Kayvon Kay points out</ExtLink>, that is the fee to buy a
-          Sandler franchise, not the cost of training your team. <strong>Challenger</strong>,{' '}
+          Sandler franchise, not the cost of training your team. Local Sandler offices do list seat
+          prices on event pages, and our{' '}
+          <Link
+            href="/blog/sandler-sales-training-cost"
+            className="text-signal underline decoration-signal/40 underline-offset-2 hover:decoration-signal"
+          >
+            Sandler sales training cost guide
+          </Link>{' '}
+          collects them. <strong>Challenger</strong>,{' '}
           <strong>Korn Ferry</strong> and <strong>RAIN Group</strong> also quote per engagement,
           and{' '}
           <ExtLink href={SRC.coldOpen}>Cold Open found in July 2026</ExtLink> that every path on
