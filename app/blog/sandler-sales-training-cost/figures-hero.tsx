@@ -67,14 +67,16 @@ export function SandlerPriceBoardHero() {
             </div>
           ))}
         </div>
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-          <span
-            className="tl-stamp bg-sheet px-3 py-2 text-[13px] text-stamp-red sm:text-[16px]"
-            style={stampStyle(inView, stampAt, '-8deg')}
-          >
+        <div className="pointer-events-none absolute inset-0 hidden items-center justify-center sm:flex">
+          <span className="tl-stamp bg-sheet px-3 py-2 text-[16px] text-stamp-red" style={stampStyle(inView, stampAt, '-8deg')}>
             No national price list
           </span>
         </div>
+      </div>
+      <div className="mt-4 flex justify-center sm:hidden">
+        <span className="tl-stamp bg-sheet px-3 py-2 text-[13px] text-stamp-red" style={stampStyle(inView, stampAt, '-5deg')}>
+          No national price list
+        </span>
       </div>
 
       <div className="mt-7">

@@ -41,12 +41,12 @@ export function FrontDeskShiftHero() {
           return (
             <li
               key={m.time}
-              className={`grid grid-cols-[62px_1fr] items-center gap-x-3 gap-y-1.5 border-b-2 border-ink px-3 py-2.5 last:border-b-0 sm:grid-cols-[76px_1fr_auto] ${
+              className={`grid grid-cols-[74px_1fr] items-center gap-x-3 gap-y-1.5 border-b-2 border-ink px-3 py-2.5 last:border-b-0 sm:grid-cols-[76px_1fr_auto] ${
                 m.hard ? 'bg-sheet' : ''
               }`}
             >
               <span
-                className={`tl-mono border-2 border-ink px-1.5 py-1 text-center text-[10px] font-semibold text-ink ${m.fill} ${
+                className={`tl-mono whitespace-nowrap border-2 border-ink px-1 py-1 text-center text-[10px] font-semibold text-ink ${m.fill} ${
                   inView ? 'blog-fade-up' : 'opacity-0'
                 }`}
                 style={{ animationDelay: `${at}s` }}

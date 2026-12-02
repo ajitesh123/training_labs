@@ -104,7 +104,8 @@ export function SeatReceiptFigure() {
   const live = useReplay(inView, id)
   const lineAt = (i: number) => 0.15 + i * 0.35
   const doneAt = lineAt(seat.includes.length) + 0.2
-  const coaching = seat.followOnHours > 0
+  const spaced = seat.followOnHours > 0 || seat.id === 'foundations'
+  const stampText = seat.followOnHours > 0 ? 'Follow-ons included' : spaced ? 'Spaced weekly' : 'No follow-ons listed'
 
   return (
     <Figure
@@ -129,7 +130,7 @@ export function SeatReceiptFigure() {
           <ul className="min-h-[210px] space-y-2 px-4 py-3">
             {seat.includes.map((line, i) => (
               <li key={`${id}-${line}`} className="flex items-start gap-2.5 text-[14px] leading-snug text-ink" style={printStyle(live, lineAt(i))}>
-                <span className="tl-mono mt-0.5 text-[10px] font-bold text-stamp-green">✓</span>
+                <span className="mt-px font-mono text-[13px] font-bold leading-none text-stamp-green">✓</span>
                 {line}
               </li>
             ))}
@@ -143,10 +144,10 @@ export function SeatReceiptFigure() {
             </div>
             <span
               key={`stamp-${id}`}
-              className={`tl-stamp px-2 py-1 text-[10px] ${coaching ? 'text-stamp-green' : 'text-stamp-red'}`}
-              style={stampStyle(live, doneAt, coaching ? '-5deg' : '5deg')}
+              className={`tl-stamp px-2 py-1 text-[10px] ${spaced ? 'text-stamp-green' : 'text-stamp-red'}`}
+              style={stampStyle(live, doneAt, spaced ? '-5deg' : '5deg')}
             >
-              {coaching ? 'Follow-ons included' : 'No follow-ons listed'}
+              {stampText}
             </span>
           </div>
         </div>

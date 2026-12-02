@@ -91,15 +91,15 @@ export function WalkTheGuestReplay() {
             ))}
           </ol>
 
-          <div className="border-2 border-ink bg-sheet p-3">
+          <div className="order-first border-2 border-ink bg-sheet p-3 sm:order-none">
             <p className="tl-mono mb-2.5 text-[10.5px] font-semibold text-ink">Walk checklist</p>
-            <ul className="space-y-1.5">
+            <ul className="flex flex-wrap gap-1.5 sm:block sm:space-y-1.5">
               {CHECKS.map((c) => {
                 const on = hit.has(c)
                 return (
                   <li
                     key={c}
-                    className={`flex items-center justify-between gap-2 border-2 border-ink px-2 py-1 text-[12.5px] transition-colors duration-500 ${
+                    className={`flex items-center justify-between gap-2 border-2 border-ink px-2 py-1 text-[12px] sm:text-[12.5px] transition-colors duration-500 ${
                       on ? 'bg-mint text-ink' : 'bg-paper text-ink-2'
                     }`}
                   >
@@ -109,14 +109,14 @@ export function WalkTheGuestReplay() {
                 )
               })}
             </ul>
-            <p className="mt-3 font-mono text-2xl font-bold text-ink">
+            <p className="mt-2 inline-block font-mono text-2xl font-bold text-ink sm:mt-3 sm:block">
               {hit.size}
               <span className="text-sm text-ink-2"> / 5</span>
             </p>
             {done && (
               <span
                 key={`end-${path}-${run}`}
-                className={`tl-stamp mt-2 px-2 py-1 text-[10px] ${path === 'prepared' ? 'text-stamp-green' : 'text-stamp-red'}`}
+                className={`tl-stamp ml-3 mt-2 px-2 py-1 text-[10px] sm:ml-0 ${path === 'prepared' ? 'text-stamp-green' : 'text-stamp-red'}`}
                 style={stampStyle(true, 0.2, path === 'prepared' ? '-5deg' : '5deg')}
               >
                 {path === 'prepared' ? 'Guest comes back' : 'One-star review'}
