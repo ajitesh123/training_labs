@@ -94,7 +94,7 @@ export default function BpoTrainingProgramPage() {
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
         <RelatedReading
-          slugs={['sales-onboarding-checklist', 'sales-role-play-rubric', 'cold-call-practice', 'ai-roleplay-pricing']}
+          slugs={['sales-onboarding-checklist', 'sales-role-play-rubric', 'cold-call-practice', 'hospitality-training-for-hotel-staff']}
         />
       </section>
     </PostShell>

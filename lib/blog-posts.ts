@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'sandler-sales-training-cost',
+    title: 'Sandler Sales Training Cost in 2026: Every Public Price We Could Find, and What Each Seat Includes',
+    excerpt:
+      'No national price list, but 2026 listings put a two-day boot camp at $1,950 to $2,999. Every public price, what each seat includes, reinforcement costs and a year-one calculator.',
+    category: 'Pricing Guide',
+    readTime: '12 min read',
+    date: 'December 2, 2026',
+    featured: false,
+  },
+  {
+    slug: 'hospitality-training-for-hotel-staff',
+    title: 'Hospitality Training for Hotel Staff: The Guest Conversations to Role-Play, and What Courses Cost',
+    excerpt:
+      'Front desk conversations to role-play by role, course prices from $14.99 to $80.50, 4.2% monthly quits, the Cornell supervisor study and a script for walking a guest.',
+    category: 'Industry Guide',
+    readTime: '12 min read',
+    date: 'December 2, 2026',
+    featured: false,
+  },
+  {
     slug: 'difficult-conversations-with-patients',
     title: 'How to Have Difficult Conversations With Patients: Six Conversations and the First Words for Each',
     excerpt:
