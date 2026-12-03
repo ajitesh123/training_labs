@@ -14,7 +14,7 @@ const easeOutCubic = (t: number) => 1 - Math.pow(1 - t, 3)
 
 // Named formats are serializable, so server-rendered pages can pass them to
 // client figures (a function prop cannot cross that boundary).
-export type NumberFormat = 'int' | 'usd' | 'usd2' | 'pct'
+export type NumberFormat = 'int' | 'usd' | 'usd2' | 'pct' | 'pct1'
 
 export function formatNumber(n: number, fmt: NumberFormat): string {
   switch (fmt) {
@@ -24,6 +24,8 @@ export function formatNumber(n: number, fmt: NumberFormat): string {
       return `$${n.toFixed(2)}`
     case 'pct':
       return `${Math.round(n)}%`
+    case 'pct1':
+      return `${n.toFixed(1)}%`
     case 'int':
       return Math.round(n).toLocaleString('en-US')
   }

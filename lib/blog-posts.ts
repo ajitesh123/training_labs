@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'objection-handling-script',
+    title: 'Objection Handling Script: Word-for-Word Replies to “Not Interested” and Five Other Brush-Offs',
+    excerpt:
+      'Scripts for six cold call brush-offs, each with the reply when the buyer opens up and when they say no again, a fill-in template, the stop rule and a practice scorecard.',
+    category: 'Skills Guide',
+    readTime: '11 min read',
+    date: 'December 3, 2026',
+    featured: false,
+  },
+  {
+    slug: 'mock-interviews-for-college-students',
+    title: 'Mock Interviews for College Students: A Career Center Playbook With Questions, a Rubric and the Capacity Math',
+    excerpt:
+      'Only 17.3% of students use mock interview prep. A 45-minute format with a retry, questions by year, an anchored rubric, the 1,889-to-one capacity math and a semester plan.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 3, 2026',
+    featured: false,
+  },
+  {
     slug: 'sandler-sales-training-cost',
     title: 'Sandler Sales Training Cost in 2026: Every Public Price We Could Find, and What Each Seat Includes',
     excerpt:

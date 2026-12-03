@@ -291,7 +291,7 @@ export default function SalesRolePlayInterviewPage() {
 
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
-        <RelatedReading slugs={['objection-handling-techniques', 'best-ai-sales-training-tools-2026', 'how-much-does-sales-training-cost', 'ai-roleplay-pricing']} />
+        <RelatedReading slugs={['objection-handling-techniques', 'mock-interviews-for-college-students', 'best-ai-sales-training-tools-2026', 'how-much-does-sales-training-cost']} />
       </section>
     </PostShell>
   )
