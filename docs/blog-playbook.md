@@ -56,7 +56,7 @@ Length: 1,800 to 2,800 words.
 | --- | --- |
 | `Figure` | Ink-bordered sheet: mono title says what to look at; caption says what is example vs data; source line |
 | `useInView` | Start motion when scrolled into view; reduced-motion users get the final state |
-| `AnimatedBars` | Benchmarks and comparisons; server-safe (named `format`: `usd`, `usd2`, `int`, `pct`) |
+| `AnimatedBars` | Benchmarks and comparisons; server-safe (named `format`: `usd`, `usd2`, `int`, `pct`, `pct1`) |
 | `StackedBar` | Cost or time broken into parts; pass `scaleMax` to compare two bars honestly |
 | `CountUp` | Numbers that count to their value and animate between slider results |
 | `Segmented`, `SliderField` | Toggles and inputs for interactive figures and calculators |

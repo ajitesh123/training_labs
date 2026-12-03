@@ -91,7 +91,7 @@ export const SCRIPTS: Script[] = [
     objection: 'We don’t have budget for this.',
     meaning: 'No money yet, or no reason to find it yet.',
     agree: 'That’s fair, and I’m not asking you to buy anything today.',
-    reason: 'Out of curiosity,',
+    reason: 'I’m calling about a cost most budgets never show:',
     question: 'what does overtime from last-minute shift swaps cost you in a normal month?',
     open: {
       buyer: 'No idea. More than I’d like.',
@@ -108,8 +108,8 @@ export const SCRIPTS: Script[] = [
     objection: 'We already use another scheduling app.',
     meaning: 'They solved it once. Find what still hurts.',
     agree: 'Good, then you know what these tools can do.',
-    reason: 'Out of curiosity, if you scored it out of ten,',
-    question: 'where is it, and what would make it a ten?',
+    reason: 'I’m not calling to knock it, just curious:',
+    question: 'if you scored it out of ten, where is it, and what would make it a ten?',
     open: {
       buyer: 'A seven. Shift swaps still run through a group text.',
       rep: 'That’s the part we built around. Worth 15 minutes to compare, even if you stay where you are?',

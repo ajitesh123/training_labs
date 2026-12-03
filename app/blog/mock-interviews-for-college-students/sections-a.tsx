@@ -21,14 +21,14 @@ export function GapSection() {
         source="NACE, The 2024 Student Survey Report: Four-Year Schools (September 2024), figures 34 and 36."
       >
         <AnimatedBars
-          format="pct"
+          format="pct1"
           max={60}
           items={[
             { label: 'Resume assistance', value: 56.2 },
             { label: 'Internship and co-op search', value: 26.5 },
             { label: 'Job search', value: 20.2 },
             { label: 'Career counseling or coaching', value: 20.1 },
-            { label: 'Mock interview prep', value: 17.3, highlight: true, note: '17.3%' },
+            { label: 'Mock interview prep', value: 17.3, highlight: true },
             { label: 'Networking prep', value: 15.5 },
           ]}
         />

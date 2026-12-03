@@ -59,8 +59,8 @@ export function ShapeSection() {
       </p>
       <ReplyAnatomy />
       <p>
-        The weak version above is what most reps say on their first try. It opens with “but,” which tells the
-        buyer their no was not heard. It spends its words on the product. And it asks for a meeting before the
+        The weak version above is the kind of reply reps often give on a first try. It answers the no with
+        “but,” which tells the buyer they were not heard. It spends its words on the product. And it asks for a meeting before the
         buyer has said anything that suggests they want one. The strong version is shorter and does the
         opposite on all three counts.
       </p>

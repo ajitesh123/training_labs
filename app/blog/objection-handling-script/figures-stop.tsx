@@ -94,14 +94,14 @@ export function StopRuleMap() {
                 className={`flex cursor-pointer flex-col border-2 border-ink p-3 text-left transition-all duration-300 sm:mt-5 ${
                   on ? `${l.fill} -translate-y-0.5 shadow-[5px_5px_0_var(--color-ink)]` : 'bg-sheet'
                 } ${inView ? 'blog-fade-up' : 'opacity-0'}`}
-                style={{ animationDelay: `${1100 + i * 250}ms` }}
+                style={{ animationDelay: `${700 + i * 200}ms` }}
               >
                 <span className="tl-mono mb-1 text-[9.5px] text-ink-2">If</span>
                 <span className="text-[14px] font-semibold leading-snug text-ink">{l.signal}</span>
                 <span className="tl-mono mb-1 mt-3 text-[9.5px] text-ink-2">Then</span>
                 <span className="text-[13.5px] leading-snug text-ink">{l.move}</span>
                 <span className="mt-3 self-start">
-                  <span className={`tl-stamp text-[10.5px] ${l.tone}`} style={stampStyle(inView, 1.9 + i * 0.35, i % 2 ? '4deg' : '-5deg')}>
+                  <span className={`tl-stamp text-[10.5px] ${l.tone}`} style={stampStyle(inView, 1.3 + i * 0.3, i % 2 ? '4deg' : '-5deg')}>
                     {l.stamp}
                   </span>
                 </span>

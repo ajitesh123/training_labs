@@ -98,7 +98,7 @@ export function ReplyAnatomy() {
           ))}
         </div>
 
-        <div className="mt-5 flex flex-wrap gap-3 border-t-2 border-ink pt-4">
+        <div className="mt-5 flex flex-wrap gap-x-3 gap-y-4 border-t-2 border-ink pt-4">
           {checks.map((c, i) => (
             <span
               key={`${version}-${c.text}`}

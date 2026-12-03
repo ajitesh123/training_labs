@@ -74,7 +74,7 @@ export function CapacityCalculator() {
                 format={hrs}
                 scaleMax={scale}
                 legendCols={1}
-                segments={[{ label: `${per} × ${i.minutes}-min mock for every student`, value: neededHours, colorClass: 'bg-peach' }]}
+                segments={[{ label: `${per} × ${i.minutes} min per student`, value: neededHours, colorClass: 'bg-peach' }]}
               />
             </div>
             <div>
@@ -84,7 +84,7 @@ export function CapacityCalculator() {
                 format={hrs}
                 scaleMax={scale}
                 legendCols={1}
-                segments={[{ label: `${i.hours} h a week × ${i.weeks} weeks`, value: availableHours, colorClass: 'bg-mint' }]}
+                segments={[{ label: `${i.hours} h × ${i.weeks} wk`, value: availableHours, colorClass: 'bg-mint' }]}
               />
             </div>
           </div>
