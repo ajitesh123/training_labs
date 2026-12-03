@@ -73,8 +73,8 @@ Check both blog indexes each run; they publish daily.
 | 25 | done 2026-12-01 /blog/sales-training-topics | Sales Training Topics: 40 Ideas by Role | sales training topics | Core sales | Autocomplete |
 | 26 | done 2026-12-02 /blog/hospitality-training-for-hotel-staff | Hospitality Training for Hotel Staff: Front Desk Role Plays | hospitality training for hotel staff | Hospitality | Autocomplete; calls: hospitality 1 |
 | 27 | done 2026-12-02 /blog/sandler-sales-training-cost | Sandler Sales Training Cost: What We Know | sandler sales training cost | Pricing | Autocomplete |
-| 28 | todo | Mock Interviews for College Students: A Placement Cell Playbook | mock interviews for college students | Education | Calls: business schools 7 |
-| 29 | todo | Objection Handling Script for "Not Interested" and Five Others | objection handling script | Core sales | Autocomplete |
+| 28 | done 2026-12-03 /blog/mock-interviews-for-college-students | Mock Interviews for College Students: A Placement Cell Playbook | mock interviews for college students | Education | Calls: business schools 7 |
+| 29 | done 2026-12-03 /blog/objection-handling-script | Objection Handling Script for "Not Interested" and Five Others | objection handling script | Core sales | Autocomplete |
 | 30 | todo | Nurse Communication Skills Training | nurse communication skills training | Healthcare | Autocomplete |
 | 31 | todo | Sales Certification Programs Compared (Free and Paid) | sales certification programs | Pricing | Autocomplete |
 | 32 | todo | Collections Agent Training: Calls, Compliance and Practice | collections agent training | Fintech | Autocomplete; calls: fintech |
@@ -114,6 +114,8 @@ Check both blog indexes each run; they publish daily.
 | 66 | todo | Sales Training Ideas for Meetings: 30-Minute Drills | sales training ideas for meeting | Core sales | Autocomplete 1 Dec: sales training ideas for meeting, sales training ideas games, sales training activities; top lists (RAIN, Mindtickle, Scribe) give topics but no session format |
 | 67 | todo | Hotel Front Desk Role Play Scripts: 12 Scenarios With Pass Marks | front desk role play script | Hospitality | Autocomplete 2 Dec: front desk role play script, front desk role play scenarios, front office role play scenarios, hotel front desk role play scenarios; top results are PMS vendor pages (Stayntouch, MySwitchboard) with few scripts by role |
 | 68 | todo | Hotel Staff Training Manual: What to Put in It, With a Template | hotel staff training manual | Hospitality | Autocomplete 2 Dec: hotel staff training manual pdf, hotel front desk training manual, hotel front desk training checklist, hotel staff training topics |
+| 69 | todo | Real Estate Objection Handling Scripts: Listing, Commission and Buyer Calls | real estate objection handling scripts | Real estate | Autocomplete 3 Dec: objection handling script, real estate objection handling scripts, mike ferry objection handling scripts, top 50 objection handling scripts; top results for the head term (PMA, Crazy Egg, Cognism) are B2B only |
+| 70 | todo | Mock Interviews for High School Students: Questions and a Run Sheet | mock interviews for high school students | Education | Autocomplete 3 Dec: mock interviews for high school students, mock interview questions for high school students pdf, mock interview for middle school students; college career center pages (Illinois, Penn State) do not serve this audience |
 
 ## Key Files
 
