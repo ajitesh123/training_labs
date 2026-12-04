@@ -36,8 +36,8 @@ export function SbarCallBuilder() {
                 type="button"
                 onClick={() => toggle(f.id)}
                 aria-pressed={on}
-                className={`flex w-full cursor-pointer items-start gap-2.5 border-2 border-ink p-2.5 text-left text-[13.5px] leading-snug text-ink transition-all duration-200 ${
-                  on ? `${fill} translate-x-0` : 'bg-sheet hover:bg-paper sm:translate-x-1.5'
+                className={`flex w-full cursor-pointer items-start gap-2.5 border-2 border-ink p-2.5 text-left text-[13.5px] leading-snug text-ink transition-colors duration-200 ${
+                  on ? fill : 'bg-sheet hover:bg-paper'
                 } ${inView ? 'blog-fade-up' : 'opacity-0'}`}
                 style={{ animationDelay: `${i * 90}ms` }}
               >

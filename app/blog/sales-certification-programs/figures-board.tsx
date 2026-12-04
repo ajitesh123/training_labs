@@ -52,13 +52,18 @@ export function CertBoard() {
               style={{ transform: `translateY(${order.indexOf(c.id) * ROW}px)`, transitionDelay: `${i * 25}ms` }}
             >
               <div className="mb-1 flex items-baseline justify-between gap-3 text-sm">
-                <span className="truncate font-semibold text-ink">{c.name}</span>
+                <span className="flex min-w-0 items-center gap-2 font-semibold text-ink">
+                  <span className={`h-3 w-3 shrink-0 border-[1.5px] border-ink ${PROOF[c.proof].fill}`} />
+                  <span className="truncate">{c.name}</span>
+                </span>
                 <CountUp value={c.price} start={inView} format={(n) => usd(Math.round(n))} className="shrink-0 font-mono font-semibold text-ink" />
               </div>
               <div className="h-4 border-2 border-ink bg-paper">
                 <div
-                  className={`h-full border-r-2 border-ink transition-[width] duration-1000 ease-out motion-reduce:transition-none ${PROOF[c.proof].fill}`}
-                  style={{ width: inView ? `${Math.max((c.price / TOP) * 100, 2)}%` : '0%' }}
+                  className={`h-full border-ink transition-[width] duration-1000 ease-out motion-reduce:transition-none ${PROOF[c.proof].fill} ${
+                    c.price > 0 && c.price < TOP ? 'border-r-2' : ''
+                  }`}
+                  style={{ width: inView ? `${(c.price / TOP) * 100}%` : '0%' }}
                 />
               </div>
             </div>

@@ -13,7 +13,7 @@ const HANDOFF: Row[] = [
   { label: 'To-do list included', before: 35, after: 100 },
   { label: 'Receiving nurse could ask questions', before: 34, after: 73 },
   { label: 'How sick the patient is, said out loud', before: 37, after: 67 },
-  { label: 'Handoffs with an interruption', before: 67, after: 40, lowerIsBetter: true },
+  { label: 'Interrupted handoffs', before: 67, after: 40, lowerIsBetter: true },
 ]
 const SPEAK_UP: Row[] = [{ label: 'Times nurses spoke up about an error', before: 38, after: 78 }]
 
@@ -66,9 +66,9 @@ function Group({ title, rows, when, on }: GroupProps) {
             </div>
             <div className="relative h-5 border-2 border-ink bg-paper">
               <div
-                className={`h-full border-r-2 border-ink transition-[width] duration-1000 ease-out motion-reduce:transition-none ${
+                className={`h-full border-ink transition-[width] duration-1000 ease-out motion-reduce:transition-none ${
                   when === 'before' ? 'bg-peach' : 'bg-mint'
-                }`}
+                } ${r[when] < 100 ? 'border-r-2' : ''}`}
                 style={{ width: on ? `${r[when]}%` : '0%', transitionDelay: `${i * 90}ms` }}
               />
               <span className="absolute -bottom-1.5 -top-1.5 border-l-2 border-dashed border-ink" style={{ left: `${r.before}%` }} />

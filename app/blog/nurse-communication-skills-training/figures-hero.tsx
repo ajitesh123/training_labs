@@ -72,10 +72,10 @@ export function ShiftHero() {
                   {t.tool}
                 </span>
               </div>
-              <p className="min-h-[44px] text-[15px] font-semibold leading-snug text-ink motion-reduce:![clip-path:none]" style={printStyle(on, 0.1)}>
+              <p className="text-[15px] sm:min-h-[22px] font-semibold leading-snug text-ink motion-reduce:![clip-path:none]" style={printStyle(on, 0.1)}>
                 {t.line}
               </p>
-              <div className="mt-2 flex justify-end">
+              <div className="mt-3 flex justify-end">
                 <span className="tl-stamp text-[10.5px] text-stamp-green" style={stampStyle(on, 0.8, tilt(i))}>
                   {t.stamp}
                 </span>

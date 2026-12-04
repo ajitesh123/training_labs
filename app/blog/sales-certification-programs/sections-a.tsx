@@ -102,7 +102,7 @@ export function RealCostSection() {
     <Section id="real-cost" title="What a sales certification really costs">
       <p>
         The fee is the visible part. The other part is hours that a working rep does not spend selling. At the{' '}
-        <ExtLink href={SRC.bls}>US median of $36.76 an hour</ExtLink>, those hours change the ranking.
+        <ExtLink href={SRC.bls}>US median of $36.76 an hour</ExtLink>, they are worth counting.
       </p>
       <RealCostFigure />
       <p>

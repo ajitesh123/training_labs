@@ -32,7 +32,7 @@ export default function SalesCertificationProgramsPage() {
             selling to a person is <strong>IPA’s CPSC</strong>, at $2,495.
           </p>
           <p>
-            No certificate is required to work in sales. One is most useful early in a career, or when your company
+            Most sales jobs do not require a certificate. One is most useful early in a career, or when your company
             uses the same method.
           </p>
         </Callout>

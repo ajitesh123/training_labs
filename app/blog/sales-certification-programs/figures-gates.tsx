@@ -63,7 +63,7 @@ export function InHouseGates() {
           />
         </div>
 
-        <div className="relative mb-2 h-[76px] border-b-2 border-ink">
+        <div className="relative h-[88px] border-b-2 border-ink">
           {GATES.map((g, i) => (
             <span
               key={g.name}
@@ -87,10 +87,27 @@ export function InHouseGates() {
           </span>
         </div>
 
-        <div className="mb-5 grid min-h-[52px] gap-2 sm:min-h-[30px]">
-          <p key={`${run}-${step}`} className="blog-fade-up text-[14.5px] text-ink">
+        <div className="relative mb-2 h-5" aria-hidden>
+          {GATES.map((g, i) => (
+            <span
+              key={g.name}
+              className="tl-mono absolute top-1 -translate-x-1/2 text-[10px] font-semibold text-ink-2"
+              style={{ left: `${(i + 1) * 25}%` }}
+            >
+              {i + 1}
+            </span>
+          ))}
+        </div>
+
+        <div className="mb-5 flex min-h-[64px] items-center justify-between gap-4 sm:min-h-[44px]">
+          <p key={`${run}-${step}`} className="blog-fade-up text-[14.5px] leading-snug text-ink">
             {frame.note}
           </p>
+          {done && (
+            <span className="tl-stamp shrink-0 text-[11px] text-stamp-green" style={stampStyle(done, 0.5, '-5deg')}>
+              Certified
+            </span>
+          )}
         </div>
 
         <div className="grid gap-3 sm:grid-cols-3">
@@ -106,12 +123,6 @@ export function InHouseGates() {
               <p className="tl-mono mt-2 text-[10px] font-semibold text-ink">Pass: {g.pass}</p>
             </div>
           ))}
-        </div>
-
-        <div className="mt-5 flex min-h-[34px] justify-end">
-          <span key={`${run}-${done}`} className="tl-stamp text-[11px] text-stamp-green" style={stampStyle(done, 0.5, '-5deg')}>
-            Certified
-          </span>
         </div>
       </div>
     </Figure>

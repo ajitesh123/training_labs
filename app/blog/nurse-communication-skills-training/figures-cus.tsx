@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { Figure, useInView } from '@/components/blog/figures'
-import { stampStyle } from './fx'
+import { stampStyle, useStepper } from './fx'
 
 // ------------------------------------------------------------------------------
 // speaking up: the reader climbs C, U, S while the physician brushes it off
@@ -48,7 +48,9 @@ const LAST = RUNGS.length - 1
 
 export function CusStairs() {
   const { ref, inView } = useInView<HTMLDivElement>()
-  const [at, setAt] = useState(0)
+  const opening = useStepper(inView, 1, 1800, 'cus')
+  const [picked, setPicked] = useState<number | null>(null)
+  const at = picked ?? opening
   const rung = RUNGS[at]
   const done = at === LAST
 
@@ -66,17 +68,21 @@ export function CusStairs() {
               <button
                 key={r.key}
                 type="button"
-                onClick={() => setAt(i)}
+                onClick={() => setPicked(i)}
                 aria-label={`Show the ${r.name} line`}
                 aria-pressed={i === at}
                 className="flex cursor-pointer flex-col justify-end text-left"
               >
                 <span
-                  className={`flex w-full items-start justify-center border-2 border-ink pt-1.5 font-mono text-lg font-bold text-ink transition-all duration-500 motion-reduce:transition-none ${
-                    on ? `${r.fill} ${r.height}` : 'h-9 border-dashed bg-sheet text-ink-2'
+                  className={`relative flex w-full items-start justify-center border-2 border-ink pt-1.5 font-mono text-lg font-bold text-ink ${r.height} ${
+                    on ? '' : 'border-dashed'
                   } ${i === at && i > 0 ? 'shadow-[4px_4px_0_var(--color-ink)]' : ''}`}
                 >
-                  {r.key}
+                  <span
+                    className={`absolute inset-x-0 bottom-0 transition-[height] duration-500 ease-out motion-reduce:transition-none ${r.fill}`}
+                    style={{ height: on ? '100%' : '0%' }}
+                  />
+                  <span className="relative">{r.key}</span>
                 </span>
                 <span className="tl-mono mt-1.5 text-center text-[8.5px] font-semibold text-ink sm:text-[10.5px]">{r.name}</span>
               </button>
@@ -94,7 +100,7 @@ export function CusStairs() {
         </div>
 
         <div className="mt-5 flex min-h-[48px] flex-wrap items-center justify-between gap-4">
-          <button type="button" onClick={() => setAt(done ? 0 : at + 1)} className="tl-btn cursor-pointer bg-butter">
+          <button type="button" onClick={() => setPicked(done ? 0 : at + 1)} className="tl-btn cursor-pointer bg-butter">
             {done ? 'Start again' : 'Say the next line'}
           </button>
           <span

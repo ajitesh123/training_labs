@@ -21,8 +21,8 @@ export function CertificateTraysHero() {
       className="tl-dots relative mb-12 border-2 border-ink bg-sheet px-3 pb-6 pt-5 shadow-[7px_7px_0_var(--color-ink)] sm:px-8"
     >
       <div className="mb-5 flex flex-wrap items-baseline justify-between gap-2 px-1 sm:px-0">
-        <p className="tl-mono text-[11.5px] font-semibold text-ink-2">[ Eight certificates, three ways to pass ]</p>
-        <p className="tl-mono text-[10.5px] text-ink-2">Prices, Dec 2026</p>
+        <p className="tl-mono text-[11.5px] font-semibold text-ink-2">[ Three ways to pass ]</p>
+        <p className="tl-mono text-[10.5px] text-ink-2">8 certificates · Dec 2026</p>
       </div>
 
       <div className="grid grid-cols-3 items-end gap-2 sm:gap-5">
@@ -42,7 +42,7 @@ export function CertificateTraysHero() {
                   <Certificate key={c.id} cert={c} on={step > ORDER.indexOf(c)} />
                 ))}
               </div>
-              <div className={`mt-1.5 border-2 border-t-[6px] border-ink px-1 py-2 text-center ${PROOF[p].fill}`}>
+              <div className={`mt-1.5 flex min-h-[72px] flex-col items-center justify-center border-2 border-t-[6px] border-ink px-1 py-2 text-center sm:min-h-0 ${PROOF[p].fill}`}>
                 <p className="font-mono text-xl font-bold leading-none text-ink sm:text-2xl">{certs.length}</p>
                 <p className="tl-mono mt-1 text-[8.5px] font-semibold leading-tight text-ink sm:text-[10.5px]">{PROOF[p].label}</p>
               </div>
