@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'nurse-communication-skills-training',
+    title: 'Nurse Communication Skills Training: Four Conversations to Practice, With Scripts and Course Prices',
+    excerpt:
+      'SBAR calls, I-PASS handoffs, delegation and speaking up: a script for each, what training changes in the studies, eight courses with prices and a 12-week plan for one unit.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 4, 2026',
+    featured: false,
+  },
+  {
+    slug: 'sales-certification-programs',
+    title: 'Sales Certification Programs Compared: What Each One Costs and What You Do to Pass',
+    excerpt:
+      'Eight certifications from free to $2,495, sorted by what you do to pass. Only one scores you selling to a person. Real cost with rep time, plus gates to certify your own team.',
+    category: 'Pricing Guide',
+    readTime: '11 min read',
+    date: 'December 4, 2026',
+    featured: false,
+  },
+  {
     slug: 'objection-handling-script',
     title: 'Objection Handling Script: Word-for-Word Replies to “Not Interested” and Five Other Brush-Offs',
     excerpt:

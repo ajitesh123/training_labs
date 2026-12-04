@@ -50,7 +50,12 @@ export default function PatientCommunicationTrainingPage() {
           That is the gap training has to close. Most clinicians already know what good
           communication looks like. A weak program explains it to them again. A stronger one gives
           them repetitions: the same five or six moments, practiced until the right words come
-          without effort, then checked on real visits.
+          without effort, then checked on real visits. For the conversations nurses have with
+          colleagues, such as SBAR calls and handoffs, see our guide to{' '}
+          <Link href="/blog/nurse-communication-skills-training" className={LINK}>
+            nurse communication skills training
+          </Link>
+          .
         </p>
       </Section>
 

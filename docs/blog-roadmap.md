@@ -75,8 +75,8 @@ Check both blog indexes each run; they publish daily.
 | 27 | done 2026-12-02 /blog/sandler-sales-training-cost | Sandler Sales Training Cost: What We Know | sandler sales training cost | Pricing | Autocomplete |
 | 28 | done 2026-12-03 /blog/mock-interviews-for-college-students | Mock Interviews for College Students: A Placement Cell Playbook | mock interviews for college students | Education | Calls: business schools 7 |
 | 29 | done 2026-12-03 /blog/objection-handling-script | Objection Handling Script for "Not Interested" and Five Others | objection handling script | Core sales | Autocomplete |
-| 30 | todo | Nurse Communication Skills Training | nurse communication skills training | Healthcare | Autocomplete |
-| 31 | todo | Sales Certification Programs Compared (Free and Paid) | sales certification programs | Pricing | Autocomplete |
+| 30 | done 2026-12-04 /blog/nurse-communication-skills-training | Nurse Communication Skills Training | nurse communication skills training | Healthcare | Autocomplete |
+| 31 | done 2026-12-04 /blog/sales-certification-programs | Sales Certification Programs Compared (Free and Paid) | sales certification programs | Pricing | Autocomplete |
 | 32 | todo | Collections Agent Training: Calls, Compliance and Practice | collections agent training | Fintech | Autocomplete; calls: fintech |
 | 33 | todo | How to Run a 30-Day AI Roleplay Pilot | ai roleplay pilot | AI roleplay | Calls: pilot scope 13 |
 | 34 | todo | Role Play in Teaching: How to Use It in Teacher PD | role play in teaching | Education | Autocomplete |
@@ -116,6 +116,8 @@ Check both blog indexes each run; they publish daily.
 | 68 | todo | Hotel Staff Training Manual: What to Put in It, With a Template | hotel staff training manual | Hospitality | Autocomplete 2 Dec: hotel staff training manual pdf, hotel front desk training manual, hotel front desk training checklist, hotel staff training topics |
 | 69 | todo | Real Estate Objection Handling Scripts: Listing, Commission and Buyer Calls | real estate objection handling scripts | Real estate | Autocomplete 3 Dec: objection handling script, real estate objection handling scripts, mike ferry objection handling scripts, top 50 objection handling scripts; top results for the head term (PMA, Crazy Egg, Cognism) are B2B only |
 | 70 | todo | Mock Interviews for High School Students: Questions and a Run Sheet | mock interviews for high school students | Education | Autocomplete 3 Dec: mock interviews for high school students, mock interview questions for high school students pdf, mock interview for middle school students; college career center pages (Illinois, Penn State) do not serve this audience |
+| 71 | todo | SBAR Role Play Scenarios: 10 Nurse-to-Doctor Calls to Practice | sbar role play scenarios | Healthcare | Autocomplete 4 Dec: sbar role play scenarios, sbar nurse to doctor, nurse sbar example, nurse sbar report example; course pages that rank explain the four letters but give no calls to run |
+| 72 | todo | CUS in Nursing: What to Say When an Order Looks Wrong | cus nursing | Healthcare | Autocomplete 4 Dec: cus nursing, cus nursing example, cus nursing tool, cus words, cus method nursing; AHRQ defines it with one 10-second video and no written scripts |
 
 ## Key Files
 
