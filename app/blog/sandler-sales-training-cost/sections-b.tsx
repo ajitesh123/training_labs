@@ -71,7 +71,11 @@ export function CertificationSection() {
       <p>
         Certification is worth paying for only if your reps will do the Silver work. Bronze shows someone
         completed the classes and passed the exams. Silver is the one that asks them to perform the technique in front of a
-        trainer, and that is the skill buyers notice.
+        trainer, and that is the skill buyers notice. Our comparison of{' '}
+        <Link href="/blog/sales-certification-programs" className={LINK}>
+          sales certification programs
+        </Link>{' '}
+        shows how rare that is.
       </p>
     </Section>
   )
