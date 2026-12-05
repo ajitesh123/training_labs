@@ -128,7 +128,11 @@ export function MeasureSection() {
           sales onboarding checklist
         </Link>{' '}
         uses the same idea of an owner and a gate for every step, and it carries over to service
-        and collections processes with little change.
+        and collections processes with little change. For collections teams, our{' '}
+        <Link href="/blog/collections-agent-training" className={LINK}>
+          collections agent training guide
+        </Link>{' '}
+        adds the calling rules and a four-week practice plan.
       </p>
     </Section>
   )
