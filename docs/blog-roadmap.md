@@ -77,8 +77,8 @@ Check both blog indexes each run; they publish daily.
 | 29 | done 2026-12-03 /blog/objection-handling-script | Objection Handling Script for "Not Interested" and Five Others | objection handling script | Core sales | Autocomplete |
 | 30 | done 2026-12-04 /blog/nurse-communication-skills-training | Nurse Communication Skills Training | nurse communication skills training | Healthcare | Autocomplete |
 | 31 | done 2026-12-04 /blog/sales-certification-programs | Sales Certification Programs Compared (Free and Paid) | sales certification programs | Pricing | Autocomplete |
-| 32 | todo | Collections Agent Training: Calls, Compliance and Practice | collections agent training | Fintech | Autocomplete; calls: fintech |
-| 33 | todo | How to Run a 30-Day AI Roleplay Pilot | ai roleplay pilot | AI roleplay | Calls: pilot scope 13 |
+| 32 | done 2026-12-05 /blog/collections-agent-training | Collections Agent Training: Calls, Compliance and Practice | collections agent training | Fintech | Autocomplete; calls: fintech |
+| 33 | done 2026-12-05 /blog/pilot-success-criteria | How to Run a 30-Day AI Roleplay Pilot | pilot success criteria (row keyword ai roleplay pilot had no autocomplete demand on 5 Dec) | AI roleplay | Calls: pilot scope 13; autocomplete 5 Dec: pilot success criteria, template, examples |
 | 34 | todo | Role Play in Teaching: How to Use It in Teacher PD | role play in teaching | Education | Autocomplete |
 | 35 | todo | Sales Training for Beginners: A Four-Week Plan | sales training for beginners | Core sales | Autocomplete |
 | 36 | todo | Retail Sales Training for New Store Staff | retail sales training | Retail | Calls: retail 3 |
@@ -118,6 +118,8 @@ Check both blog indexes each run; they publish daily.
 | 70 | todo | Mock Interviews for High School Students: Questions and a Run Sheet | mock interviews for high school students | Education | Autocomplete 3 Dec: mock interviews for high school students, mock interview questions for high school students pdf, mock interview for middle school students; college career center pages (Illinois, Penn State) do not serve this audience |
 | 71 | todo | SBAR Role Play Scenarios: 10 Nurse-to-Doctor Calls to Practice | sbar role play scenarios | Healthcare | Autocomplete 4 Dec: sbar role play scenarios, sbar nurse to doctor, nurse sbar example, nurse sbar report example; course pages that rank explain the four letters but give no calls to run |
 | 72 | todo | CUS in Nursing: What to Say When an Order Looks Wrong | cus nursing | Healthcare | Autocomplete 4 Dec: cus nursing, cus nursing example, cus nursing tool, cus words, cus method nursing; AHRQ defines it with one 10-second video and no written scripts |
+| 73 | todo | Debt Collection Scripts: Hardship, Disputes and Stop Requests, With Pass Marks | debt collection scripts | Fintech | Autocomplete 5 Dec: debt collection scripts, debt collection script pdf, debt collector script template, debt collection call scripts; top results for collections training (eMatrix, CICM, Arum) list modules but print no call wording |
+| 74 | todo | Pilot Program Evaluation Template for Training Tools | pilot program evaluation template | Buying | Autocomplete 5 Dec: pilot program evaluation, pilot program evaluation template, pilot plan template, pilot program proposal template |
 
 ## Key Files
 

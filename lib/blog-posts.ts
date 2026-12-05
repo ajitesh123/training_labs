@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'collections-agent-training',
+    title: 'Collections Agent Training: An Eight-Step Call, the Rules Agents Must Say Out Loud, and a Four-Week Practice Plan',
+    excerpt:
+      'ACA’s eight call checkpoints, the US 7-in-7 rule and India’s 2027 calling hours, replies for hardship and disputes, course prices from $36.75 and four weeks of scored practice.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 5, 2026',
+    featured: false,
+  },
+  {
+    slug: 'pilot-success-criteria',
+    title: 'Pilot Success Criteria for an AI Roleplay Pilot: A 30-Day Plan, a Template With Examples, and a Go or No-Go Readout',
+    excerpt:
+      'Six criteria in five parts each, the same scenario scored on day 1 and day 28, a sizing calculator and a readout that ends in go, extend or stop. Plus why most AI pilots stall.',
+    category: 'Buying Guide',
+    readTime: '11 min read',
+    date: 'December 5, 2026',
+    featured: false,
+  },
+  {
     slug: 'nurse-communication-skills-training',
     title: 'Nurse Communication Skills Training: Four Conversations to Practice, With Scripts and Course Prices',
     excerpt:

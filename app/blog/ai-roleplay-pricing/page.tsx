@@ -264,8 +264,15 @@ export default function AiRoleplayPricingPage() {
         <p>
           Start from how your team will practice. If every rep will drill daily, seats are simple
           and fair. If practice will be uneven, which is the common case, choose pooled minutes and
-          make sure they roll over. Either way, run a 30-day pilot, compute the cost per practiced
-          minute from real usage, and get all eight quote questions answered in writing.
+          make sure they roll over. Either way, run a{' '}
+          <Link
+            href="/blog/pilot-success-criteria"
+            className="text-signal underline decoration-signal/40 underline-offset-2 hover:decoration-signal"
+          >
+            30-day pilot
+          </Link>
+          , compute the cost per practiced minute from real usage, and get all eight quote questions
+          answered in writing.
         </p>
         <p>
           To see what a practiced minute feels like before you budget for thousands, you can try
