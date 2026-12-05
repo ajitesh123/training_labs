@@ -71,7 +71,7 @@ export function PracticeLadder() {
               <span className="tl-mono text-[10px] font-semibold text-ink">{wk.week}</span>
               <span className="text-[13.5px] font-semibold leading-snug text-ink">{wk.focus}</span>
               <span
-                className="tl-stamp absolute -right-1 -top-2 !px-1.5 !py-1 text-[9px] text-stamp-green"
+                className="tl-stamp absolute right-1.5 top-1.5 !px-1.5 !py-1 text-[9px] text-stamp-green"
                 style={stampStyle(step > i, 0.4, i % 2 ? '6deg' : '-6deg')}
               >
                 Cleared

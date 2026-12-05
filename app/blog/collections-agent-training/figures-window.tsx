@@ -71,7 +71,7 @@ export function CallingWindow() {
             const local = wrap(time + z.offset)
             const open = local >= rule.open && local < rule.close
             return (
-              <div key={z.name} className="grid grid-cols-[72px_1fr_64px] items-center gap-2 sm:grid-cols-[96px_1fr_84px] sm:gap-3">
+              <div key={z.name} className="grid grid-cols-[72px_1fr_64px] items-center gap-2 sm:grid-cols-[96px_1fr_118px] sm:gap-3">
                 <p className="tl-mono text-[10px] font-semibold text-ink sm:text-[11px]">{z.name}</p>
                 <div className="relative h-7 border-2 border-ink bg-paper">
                   <div
@@ -89,14 +89,14 @@ export function CallingWindow() {
                   />
                 </div>
                 <p
-                  className={`tl-mono border-2 border-current px-1 py-0.5 text-center text-[9.5px] font-bold sm:text-[10.5px] ${open ? 'text-stamp-green' : 'text-stamp-red'}`}
+                  className={`tl-mono border-2 border-current px-1 py-0.5 text-center text-[9.5px] font-bold sm:whitespace-nowrap sm:text-[10.5px] ${open ? 'text-stamp-green' : 'text-stamp-red'}`}
                 >
                   {open ? 'Open' : 'Closed'} {fmt(local)}
                 </p>
               </div>
             )
           })}
-          <div className="tl-mono grid grid-cols-[72px_1fr_64px] gap-2 text-[9px] text-ink-2 sm:grid-cols-[96px_1fr_84px] sm:gap-3">
+          <div className="tl-mono grid grid-cols-[72px_1fr_64px] gap-2 text-[9px] text-ink-2 sm:grid-cols-[96px_1fr_118px] sm:gap-3">
             <span />
             <span className="flex justify-between">
               <span>00</span>

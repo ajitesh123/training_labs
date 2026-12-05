@@ -88,7 +88,7 @@ export function ReadoutScorecard() {
           </div>
         </div>
 
-        <div className="flex flex-col items-center justify-center gap-5 border-2 border-ink bg-paper p-6 text-center shadow-[6px_6px_0_var(--color-ink)]">
+        <div className="order-first flex flex-col items-center justify-center gap-4 border-2 border-ink bg-paper p-5 text-center shadow-[6px_6px_0_var(--color-ink)] lg:sticky lg:top-24 lg:order-none lg:self-start lg:p-6">
           <p className="tl-mono text-[10.5px] text-ink-2">Decision on day 30</p>
           <span key={d.word} className={`tl-stamp !px-5 !py-3 text-[26px] ${d.tone}`} style={stampStyle(live, 0.15, d.word === 'Go' ? '-7deg' : '6deg')}>
             {d.word}

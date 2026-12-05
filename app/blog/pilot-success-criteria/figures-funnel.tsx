@@ -57,7 +57,7 @@ export function PilotFunnel() {
         </div>
         <div className="grid gap-5 sm:grid-cols-[1.4fr_1fr] sm:items-end">
           <div>
-          <div className="flex h-56 items-end gap-3 border-b-2 border-ink sm:gap-5">
+          <div className="flex h-44 items-end gap-3 border-b-2 border-ink sm:gap-5">
             {f.stages.map((s, i) => (
               <div key={s.name} className="flex h-full flex-1 flex-col justify-end">
                 <span className="mb-1 text-center font-mono text-sm font-bold text-ink">
@@ -65,7 +65,7 @@ export function PilotFunnel() {
                 </span>
                 <div
                   className={`border-2 border-b-0 border-ink transition-all duration-1000 ease-out motion-reduce:transition-none ${FILLS[i]}`}
-                  style={{ height: inView ? `${s.value * 0.85}%` : "0%", transitionDelay: `${i * 200}ms` }}
+                  style={{ height: inView ? `${s.value * 1.05}%` : '0%', transitionDelay: `${i * 200}ms` }}
                 />
               </div>
             ))}
