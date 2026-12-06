@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'role-play-in-teaching',
+    title: 'Role Play in Teaching: The Nine-Step Method, Examples by Subject and a Rubric to Grade It',
+    excerpt:
+      'The nine-phase Shaftel method, three kinds of classroom role play, examples for six subjects, lesson timings, a 12-point rubric and what a 2025 meta-analysis found.',
+    category: 'Teaching Guide',
+    readTime: '11 min read',
+    date: 'December 6, 2026',
+    featured: false,
+  },
+  {
+    slug: 'sales-training-for-beginners',
+    title: 'Sales Training for Beginners: A Four-Week Plan With Daily Drills, Free Courses and a Pass Mark for Each Week',
+    excerpt:
+      'The five skills to learn first, six courses from free to £450, why a course day gives you under an hour of practice, and 60 practice calls in four weeks of 30-minute drills.',
+    category: 'Training Guide',
+    readTime: '11 min read',
+    date: 'December 6, 2026',
+    featured: false,
+  },
+  {
     slug: 'collections-agent-training',
     title: 'Collections Agent Training: An Eight-Step Call, the Rules Agents Must Say Out Loud, and a Four-Week Practice Plan',
     excerpt:

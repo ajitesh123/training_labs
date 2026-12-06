@@ -79,8 +79,8 @@ Check both blog indexes each run; they publish daily.
 | 31 | done 2026-12-04 /blog/sales-certification-programs | Sales Certification Programs Compared (Free and Paid) | sales certification programs | Pricing | Autocomplete |
 | 32 | done 2026-12-05 /blog/collections-agent-training | Collections Agent Training: Calls, Compliance and Practice | collections agent training | Fintech | Autocomplete; calls: fintech |
 | 33 | done 2026-12-05 /blog/pilot-success-criteria | How to Run a 30-Day AI Roleplay Pilot | pilot success criteria (row keyword ai roleplay pilot had no autocomplete demand on 5 Dec) | AI roleplay | Calls: pilot scope 13; autocomplete 5 Dec: pilot success criteria, template, examples |
-| 34 | todo | Role Play in Teaching: How to Use It in Teacher PD | role play in teaching | Education | Autocomplete |
-| 35 | todo | Sales Training for Beginners: A Four-Week Plan | sales training for beginners | Core sales | Autocomplete |
+| 34 | done 2026-12-06 /blog/role-play-in-teaching | Role Play in Teaching: How to Use It in Teacher PD | role play in teaching | Education | Autocomplete |
+| 35 | done 2026-12-06 /blog/sales-training-for-beginners | Sales Training for Beginners: A Four-Week Plan | sales training for beginners | Core sales | Autocomplete |
 | 36 | todo | Retail Sales Training for New Store Staff | retail sales training | Retail | Calls: retail 3 |
 | 37 | todo | Challenger Sales Training Cost and Alternatives | challenger sales training cost | Pricing | Autocomplete |
 | 38 | todo | De-Escalation Training for Customer Service Teams | de-escalation training for customer service | Support | Autocomplete |
