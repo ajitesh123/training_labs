@@ -85,7 +85,7 @@ export default function SalesTrainingTopicsPage() {
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
         <RelatedReading
-          slugs={['sales-role-play-rubric', 'sales-coaching-techniques', 'how-much-does-sales-training-cost', 'sales-training-roi']}
+          slugs={['sales-role-play-rubric', 'sales-coaching-techniques', 'how-much-does-sales-training-cost', 'sales-training-for-beginners']}
         />
       </section>
     </PostShell>
