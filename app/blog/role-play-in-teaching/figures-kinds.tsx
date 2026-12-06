@@ -83,14 +83,16 @@ export function RolePlayKinds() {
               <p className="tl-mono mb-1 text-[10px] text-ink-2">Example</p>
               <p className="text-[14.5px] leading-snug text-ink">{k.example}</p>
             </div>
-            <div className="relative border-2 border-dashed border-ink bg-sheet p-3">
+            <div className="border-2 border-dashed border-ink bg-sheet p-3">
               <p className="tl-mono mb-1 text-[10px] text-ink-2">Debrief question</p>
-              <p className="pr-2 text-[15px] font-semibold leading-snug text-ink motion-reduce:![clip-path:none]" style={printStyle(live, 0.2)}>
+              <p className="text-[15px] font-semibold leading-snug text-ink motion-reduce:![clip-path:none]" style={printStyle(live, 0.2)}>
                 {k.ask}
               </p>
-              <span className="tl-stamp absolute -top-3 right-2 text-[10px] text-stamp-green" style={stampStyle(live, 0.9, '-5deg')}>
-                {k.level}
-              </span>
+              <div className="mt-3 flex justify-end">
+                <span className="tl-stamp text-[10px] text-stamp-green" style={stampStyle(live, 0.9, '-5deg')}>
+                  Level: {k.level}
+                </span>
+              </div>
             </div>
           </div>
         </div>

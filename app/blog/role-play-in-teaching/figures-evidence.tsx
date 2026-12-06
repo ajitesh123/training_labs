@@ -161,7 +161,7 @@ export function EvidenceScale() {
         </div>
         <div className="border-2 border-dashed border-ink bg-paper p-3">
           <p className="tl-mono mb-2 text-[10px] text-ink-2">Language classrooms: 32 studies, 2000 to 2023</p>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-x-4 gap-y-3 pt-1">
             {['Fluency', 'Pronunciation', 'Vocabulary'].map((o, i) => (
               <span key={o} className="tl-stamp text-[10px] text-stamp-green" style={stampStyle(inView, 1.5 + i * 0.3, i % 2 ? '4deg' : '-4deg')}>
                 {o} up

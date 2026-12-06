@@ -53,8 +53,8 @@ export function EvidenceSection() {
         Read that with one caveat in mind. Of the 907 participants, 821 were university students and only 86 were in
         secondary school, so the evidence for younger classes rests on far fewer students. The{' '}
         <ExtLink href={SRC.glasgow}>Glasgow guide</ExtLink> makes a related point: outside medical education, it found
-        no systematic reviews of role play in higher education, and some students in the studies it cites learned less
-        because they were underprepared or anxious.
+        no systematic reviews of role play in higher education. In one study it cites, a minority of students said they
+        learned little, possibly because they were underprepared; in another, students named anxiety as a challenge.
       </p>
       <p>
         The pattern across the sources is consistent. Role play works when it is designed for a learning goal, students

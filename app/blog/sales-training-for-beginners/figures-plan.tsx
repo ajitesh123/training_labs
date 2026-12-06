@@ -94,10 +94,12 @@ export function PlanBoard() {
             </div>
           ))}
         </div>
-        <div className="relative mt-4 border-2 border-ink bg-mint p-3 pr-28 shadow-[5px_5px_0_var(--color-ink)]">
-          <p className="tl-mono mb-1 text-[10px] text-ink-2">Pass mark to move on</p>
-          <p className="text-[14px] font-semibold leading-snug text-ink">{w.pass}</p>
-          <span className="tl-stamp absolute right-3 top-1/2 -translate-y-1/2 text-[10px] text-stamp-green" style={stampStyle(live, 0.8, '-6deg')}>
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-2 border-ink bg-mint p-3 shadow-[5px_5px_0_var(--color-ink)]">
+          <div className="min-w-0 flex-1 basis-56">
+            <p className="tl-mono mb-1 text-[10px] text-ink-2">Pass mark to move on</p>
+            <p className="text-[14px] font-semibold leading-snug text-ink">{w.pass}</p>
+          </div>
+          <span className="tl-stamp shrink-0 text-[10px] text-stamp-green" style={stampStyle(live, 0.8, '-6deg')}>
             Week {week} done
           </span>
         </div>

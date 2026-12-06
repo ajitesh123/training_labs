@@ -9,7 +9,7 @@ import { printStyle, stampStyle, useStepper } from './fx'
 // ------------------------------------------------------------------------------
 const WEEKS = [
   { theme: 'Ask before you pitch', stamp: 'Asked first', line: '“Before I tell you about us, what made you look at this today?”', fill: 'bg-butter', lift: 'sm:mt-[180px]' },
-  { theme: 'Explain the value', stamp: 'Benefit, not feature', line: '“You said month-end takes three days. This does the invoice matching, so it’s closer to one.”', fill: 'bg-sky-soft', lift: 'sm:mt-[120px]' },
+  { theme: 'Explain the value', stamp: 'Tied to buyer', line: '“You said month-end takes three days. This does the invoice matching, so it’s closer to one.”', fill: 'bg-sky-soft', lift: 'sm:mt-[120px]' },
   { theme: 'Handle pushback', stamp: 'Clarified', line: '“Fair question. Is it the price itself, or whether it’s worth it next to what you do now?”', fill: 'bg-sky', lift: 'sm:mt-[60px]' },
   { theme: 'Run the whole call', stamp: 'Next step booked', line: '“So the next step is a 20-minute demo with your partner. Does Thursday at 10 work?”', fill: 'bg-mint', lift: 'sm:mt-0' },
 ] as const

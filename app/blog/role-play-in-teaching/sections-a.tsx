@@ -21,7 +21,7 @@ export function KindsSection() {
         A <strong>role switch</strong> helps students understand something from the inside: a molecule, a historical
         figure, a planet in orbit. Glasgow cites a biology class that acted out DNA translation; test scores rose, dropped
         over the following weeks, and stayed above where they started. <strong>Acting</strong> builds a skill
-        inside a scenario, which is why it dominates language teaching. <strong>Almost real life</strong> rehearses the
+        inside a scenario, which is why it is so common in language teaching. <strong>Almost real life</strong> rehearses the
         work itself, the way medical students practice with simulated patients.
       </p>
       <p>
