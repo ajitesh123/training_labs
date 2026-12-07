@@ -95,7 +95,7 @@ export default function SandlerSalesTrainingCostPage() {
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
         <RelatedReading
-          slugs={['how-much-does-sales-training-cost', 'sales-training-roi', 'ai-roleplay-pricing', 'objection-handling-techniques']}
+          slugs={['how-much-does-sales-training-cost', 'sales-training-roi', 'challenger-sales-training-cost', 'objection-handling-techniques']}
         />
       </section>
     </PostShell>

@@ -81,8 +81,8 @@ Check both blog indexes each run; they publish daily.
 | 33 | done 2026-12-05 /blog/pilot-success-criteria | How to Run a 30-Day AI Roleplay Pilot | pilot success criteria (row keyword ai roleplay pilot had no autocomplete demand on 5 Dec) | AI roleplay | Calls: pilot scope 13; autocomplete 5 Dec: pilot success criteria, template, examples |
 | 34 | done 2026-12-06 /blog/role-play-in-teaching | Role Play in Teaching: How to Use It in Teacher PD | role play in teaching | Education | Autocomplete |
 | 35 | done 2026-12-06 /blog/sales-training-for-beginners | Sales Training for Beginners: A Four-Week Plan | sales training for beginners | Core sales | Autocomplete |
-| 36 | todo | Retail Sales Training for New Store Staff | retail sales training | Retail | Calls: retail 3 |
-| 37 | todo | Challenger Sales Training Cost and Alternatives | challenger sales training cost | Pricing | Autocomplete |
+| 36 | done 2026-12-07 /blog/retail-sales-training | Retail Sales Training for New Store Staff | retail sales training | Retail | Calls: retail 3 |
+| 37 | done 2026-12-07 /blog/challenger-sales-training-cost | Challenger Sales Training Cost and Alternatives | challenger sales training cost | Pricing | Autocomplete |
 | 38 | todo | De-Escalation Training for Customer Service Teams | de-escalation training for customer service | Support | Autocomplete |
 | 39 | todo | Sales Coaching 1:1 Template for Managers | sales coaching template | Core coaching | Autocomplete |
 | 40 | todo | Financial Advisor Sales Training | financial advisor sales training | Finance | Autocomplete; calls: insurance/wealth |
@@ -120,6 +120,7 @@ Check both blog indexes each run; they publish daily.
 | 72 | todo | CUS in Nursing: What to Say When an Order Looks Wrong | cus nursing | Healthcare | Autocomplete 4 Dec: cus nursing, cus nursing example, cus nursing tool, cus words, cus method nursing; AHRQ defines it with one 10-second video and no written scripts |
 | 73 | todo | Debt Collection Scripts: Hardship, Disputes and Stop Requests, With Pass Marks | debt collection scripts | Fintech | Autocomplete 5 Dec: debt collection scripts, debt collection script pdf, debt collector script template, debt collection call scripts; top results for collections training (eMatrix, CICM, Arum) list modules but print no call wording |
 | 74 | todo | Pilot Program Evaluation Template for Training Tools | pilot program evaluation template | Buying | Autocomplete 5 Dec: pilot program evaluation, pilot program evaluation template, pilot plan template, pilot program proposal template |
+| 75 | todo | Retail Sales Associate Training Manual: What to Put in It, With a Template | retail sales associate training manual | Retail | Autocomplete 7 Dec: retail sales associate training manual, retail sales training manual pdf, retail sales training ppt; top results (YOOBIC, Disprz, Beekeeper) give module lists but no floor wording or pass marks |
 
 ## Key Files
 
