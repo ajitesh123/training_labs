@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'retail-sales-training',
+    title: 'Retail Sales Training for New Store Staff: Six Floor Moments, the Words for Each, and a Four-Week Practice Plan',
+    excerpt:
+      'Greet, discover, recommend, price, add-on and close: a weak and a stronger line for each, a pass mark per moment, course prices from $35 and a practice cost calculator.',
+    category: 'Training Guide',
+    readTime: '11 min read',
+    date: 'December 7, 2026',
+    featured: false,
+  },
+  {
+    slug: 'challenger-sales-training-cost',
+    title: 'Challenger Sales Training Cost in 2026: What Is Published, What Drives a Quote, and Cheaper Ways to Learn It',
+    excerpt:
+      'One priced item on the whole list: the $34 book. The four choices that move a quote, comparables from $297 to $3,970, the team hours a quote leaves out, and a cheaper path.',
+    category: 'Pricing Guide',
+    readTime: '11 min read',
+    date: 'December 7, 2026',
+    featured: false,
+  },
+  {
     slug: 'role-play-in-teaching',
     title: 'Role Play in Teaching: The Nine-Step Method, Examples by Subject and a Rubric to Grade It',
     excerpt:
