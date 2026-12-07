@@ -18,7 +18,7 @@ export default function RetailSalesTrainingPage() {
         date={meta.date}
         readTime={meta.readTime}
         title={post.title}
-        lede="Most new store staff get a day of policies, a login for the till and a few shifts shadowing someone. Then a shopper says “just looking” and they walk away. Here are the six moments of a store visit worth training, a line for each, what training costs, and a four-week plan that gets a new hire practiced before the busy Saturday."
+        lede="For most new store staff, retail sales training is a day of policies, a login for the till and a few shifts shadowing someone. Then a shopper says “just looking” and they walk away. Here are the six moments of a store visit worth training, a line for each, what training costs, and a four-week plan that gets a new hire practiced before the busy Saturday."
       />
       <StoreVisitHero />
 
