@@ -56,7 +56,7 @@ export function ChallengerTurns() {
   const { ref, inView } = useInView<HTMLDivElement>()
   const [style, setStyle] = useState<Style>('relationship')
   const live = useReplay(inView, style)
-  const step = useStepper(inView, TURNS.length, 1400, style)
+  const step = useStepper(inView, TURNS.length, 1100, style)
   const good = style === 'challenger'
 
   return (
@@ -100,7 +100,7 @@ export function ChallengerTurns() {
                     Seller: {r.line}
                   </p>
                   <span
-                    className={`tl-stamp self-start text-[9.5px] sm:self-end ${good ? 'text-stamp-green' : 'text-stamp-red'}`}
+                    className={`tl-stamp self-start justify-self-start text-[9.5px] sm:self-end sm:justify-self-end ${good ? 'text-stamp-green' : 'text-stamp-red'}`}
                     style={stampStyle(on, 0.8, i % 2 ? '4deg' : '-4deg')}
                   >
                     {r.stamp}

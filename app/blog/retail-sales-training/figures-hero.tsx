@@ -62,7 +62,7 @@ export function StoreVisitHero() {
                 Shopper: {m.shopper}
               </p>
               <span
-                className="tl-stamp mt-auto self-start text-[9px] text-stamp-green sm:text-[9.5px]"
+                className="tl-stamp mt-auto max-w-full self-start whitespace-normal text-[8.5px] leading-tight text-stamp-green sm:whitespace-nowrap sm:text-[9.5px]"
                 style={stampStyle(on, 0.9, i % 2 ? '4deg' : '-5deg')}
               >
                 {m.strongStamp}

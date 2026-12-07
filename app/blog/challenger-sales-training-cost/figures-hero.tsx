@@ -67,8 +67,8 @@ export function PriceSheetHero() {
       </div>
 
       <div className="tl-mono mt-4 grid grid-cols-2 gap-3 text-center text-[10px] font-semibold sm:text-[11px]">
-        <p className="border-2 border-ink bg-sheet py-1">Every course: book a demo</p>
-        <p className="border-2 border-ink bg-mint py-1">One item has a price</p>
+        <p className="border-2 border-ink bg-sheet py-1">{LINES.length - 1} quote only</p>
+        <p className="border-2 border-ink bg-mint py-1">1 with a price</p>
       </div>
     </div>
   )
