@@ -178,8 +178,9 @@ export function PracticeMinutes() {
             />
           </div>
           <p className="tl-mono mt-2 text-[10px] text-ink-2">
-            {Math.round(share)}% of {plan.minutes.toLocaleString('en-US')} plan minutes
-            {share > 100 ? ` · extra minutes billed at $0.10` : ''}
+            {share > 100
+              ? `${(total - plan.minutes).toLocaleString('en-US')} minutes over the plan’s ${plan.minutes.toLocaleString('en-US')} · extra minutes billed at $0.10`
+              : `${Math.round(share)}% of ${plan.minutes.toLocaleString('en-US')} plan minutes`}
             {reps > plan.seats ? ` · more than ${plan.seats} seats` : ''}
           </p>
         </div>

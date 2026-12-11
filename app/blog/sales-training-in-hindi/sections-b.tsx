@@ -125,8 +125,8 @@ export function PlanSection() {
       </p>
       <PracticeMinutes />
       <p>
-        With the example inputs, ten reps practicing 15 minutes a day for 20 days use 3,000 minutes, about 60 five-minute
-        practice calls each. The managers’ job is to listen to one recording per rep a day and pick the single line to fix
+        With the example inputs, ten reps practicing 15 minutes a day for 20 days use 3,000 minutes, just over the plan’s
+        2,990 and about 60 five-minute practice calls each. The managers’ job is to listen to one recording per rep a day and pick the single line to fix
         tomorrow. Teams in large contact centres can borrow the nesting structure from our{' '}
         <Link href="/blog/bpo-training-program" className={LINK}>
           BPO training program guide

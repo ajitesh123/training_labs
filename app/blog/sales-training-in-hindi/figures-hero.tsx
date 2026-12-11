@@ -60,24 +60,26 @@ export function MixedCallHero() {
                 <p className="text-[13px] font-semibold leading-snug text-ink motion-reduce:![clip-path:none]" style={printStyle(on, 0.1)}>
                   {t.customer}
                 </p>
-                {t.customerMeaning && <p className="mt-0.5 text-[11px] leading-snug text-ink-2">{t.customerMeaning}</p>}
+                {t.customerMeaning && <p className="mt-0.5 hidden text-[11px] leading-snug text-ink-2 sm:block">{t.customerMeaning}</p>}
               </div>
               <div
                 className={`flex flex-col border-2 border-ink p-2.5 ${on ? FILL[t.lang] : 'bg-paper'} ${
                   now ? 'shadow-[5px_5px_0_var(--color-ink)]' : ''
                 }`}
               >
-                <p className="tl-mono mb-1 text-[9.5px] font-bold text-ink-2">Counsellor</p>
+                <div className="mb-1 flex items-start justify-between gap-2">
+                  <p className="tl-mono text-[9.5px] font-bold text-ink-2">Counsellor</p>
+                  <span
+                    className="tl-stamp -mt-0.5 shrink-0 px-1.5 py-1 text-[8.5px] text-stamp-green"
+                    style={stampStyle(on, 1.4, i % 2 ? '4deg' : '-4deg')}
+                  >
+                    {t.stamp}
+                  </span>
+                </div>
                 <p className="text-[13px] leading-snug text-ink motion-reduce:![clip-path:none]" style={printStyle(on, 0.7)}>
                   {t.reply}
                 </p>
                 {t.replyMeaning && <p className="mt-0.5 hidden text-[11px] leading-snug text-ink-2 sm:block">{t.replyMeaning}</p>}
-                <span
-                  className="tl-stamp mt-2 self-start text-[9px] text-stamp-green"
-                  style={stampStyle(on, 1.4, i % 2 ? '4deg' : '-4deg')}
-                >
-                  {t.stamp}
-                </span>
               </div>
             </li>
           )
