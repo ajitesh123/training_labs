@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'sales-training-in-hindi',
+    title: 'Sales Training in Hindi and Hinglish: Scripts, Role Plays and a Four-Week Plan for Indian Sales Teams',
+    excerpt:
+      'Which language to train in, scripts written the way customers talk, five objections in Hinglish, a rupee drill in lakh, Hindi courses from free to ₹2,499 and a scored plan.',
+    category: 'Training Guide',
+    readTime: '11 min read',
+    date: 'December 11, 2026',
+    featured: false,
+  },
+  {
+    slug: 'financial-advisor-sales-training',
+    title: 'Financial Advisor Sales Training: Six Client Conversations, the Lines Compliance Will Not Let You Say, and a Practice Plan',
+    excerpt:
+      'The first meeting, the fee in dollars, the rollover and the market-drop call: a stronger line for each, what FINRA 2210 rules out, program prices and a six-week plan.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 11, 2026',
+    featured: false,
+  },
+  {
     slug: 'retail-sales-training',
     title: 'Retail Sales Training for New Store Staff: Six Floor Moments, the Words for Each, and a Four-Week Practice Plan',
     excerpt:

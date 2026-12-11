@@ -94,7 +94,7 @@ export default function InsuranceSalesTrainingPage() {
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
         <RelatedReading
-          slugs={['real-estate-sales-training', 'objection-handling-techniques', 'sales-onboarding-checklist', 'sales-coaching-techniques']}
+          slugs={['financial-advisor-sales-training', 'objection-handling-techniques', 'sales-onboarding-checklist', 'sales-coaching-techniques']}
         />
       </section>
     </PostShell>

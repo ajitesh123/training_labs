@@ -83,10 +83,10 @@ Check both blog indexes each run; they publish daily.
 | 35 | done 2026-12-06 /blog/sales-training-for-beginners | Sales Training for Beginners: A Four-Week Plan | sales training for beginners | Core sales | Autocomplete |
 | 36 | done 2026-12-07 /blog/retail-sales-training | Retail Sales Training for New Store Staff | retail sales training | Retail | Calls: retail 3 |
 | 37 | done 2026-12-07 /blog/challenger-sales-training-cost | Challenger Sales Training Cost and Alternatives | challenger sales training cost | Pricing | Autocomplete |
-| 38 | todo | De-Escalation Training for Customer Service Teams | de-escalation training for customer service | Support | Autocomplete |
-| 39 | todo | Sales Coaching 1:1 Template for Managers | sales coaching template | Core coaching | Autocomplete |
-| 40 | todo | Financial Advisor Sales Training | financial advisor sales training | Finance | Autocomplete; calls: insurance/wealth |
-| 41 | todo | Sales Training in Hindi and Hinglish: Role Play That Fits | sales training in hindi | India | Calls: Indian languages 12 |
+| 38 | skipped (sister site: https://www.toughtongueai.com/blog/customer-service-role-play-scenarios) | De-Escalation Training for Customer Service Teams | de-escalation training for customer service | Support | Autocomplete |
+| 39 | skipped (sister site: https://www.snapsdr.com/blog/sales-coaching-plan) | Sales Coaching 1:1 Template for Managers | sales coaching template | Core coaching | Autocomplete |
+| 40 | done 2026-12-11 /blog/financial-advisor-sales-training | Financial Advisor Sales Training | financial advisor sales training | Finance | Autocomplete; calls: insurance/wealth |
+| 41 | done 2026-12-11 /blog/sales-training-in-hindi | Sales Training in Hindi and Hinglish: Role Play That Fits | sales training in hindi | India | Calls: Indian languages 12 |
 | 42 | todo | Solar Sales Training: Bill Reading and Subsidy Objections | solar sales training | Energy | Calls: solar 1 |
 | 43 | todo | MEDDIC Certification: Cost, Options and How to Practice | meddic certification | Pricing | Autocomplete |
 | 44 | todo | Recruiter Training Program: Intake and Candidate Calls | recruiter training program | HR | Autocomplete |
@@ -121,6 +121,8 @@ Check both blog indexes each run; they publish daily.
 | 73 | todo | Debt Collection Scripts: Hardship, Disputes and Stop Requests, With Pass Marks | debt collection scripts | Fintech | Autocomplete 5 Dec: debt collection scripts, debt collection script pdf, debt collector script template, debt collection call scripts; top results for collections training (eMatrix, CICM, Arum) list modules but print no call wording |
 | 74 | todo | Pilot Program Evaluation Template for Training Tools | pilot program evaluation template | Buying | Autocomplete 5 Dec: pilot program evaluation, pilot program evaluation template, pilot plan template, pilot program proposal template |
 | 75 | todo | Retail Sales Associate Training Manual: What to Put in It, With a Template | retail sales associate training manual | Retail | Autocomplete 7 Dec: retail sales associate training manual, retail sales training manual pdf, retail sales training ppt; top results (YOOBIC, Disprz, Beekeeper) give module lists but no floor wording or pass marks |
+| 76 | todo | Sales Pitch in Hindi: Scripts for Insurance, Loans and Credit Cards | sales pitch in hindi | India | Autocomplete 11 Dec: sales pitch in hindi, sales pitch script in hindi, insurance sales pitch in hindi, loan sales pitch in hindi, personal loan sales pitch in hindi, credit card sales pitch in hindi; top results for sales training in hindi (LearnVern, TsMadaan, IID) are video courses with no written pitch lines |
+| 77 | todo | How to Ask for Referrals as a Financial Advisor (and Why Asking Less Works) | how to ask for referrals as a financial advisor | Finance | Autocomplete 11 Dec: how to ask for referrals as a financial advisor, financial advisor referral script; Kitces Research 2026 Figure 5.7: practices that never asked had 5.4% referral-driven growth vs 3.0% for those asking more than once a year |
 
 ## Key Files
 
