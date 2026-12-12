@@ -113,7 +113,11 @@ export function RealCostSection() {
       </p>
       <p>
         Check the renewal too. <ExtLink href={SRC.meddicFaq}>MEDDIC Academy</ExtLink> sells a year of access that
-        renews at a lower price unless you cancel, and you can cancel on day one and keep the full year.
+        renews at a lower price unless you cancel, and you can cancel on day one and keep the full year. Our{' '}
+        <Link href="/blog/meddic-certification" className={LINK}>
+          MEDDIC certification guide
+        </Link>{' '}
+        compares every level.
       </p>
     </Section>
   )

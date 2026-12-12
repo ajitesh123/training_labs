@@ -30,7 +30,12 @@ export function SecondNoSection() {
         do-not-call list. Most business-to-business calls are exempt from the rule, but calls to a business
         line that sell to an employee for their own use are not. Whatever your market, the reply is the same:
         confirm, apologize for the interruption, and log the request before the next dial. This is a summary,
-        not legal advice; check the rules for your country and industry.
+        not legal advice; check the rules for your country and industry. Selling at someone’s home has its own rules,
+        which our{' '}
+        <Link href="/blog/solar-sales-training" className={LINK}>
+          solar sales training guide
+        </Link>{' '}
+        covers.
       </p>
       <p>
         Put the stop rule in the script itself, in writing. New reps often believe that persistence means

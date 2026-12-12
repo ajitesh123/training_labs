@@ -87,8 +87,8 @@ Check both blog indexes each run; they publish daily.
 | 39 | skipped (sister site: https://www.snapsdr.com/blog/sales-coaching-plan) | Sales Coaching 1:1 Template for Managers | sales coaching template | Core coaching | Autocomplete |
 | 40 | done 2026-12-11 /blog/financial-advisor-sales-training | Financial Advisor Sales Training | financial advisor sales training | Finance | Autocomplete; calls: insurance/wealth |
 | 41 | done 2026-12-11 /blog/sales-training-in-hindi | Sales Training in Hindi and Hinglish: Role Play That Fits | sales training in hindi | India | Calls: Indian languages 12 |
-| 42 | todo | Solar Sales Training: Bill Reading and Subsidy Objections | solar sales training | Energy | Calls: solar 1 |
-| 43 | todo | MEDDIC Certification: Cost, Options and How to Practice | meddic certification | Pricing | Autocomplete |
+| 42 | done 2026-12-12 /blog/solar-sales-training | Solar Sales Training: Bill Reading and Subsidy Objections | solar sales training | Energy | Calls: solar 1 |
+| 43 | done 2026-12-12 /blog/meddic-certification | MEDDIC Certification: Cost, Options and How to Practice | meddic certification | Pricing | Autocomplete |
 | 44 | todo | Recruiter Training Program: Intake and Candidate Calls | recruiter training program | HR | Autocomplete |
 | 45 | todo | Why Sales Training Fades, and a Reinforcement Plan That Holds | sales training reinforcement | Core coaching | Calls: classroom fades 3 |
 | 46 | todo | Medical Device Sales Training | medical device sales training | Healthcare | Autocomplete |
@@ -123,6 +123,8 @@ Check both blog indexes each run; they publish daily.
 | 75 | todo | Retail Sales Associate Training Manual: What to Put in It, With a Template | retail sales associate training manual | Retail | Autocomplete 7 Dec: retail sales associate training manual, retail sales training manual pdf, retail sales training ppt; top results (YOOBIC, Disprz, Beekeeper) give module lists but no floor wording or pass marks |
 | 76 | todo | Sales Pitch in Hindi: Scripts for Insurance, Loans and Credit Cards | sales pitch in hindi | India | Autocomplete 11 Dec: sales pitch in hindi, sales pitch script in hindi, insurance sales pitch in hindi, loan sales pitch in hindi, personal loan sales pitch in hindi, credit card sales pitch in hindi; top results for sales training in hindi (LearnVern, TsMadaan, IID) are video courses with no written pitch lines |
 | 77 | todo | How to Ask for Referrals as a Financial Advisor (and Why Asking Less Works) | how to ask for referrals as a financial advisor | Finance | Autocomplete 11 Dec: how to ask for referrals as a financial advisor, financial advisor referral script; Kitces Research 2026 Figure 5.7: practices that never asked had 5.4% referral-driven growth vs 3.0% for those asking more than once a year |
+| 78 | todo | Solar Sales Pitch Script for 2026: Door, Table and Follow-Up, Without the Tax Credit | solar sales pitch script | Energy | Autocomplete 12 Dec: solar sales pitch script, solar sales pitch example, solar sales script pdf, door to door solar sales pitch, best solar sales script; the federal homeowner credit ended Dec 31, 2025, and a popular course FAQ still taught it on 12 Dec |
+| 79 | todo | MEDDIC Discovery Questions: What to Ask for Each Letter, With Pass Marks | meddic discovery questions | Core sales | Autocomplete 12 Dec: meddic questions to ask, meddic discovery questions, meddic qualification questions, meddic identify pain questions; top results list questions but not what counts as an answer |
 
 ## Key Files
 

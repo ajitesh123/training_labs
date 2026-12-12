@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'solar-sales-training',
+    title: 'Solar Sales Training for 2026: Read the Bill, Say the Number Without the 30% Credit, and Practice the Kitchen Table',
+    excerpt:
+      'The federal homeowner credit is gone. How to read a bill, say the honest number, answer five objections, redline a script that invites a lawsuit, and drill it in four weeks.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 12, 2026',
+    featured: false,
+  },
+  {
+    slug: 'meddic-certification',
+    title: 'MEDDIC Certification in 2026: What It Costs, What You Do to Pass, and How to Practice the Part It Skips',
+    excerpt:
+      'Prices from $0 to $3,970, what each certificate makes you do, the 2026 court ruling on the name, when it is worth paying, and eight questions to practice out loud.',
+    category: 'Pricing Guide',
+    readTime: '11 min read',
+    date: 'December 12, 2026',
+    featured: false,
+  },
+  {
     slug: 'sales-training-in-hindi',
     title: 'Sales Training in Hindi and Hinglish: Scripts, Role Plays and a Four-Week Plan for Indian Sales Teams',
     excerpt:
