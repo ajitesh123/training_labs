@@ -53,7 +53,7 @@ export function NameTimeline() {
                     on ? `translate-x-0 opacity-100 ${s.stamp ? 'bg-mint shadow-[5px_5px_0_var(--color-ink)]' : 'bg-paper'}` : 'translate-x-3 bg-paper opacity-30'
                   }`}
                 >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className={`flex flex-wrap items-center justify-between gap-2.5 ${s.stamp ? 'mb-3' : ''}`}>
                     <p className="text-[15px] font-semibold text-ink">{s.what}</p>
                     {s.stamp && (
                       <span className="tl-stamp text-[10px] text-stamp-green" style={stampStyle(on, 0.5, '-4deg')}>

@@ -53,7 +53,7 @@ export function RedlineScript() {
 
   return (
     <Figure
-      title="Redline the script: six lines that get companies sued, and what to say instead"
+      title="Redline the script: six lines regulators warn about, and what to say instead"
       caption="The struck lines are written for this guide, modelled on patterns regulators describe; they are not quotes from any company. This is training material, not legal advice: have counsel in your state read your script."
       source="FTC Consumer Advice; IRS; US Treasury consumer advisory, all read December 2026."
     >

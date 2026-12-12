@@ -63,7 +63,7 @@ export function RenewalMath() {
               <div key={r.name}>
                 <div className="mb-1.5 flex items-baseline justify-between gap-3 text-sm">
                   <span className="text-ink">
-                    {r.name} <span className="tl-mono ml-1 text-[10px] text-ink-2">{r.note}</span>
+                    {r.name} <span className="tl-mono block text-[10px] text-ink-2 sm:ml-1 sm:inline">{r.note}</span>
                   </span>
                   <CountUp value={r.total} start={inView} format={usd} className="shrink-0 font-mono font-semibold text-ink" />
                 </div>
@@ -73,7 +73,7 @@ export function RenewalMath() {
                     style={{ width: inView ? `${firstPct}%` : '0%', transitionDelay: `${i * 80}ms` }}
                   />
                   <div
-                    className={`h-full bg-butter transition-[width] duration-700 ease-out motion-reduce:transition-none ${restPct > 0 ? 'border-r-2 border-ink' : ''}`}
+                    className={`h-full bg-butter transition-[width] duration-700 ease-out motion-reduce:transition-none ${restPct > 0 && firstPct + restPct < 99.9 ? 'border-r-2 border-ink' : ''}`}
                     style={{ width: inView ? `${restPct}%` : '0%', transitionDelay: `${i * 80}ms` }}
                   />
                 </div>

@@ -17,7 +17,7 @@ export default function MeddicCertificationPage() {
         date={meta.date}
         readTime={meta.readTime}
         title={post.title}
-        lede="A MEDDIC certification costs less than most sales training and takes an afternoon or two. What it proves is narrower than the name suggests: most levels test whether you know the letters, not whether you can ask a buyer about them. Here are the prices, what each one makes you do, who can call theirs official after a 2026 court ruling, and a four-week plan for the rest."
+        lede="A MEDDIC certification is one of the cheaper things you can buy in sales training, and it takes an afternoon or two. What it proves is narrower than the name suggests: most levels test whether you know the letters, not whether you can ask a buyer about them. Here are the prices, what each one makes you do, who can call theirs official after a 2026 court ruling, and a four-week plan for the rest."
       />
       <CertificateHero />
 

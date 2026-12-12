@@ -41,9 +41,9 @@ export function QuestionsSection() {
   return (
     <Section id="questions" title="The eight MEDDPICC questions, asked so a buyer answers">
       <p>
-        Each letter is a thing you need to know about a deal, and the only way to know it is to ask someone. Most reps can
-        recite the letters after an hour. What goes wrong is the wording. “Are you the decision maker?” is technically a
-        question about the economic buyer, and almost everyone answers yes.
+        Each letter is a thing you need to know about a deal, and the only way to know it is to ask someone. The letters
+        take an hour to learn. What goes wrong is the wording. “Are you the decision maker?” is technically a question about
+        the economic buyer, and it is very easy to answer yes to when the truth is no.
       </p>
       <LetterDrill />
       <p>
@@ -71,8 +71,8 @@ export function EvidenceSection() {
       <p>
         Three facts out of eight is not a bad deal. It is an early one with a date on it that nobody on the buyer’s side
         has agreed to. The inspection also writes the rep’s to-do list: get a number for what a late load costs, find out
-        how to meet the CFO, and call procurement. Managers who run this once a week teach more MEDDIC than a course does,
-        and our{' '}
+        how to meet the CFO, and call procurement. A manager who runs this once a week is teaching MEDDIC on live deals,
+        which no course can do for you, and our{' '}
         <Link href="/blog/sales-coaching-framework" className={LINK}>
           sales coaching framework
         </Link>{' '}

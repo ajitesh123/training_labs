@@ -35,7 +35,7 @@ function sentence(i: Inputs, gap: number, cross: number | null): string {
   const diff = usd(Math.abs(gap))
   if (Math.round(gap) <= 0) return `“In year one you’d pay about ${diff} a month less than today. Here’s what that assumes about your rate.”`
   if (cross === null) return `“On these terms you’d pay about ${diff} a month more, and I can’t show you a year when that flips. I wouldn’t sign this one.”`
-  return `“In year one you’d pay about ${diff} a month more than today. If your rate rises ${pct1(i.growth)} a year, solar is cheaper from year ${cross}. If rates stay flat, it may never be.”`
+  return `“In year one you’d pay about ${diff} a month more than today. If your rate rises ${i.growth}% a year, solar is cheaper from year ${cross}. If rates stay flat, it may never be.”`
 }
 
 export function HonestNumber() {

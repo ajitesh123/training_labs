@@ -67,14 +67,15 @@ export function IndiaSection() {
       <p>
         In India the subsidy is alive, and the skill is saying it precisely. Under PM Surya Ghar the central government
         pays <ExtLink href={SRC.pmSurya}>₹30,000 per kW for the first 2 kW and ₹18,000 for the third</ExtLink>, with the
-        total capped at ₹78,000. The portal says the scheme closes on March 31, 2027. Two mistakes are common in practice
-        calls: multiplying the subsidy by the system size, and talking about it as money off today’s price.
+        total capped at ₹78,000. The portal says the scheme closes on March 31, 2027. Two mistakes to drill out: multiplying
+        the subsidy by the system size, and talking about it as money off today’s price.
       </p>
       <SubsidyBlocks />
       <p>
         The money is{' '}
         <ExtLink href={SRC.pmDbt}>paid into the household’s bank account after installation and inspection</ExtLink>, so
-        a family choosing a 5 kW system needs to fund the full price first and expect ₹78,000 back, not ₹1,50,000. Say the
+        a family choosing a 5 kW system needs the full price up front, in cash or as a loan, and gets ₹78,000 back, not
+        ₹1,50,000. Say the
         price, then the subsidy, then the difference, in that order. A weak line is “सरकार पैसा दे रही है, almost
         free.” A stronger one is “पूरा price यह है, subsidy ₹78,000 बाद में आपके bank account में आएगी.” Our guide to{' '}
         <Link href="/blog/sales-training-in-hindi" className={LINK}>

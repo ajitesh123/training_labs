@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { CountUp, Figure, Segmented, useInView } from '@/components/blog/figures'
 import { LETTERS } from './content'
 import { printStyle, stampStyle, useReplay, useStepper } from './fx'
@@ -88,14 +88,28 @@ const CLAIMS: Claim[] = [
 const FACTS = CLAIMS.filter((c) => c.fact).length
 
 type View = 'crm' | 'asked'
+const REVEAL_MS = 3200
 
 export function FactOrHope() {
   const { ref, inView } = useInView<HTMLDivElement>(0.2)
   const [view, setView] = useState<View>('crm')
+  const [touched, setTouched] = useState(false)
   const step = useStepper(inView, CLAIMS.length, view === 'crm' ? 120 : 480, view)
   const flipped = (i: number) => view === 'asked' && step > i
   const lost = view === 'asked' ? CLAIMS.slice(0, step).filter((c) => !c.fact).length : 0
   const done = step >= CLAIMS.length
+
+  // Plays the reveal once on its own; a click or reduced motion leaves it to the reader.
+  useEffect(() => {
+    if (!inView || touched || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const id = window.setTimeout(() => setView('asked'), REVEAL_MS)
+    return () => window.clearTimeout(id)
+  }, [inView, touched])
+
+  const pick = (v: View) => {
+    setTouched(true)
+    setView(v)
+  }
 
   return (
     <Figure
@@ -107,7 +121,7 @@ export function FactOrHope() {
           <Segmented<View>
             label="Deal view"
             value={view}
-            onChange={setView}
+            onChange={pick}
             options={[
               { value: 'crm', label: 'What the CRM says' },
               { value: 'asked', label: 'Ask who said so' },

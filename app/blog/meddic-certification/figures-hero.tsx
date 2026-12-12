@@ -52,11 +52,11 @@ export function CertificateHero() {
           </MarkRow>
 
           <div className="relative">
-            <MarkRow label="Asked a buyer, out loud, with pushback" count={0} start={inView} tone="empty">
+            <MarkRow label="Asked a buyer out loud" count={0} start={inView} tone="empty">
               {() => null}
             </MarkRow>
             <div className="pointer-events-none absolute inset-x-0 bottom-0 flex h-9 items-center justify-center sm:h-12">
-              <span className="tl-stamp bg-sheet text-[10px] text-stamp-red sm:text-[13px]" style={stampStyle(done, 0, '-4deg')}>
+              <span className="tl-stamp bg-sheet text-[10px] text-stamp-red sm:text-[13px]" style={{ ...stampStyle(done, 0, '-4deg'), mixBlendMode: 'normal' }}>
                 Not on the test
               </span>
             </div>
@@ -86,7 +86,7 @@ function MarkRow({ label, count, start, tone, children }: MarkRowProps) {
     <div className="mt-4">
       <p className="tl-mono mb-1.5 flex items-baseline justify-between gap-3 text-[10px] font-semibold text-ink sm:text-[11px]">
         <span>{label}</span>
-        <span>
+        <span className="shrink-0 whitespace-nowrap">
           <CountUp value={count} start={start} durationMs={150} /> / {N}
         </span>
       </p>

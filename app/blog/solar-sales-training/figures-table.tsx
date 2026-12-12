@@ -101,7 +101,7 @@ export function KitchenTable() {
                     mine ? (t.ok ? 'bg-mint' : 'bg-peach') : 'bg-paper'
                   } ${on ? 'translate-y-0 opacity-100' : 'translate-y-3 opacity-0'}`}
                 >
-                  <div className="mb-1 flex items-center justify-between gap-3">
+                  <div className={`flex items-center justify-between gap-3 ${t.tag ? 'mb-3' : 'mb-1'}`}>
                     <p className="tl-mono text-[10px] font-semibold text-ink-2">{mine ? 'Rep' : 'Homeowner'}</p>
                     {t.tag && (
                       <span

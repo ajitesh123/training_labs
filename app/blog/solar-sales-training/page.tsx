@@ -17,7 +17,7 @@ export default function SolarSalesTrainingPage() {
         date={meta.date}
         readTime={meta.readTime}
         title={post.title}
-        lede="A lot of solar sales training was recorded when the IRS was paying 30% of the bill. That ended, the price did not, and state attorneys general are now reading sales scripts. Here is what to train instead: the bill, the honest number, five objections, the lines you cannot say, and a four-week plan to practice all of it."
+        lede="A lot of solar sales training was recorded when the IRS was paying 30% of the bill. That ended, the panels cost the same, and state attorneys general are now reading sales scripts. Here is what to train instead: the bill, the honest number, five objections, the lines you cannot say, and a four-week plan to practice all of it."
       />
       <RoofQuoteHero />
 
