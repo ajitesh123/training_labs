@@ -90,7 +90,11 @@ export default function SalesTrainingRoiPage() {
           Revenue moves slowly and for many reasons. The levels below give you evidence along the
           way, and they tell you where a program broke if the revenue never comes. If reps passed
           the role-play (level 2) but never used the skill on calls (level 3), the problem is
-          reinforcement, not content.
+          reinforcement, not content. Our post on{' '}
+          <Link href="/blog/why-sales-training-fails" className={LINK}>
+            why sales training fails
+          </Link>{' '}
+          has an eight-week follow-up plan for that.
         </p>
         <LevelLadder />
         <p>

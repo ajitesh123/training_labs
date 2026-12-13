@@ -174,7 +174,11 @@ export function SemesterPlanSection() {
         </li>
         <li>
           <strong>Weeks 9 and 10, employer day.</strong> “Ready” students sit a panel of alumni or recruiters.
-          Everyone else gets a second staff mock.
+          Everyone else gets a second staff mock. Send panelists the{' '}
+          <Link href="/blog/recruiter-training-program#questions" className={LINK}>
+            questions a recruiter should not ask
+          </Link>{' '}
+          beforehand.
         </li>
       </ol>
       <p>

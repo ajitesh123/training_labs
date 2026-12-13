@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'why-sales-training-fails',
+    title: 'Why Sales Training Fails: What the 87% Statistic Really Said, Six Places It Breaks, and an Eight-Week Plan to Fix It',
+    excerpt:
+      'We followed the 87% statistic back to 1979. It was about missing coaching, not bad memory. Six causes to check, when to follow up, and an eight-week plan with its hours.',
+    category: 'Coaching Guide',
+    readTime: '12 min read',
+    date: 'December 13, 2026',
+    featured: false,
+  },
+  {
+    slug: 'recruiter-training-program',
+    title: 'Recruiter Training Program: Five Conversations to Practice, the Questions You Cannot Ask, and a Six-Week Plan',
+    excerpt:
+      'Intake, first call, screen, offer and counteroffer: the wording for each, a quiz on the questions a recruiter should not ask, a gated six-week plan and course prices.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 13, 2026',
+    featured: false,
+  },
+  {
     slug: 'solar-sales-training',
     title: 'Solar Sales Training for 2026: Read the Bill, Say the Number Without the 30% Credit, and Practice the Kitchen Table',
     excerpt:

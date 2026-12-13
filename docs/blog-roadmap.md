@@ -89,8 +89,8 @@ Check both blog indexes each run; they publish daily.
 | 41 | done 2026-12-11 /blog/sales-training-in-hindi | Sales Training in Hindi and Hinglish: Role Play That Fits | sales training in hindi | India | Calls: Indian languages 12 |
 | 42 | done 2026-12-12 /blog/solar-sales-training | Solar Sales Training: Bill Reading and Subsidy Objections | solar sales training | Energy | Calls: solar 1 |
 | 43 | done 2026-12-12 /blog/meddic-certification | MEDDIC Certification: Cost, Options and How to Practice | meddic certification | Pricing | Autocomplete |
-| 44 | todo | Recruiter Training Program: Intake and Candidate Calls | recruiter training program | HR | Autocomplete |
-| 45 | todo | Why Sales Training Fades, and a Reinforcement Plan That Holds | sales training reinforcement | Core coaching | Calls: classroom fades 3 |
+| 44 | done 2026-12-13 /blog/recruiter-training-program | Recruiter Training Program: Intake and Candidate Calls | recruiter training program | HR | Autocomplete |
+| 45 | done 2026-12-13 /blog/why-sales-training-fails | Why Sales Training Fades, and a Reinforcement Plan That Holds | why sales training fails (row keyword sales training reinforcement had no autocomplete demand on 13 Dec) | Core coaching | Calls: classroom fades 3; autocomplete 13 Dec: why sales training fails |
 | 46 | todo | Medical Device Sales Training | medical device sales training | Healthcare | Autocomplete |
 | 47 | todo | Negotiation Training for Sales Teams | negotiation training for sales | Core sales | Autocomplete |
 | 48 | todo | Clinical Communication Skills Practice for Frontline Staff | clinical communication skills training | Healthcare | Calls: diagnostics 2 |
@@ -125,6 +125,8 @@ Check both blog indexes each run; they publish daily.
 | 77 | todo | How to Ask for Referrals as a Financial Advisor (and Why Asking Less Works) | how to ask for referrals as a financial advisor | Finance | Autocomplete 11 Dec: how to ask for referrals as a financial advisor, financial advisor referral script; Kitces Research 2026 Figure 5.7: practices that never asked had 5.4% referral-driven growth vs 3.0% for those asking more than once a year |
 | 78 | todo | Solar Sales Pitch Script for 2026: Door, Table and Follow-Up, Without the Tax Credit | solar sales pitch script | Energy | Autocomplete 12 Dec: solar sales pitch script, solar sales pitch example, solar sales script pdf, door to door solar sales pitch, best solar sales script; the federal homeowner credit ended Dec 31, 2025, and a popular course FAQ still taught it on 12 Dec |
 | 79 | todo | MEDDIC Discovery Questions: What to Ask for Each Letter, With Pass Marks | meddic discovery questions | Core sales | Autocomplete 12 Dec: meddic questions to ask, meddic discovery questions, meddic qualification questions, meddic identify pain questions; top results list questions but not what counts as an answer |
+| 80 | todo | Recruiter Intake Meeting Questions: A Form, and What to Ask When the Answer Is Vague | recruiter intake meeting | HR | Autocomplete 13 Dec: recruiter intake meeting form, recruiting intake meeting template, recruiting intake meeting questions, hiring manager intake meeting questions, recruiter intake meeting with hiring manager; AIHR gives intake 3 of 43 course hours |
+| 81 | todo | Recruiter Phone Screen Questions: What to Ask, Score and Never Ask | recruiter phone screen questions | HR | Autocomplete 13 Dec: recruiter phone screen questions, recruiter phone screen template, recruiter phone screen tips; Sackett and others (2022) put structured interviews at .42 validity against .19 for unstructured |
 
 ## Key Files
 
