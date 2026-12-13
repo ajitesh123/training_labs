@@ -125,7 +125,7 @@ function QuestionCard({ card, index, on, pick, onPick, onNext }: QuestionCardPro
   const ok = pick === card.verdict
   const last = index === CARDS.length - 1
   return (
-    <div className="sm:min-h-[318px]">
+    <div className="sm:min-h-[300px]">
       <div
         className={`relative border-2 border-ink bg-butter px-4 pb-5 pt-4 shadow-[5px_5px_0_var(--color-ink)] sm:px-6 ${
           on ? 'motion-safe:animate-[tl-pop_0.45s_ease-out_both]' : 'opacity-0'
@@ -156,6 +156,13 @@ function QuestionCard({ card, index, on, pick, onPick, onNext }: QuestionCardPro
           )}
         </div>
       </div>
+      {!pick && (
+        <div className="mt-5 hidden gap-3 sm:grid">
+          <p className="border-2 border-dashed border-ink/40 p-3.5 pb-9 text-[14px] text-ink-2">
+            Answer first. The reason lands here, with a safer way to ask if there is one.
+          </p>
+        </div>
+      )}
       {pick && (
         <div className="mt-5 grid gap-3 motion-safe:animate-[tl-pop_0.4s_0.25s_ease-out_both]">
           {card.instead && (

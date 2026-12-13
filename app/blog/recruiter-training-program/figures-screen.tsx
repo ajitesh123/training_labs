@@ -95,6 +95,7 @@ export function TwoNotes() {
             </ul>
           </div>
           <div
+            key={`reply-${view}`}
             className={`flex flex-col border-2 border-ink p-3.5 transition-[opacity,transform] duration-500 ease-out motion-reduce:transition-none ${
               n.ok ? 'bg-mint' : 'bg-peach'
             } ${step > n.lines.length ? 'translate-y-0 opacity-100' : 'translate-y-3 opacity-0'}`}

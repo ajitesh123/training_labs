@@ -15,8 +15,8 @@ const LAST = SLOTS + 1
 
 // Pin positions in percent, for three columns (wide) and two columns (phones).
 type Pin = [number, number]
-const WIDE: Pin[] = [[16.6, 3], [50, 3], [83.4, 3], [16.6, 53.5], [50, 53.5], [83.4, 53.5]]
-const NARROW: Pin[] = [[25, 2], [75, 2], [25, 35.5], [75, 35.5], [25, 69], [75, 69]]
+const WIDE: Pin[] = [[16.6, 3.5], [50, 3.5], [83.4, 3.5], [16.6, 57.2], [50, 57.2], [83.4, 57.2]]
+const NARROW: Pin[] = [[25, 2.9], [75, 2.9], [25, 37.6], [75, 37.6], [25, 72.4], [75, 72.4]]
 
 export function CallBoardHero() {
   const { ref, inView } = useInView<HTMLDivElement>(0.15)

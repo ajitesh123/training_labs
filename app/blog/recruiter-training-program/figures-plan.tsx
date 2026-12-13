@@ -67,7 +67,13 @@ export function WeekLadder() {
             <li key={p.key} className="flex items-center gap-2">
               <span className={`h-3 w-3 border-[1.5px] border-ink ${p.fill}`} />
               {p.label}
-              <CountUp value={w.hours[p.key]} start={inView} durationMs={400} className="font-mono font-semibold text-ink" />h
+              <CountUp
+                value={w.hours[p.key]}
+                start={inView}
+                durationMs={400}
+                format={(n) => `${Math.round(n)}h`}
+                className="font-mono font-semibold text-ink"
+              />
             </li>
           ))}
         </ul>

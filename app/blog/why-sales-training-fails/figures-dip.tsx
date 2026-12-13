@@ -68,7 +68,7 @@ export function ResultsDip() {
           <p className="tl-mono absolute left-2.5 top-2 text-[10px] font-semibold text-ink-2">Results on calls ↑</p>
           <p className="tl-mono absolute bottom-2 right-2.5 text-[10px] font-semibold text-ink-2">Weeks after training →</p>
           <div className="absolute inset-x-0 border-t-2 border-dashed border-ink/35" style={{ top: `${BASE}%` }} />
-          <p className="tl-mono absolute left-2.5 text-[9.5px] text-ink-2" style={{ top: `calc(${BASE}% + 6px)` }}>
+          <p className="tl-mono absolute right-2.5 text-[9.5px] text-ink-2" style={{ top: `calc(${BASE}% + 16px)` }}>
             The old way
           </p>
           <div

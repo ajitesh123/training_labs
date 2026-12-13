@@ -101,7 +101,7 @@ export function VagueBrief() {
 
         <div className="grid gap-4 sm:grid-cols-[1.15fr_1fr]">
           <div className="flex min-h-[212px] flex-col gap-3">
-            <div className="border-2 border-ink bg-sheet p-3.5">
+            <div className="border-2 border-ink bg-sheet p-3.5 sm:min-h-[122px]">
               <p className="tl-mono mb-1.5 text-[10px] font-semibold text-ink-2">The recruiter asks</p>
               {blank ? (
                 <p className="text-[15.5px] leading-snug text-ink-2">Nothing yet. Pick a vague word above.</p>
@@ -111,12 +111,19 @@ export function VagueBrief() {
                 </p>
               )}
             </div>
-            <div className="border-2 border-ink bg-butter p-3.5">
+            <div className="border-2 border-ink bg-butter p-3.5 sm:min-h-[104px]">
               <p className="tl-mono mb-1.5 text-[10px] font-semibold text-ink-2">Written on the brief</p>
               <p className="text-[14.5px] leading-snug text-ink motion-reduce:![clip-path:none]" style={printStyle(live, 0.6)}>
                 {blank ? '' : w.note}
               </p>
             </div>
+            <button
+              type="button"
+              onClick={reset}
+              className="tl-mono cursor-pointer self-start border-2 border-ink bg-sheet px-3 py-1.5 text-[11px] font-semibold text-ink hover:bg-butter sm:mt-auto"
+            >
+              Start again with the vague brief
+            </button>
           </div>
 
           <div className="border-2 border-ink bg-paper p-3.5">
@@ -146,13 +153,6 @@ export function VagueBrief() {
             </dl>
           </div>
         </div>
-        <button
-          type="button"
-          onClick={reset}
-          className="tl-mono mt-4 cursor-pointer border-2 border-ink bg-sheet px-3 py-1.5 text-[11px] font-semibold text-ink hover:bg-butter"
-        >
-          Start again with the vague brief
-        </button>
       </div>
     </Figure>
   )

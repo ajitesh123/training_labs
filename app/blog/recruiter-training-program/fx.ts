@@ -33,23 +33,26 @@ export function useReplay(on: boolean, key: string) {
   return live
 }
 
-/** Steps 0..max, one every `ms` once `on`; restarts when `key` changes. Reduced motion jumps to max. */
+/**
+ * Steps 0..max, one every `ms` once `on`; restarts when `key` changes. A count that belongs to the
+ * previous key reads as 0, so a new view never flashes its ending. Reduced motion jumps to max.
+ */
 export function useStepper(on: boolean, max: number, ms: number, key: string) {
-  const [step, setStep] = useState(0)
+  const [state, setState] = useState({ key, n: 0 })
   useEffect(() => {
     if (!on) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setStep(max)
+      setState({ key, n: max })
       return
     }
-    setStep(0)
+    setState({ key, n: 0 })
     let n = 0
     const id = window.setInterval(() => {
       n += 1
-      setStep(n)
+      setState({ key, n })
       if (n >= max) window.clearInterval(id)
     }, ms)
     return () => window.clearInterval(id)
   }, [on, max, ms, key])
-  return step
+  return state.key === key ? state.n : 0
 }

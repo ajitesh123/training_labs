@@ -11,7 +11,7 @@ type Partner = 'manager' | 'other'
 const WORKSHOP_H = 16
 const PRACTICE_MIN = 15
 const CLIP_MIN = 10
-const hours = (n: number) => `${n < 10 ? n.toFixed(1) : Math.round(n)} h`
+const hours = (n: number) => `${n < 0.05 ? 0 : n < 10 ? n.toFixed(1) : Math.round(n)} h`
 const count = (n: number) => `${n}`
 
 export function FollowUpHours() {

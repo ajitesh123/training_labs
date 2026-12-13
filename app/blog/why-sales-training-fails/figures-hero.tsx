@@ -48,14 +48,14 @@ export function StatTrailHero() {
             return (
               <li key={v.year} className="grid grid-cols-3 sm:grid-cols-[0.9fr_1fr_1.15fr_0.95fr]">
                 <div
-                  className={`col-span-3 border-b-2 border-dashed border-ink/25 px-3 py-2 transition-opacity duration-300 sm:col-span-1 sm:border-b-0 sm:border-r-2 sm:border-dashed sm:py-3 ${
+                  className={`col-span-3 border-b-2 border-dashed border-ink/25 px-3 py-2 transition-opacity duration-300 sm:col-span-1 sm:border-b-0 sm:py-3 ${
                     step > at ? 'opacity-100' : 'opacity-25'
                   }`}
                 >
                   <p className="font-mono text-[17px] font-bold leading-none text-ink sm:text-[20px]">{v.year}</p>
                   <p className="mt-1 text-[11.5px] leading-snug text-ink-2">{v.where}</p>
                 </div>
-                <Cell text={v.lost} on={step > at + 1} />
+                <Cell text={v.lost} on={step > at + 1} edge="border-l-0 sm:border-l-2" />
                 {v.unless ? (
                   <Cell text={v.unless} on={step > at + 2} fill="bg-mint" strong />
                 ) : (
@@ -96,12 +96,12 @@ export function StatTrailHero() {
   )
 }
 
-function Cell({ text, on, fill = '', strong = false }: { text: string; on: boolean; fill?: string; strong?: boolean }) {
+type CellProps = { text: string; on: boolean; fill?: string; strong?: boolean; edge?: string }
+
+function Cell({ text, on, fill = '', strong = false, edge = 'border-l-2' }: CellProps) {
   return (
     <div
-      className={`flex items-center border-l-2 border-dashed border-ink/25 px-2 py-2.5 transition-colors duration-300 first:border-l-0 sm:px-3 ${
-        on ? fill : ''
-      }`}
+      className={`flex items-center border-dashed border-ink/25 px-2 py-2.5 transition-colors duration-300 sm:px-3 ${edge} ${on ? fill : ''}`}
     >
       <p
         className={`text-[12.5px] leading-snug text-ink motion-reduce:![clip-path:none] sm:text-[14.5px] ${strong ? 'font-semibold' : ''}`}

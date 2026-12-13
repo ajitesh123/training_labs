@@ -57,7 +57,7 @@ export function PlanSection() {
       </p>
       <WeekLadder />
       <p>
-        Agency desks should add a seventh conversation in week three or four: winning the client and agreeing the fee. If
+        Agency desks should add a sixth conversation in week three or four: winning the client and agreeing the fee. If
         you hire in groups, borrow the structure in our{' '}
         <Link href="/blog/bpo-training-program" className={LINK}>
           BPO training program

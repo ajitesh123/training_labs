@@ -51,7 +51,7 @@ export function IntakeSection() {
       </p>
       <VagueBrief />
       <p>
-        Every question in that figure does the same thing: it asks for a person or an event instead of an adjective. “Who
+        Most of those questions ask for a person or an event instead of an adjective. “Who
         was the best person in this job, and what did they do?” gets a story, and the story contains the requirement. Notice
         that two answers made the search easier. The manager did not need five years, or the software.
       </p>
@@ -72,7 +72,7 @@ export function FirstCallSection() {
       <p className="border-l-4 border-stamp-red pl-4 text-ink-2">
         “Hi, I came across your profile and I have an exciting opportunity with a fast-growing company. Is now a good time?”
       </p>
-      <p>Nothing in it could not have been said to the next thousand people on the list. A stronger opening:</p>
+      <p>It could be read to anyone on the list. A stronger opening:</p>
       <p className="border-l-4 border-stamp-green pl-4 font-medium">
         “Hi Dana, it’s Sam from Northgate. I’m hiring a customer success manager, and your profile says you run renewals on
         your own, which is the part most people haven’t done. It pays $78,000 to $92,000. Worth ten minutes this week?”
