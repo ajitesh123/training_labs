@@ -62,7 +62,7 @@ export function PlanSection() {
         <Link href="/blog/bpo-training-program" className={LINK}>
           BPO training program
         </Link>
-        , which covers class sizes, nesting and who signs off a gate.
+        , which covers batch math, nesting and exit rules based on scored calls.
       </p>
       <p>
         After week six, three numbers tell you whether it worked. Of the first five people this recruiter sends a manager,

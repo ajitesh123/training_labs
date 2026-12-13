@@ -97,10 +97,10 @@ export function ResultsDip() {
               {i + 1}
             </span>
           ))}
-          <div className="absolute right-3 top-3 sm:right-5 sm:top-5">
+          <div className={`absolute ${tale.ok ? 'left-[40%] top-10' : 'right-3 top-3 sm:right-5 sm:top-5'}`}>
             <span
               key={`${mode}-${step > tale.stops.length}`}
-              className={`tl-stamp bg-sheet text-[10px] sm:text-[12px] ${tale.ok ? 'translate-y-28 text-stamp-green sm:translate-y-32' : 'text-stamp-red'}`}
+              className={`tl-stamp bg-sheet text-[10px] sm:text-[12px] ${tale.ok ? 'text-stamp-green' : 'text-stamp-red'}`}
               style={{ ...stampStyle(step > tale.stops.length, 0, tale.ok ? '-4deg' : '4deg'), mixBlendMode: 'normal' }}
             >
               {tale.stamp}
