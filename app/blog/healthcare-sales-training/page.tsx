@@ -197,7 +197,11 @@ export default function HealthcareSalesTrainingPage() {
           go wrong happen in conversation: a physician asks about a use your product is not
           approved for, or a practice manager suggests a dinner instead of a lunch. Reps should
           practice those exact moments out loud, with answers their compliance team has approved,
-          until the right reply is the automatic one.
+          until the right reply is the automatic one. Our guide to{' '}
+          <Link href="/blog/medical-device-sales-training#or-rules" className={LINK}>
+            medical device sales training
+          </Link>{' '}
+          has six of them, set in the operating room.
         </p>
       </Section>
 
