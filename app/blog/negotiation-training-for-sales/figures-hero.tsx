@@ -67,7 +67,7 @@ export function HandbookHero() {
         </p>
       </div>
       <p className="mt-3 text-[11px] leading-snug text-ink-2">
-        The call is an example. The advice is paraphrased from Virginia IT Agency, Buy IT Manual, section 26.5; NIGP, Global Best
+        The call is an example. The advice is paraphrased from Virginia IT Agency, Buy IT Manual (Spring 2025), section 26.5; NIGP, Global Best
         Practice: Negotiation; and EDUCAUSE Quarterly, Number 1, 2001.
       </p>
     </div>

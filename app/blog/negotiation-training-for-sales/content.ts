@@ -59,13 +59,13 @@ export const toc = [
 
 // All opened December 14, 2026.
 export const SRC = {
-  vita: 'https://www.vita.virginia.gov/procurement/buy-it-manual/chapter-26---negotiating-it-contracts/265-basic-negotiation-guidance.html',
+  vita: 'https://www.vita.virginia.gov/media/vitavirginiagov/supply-chain/pdf/Chapter-26.pdf',
   nigp: 'https://www.nigp.org/resource/global-best-practices/global-best-practice-negotiation.pdf?dl=true',
   ogs: 'https://es.ogs.ny.gov/system/files/documents/2022/05/2022-4-public-sector-negotiation-skills-practices-101.pdf',
   naspo: 'https://cdn.naspo.org/RI/ProcurementToolboxIssue6_TheValueofNegotiations.pdf',
   educause: 'https://er.educause.edu/~/media/files/articles/2001/3/eqm0114.pdf?la=en',
   redress: 'https://redresscompliance.com/end-of-quarter-software-discounts',
-  rackham: 'https://altaprorpg.com/wp-content/uploads/2025/08/Rackham-and-Carlisle-1.pdf',
+  rackham: 'https://www.huthwaiteinternational.com/hubfs/Whitepapers%20-%202025/Whitepaper%20PDFs/Developing%20effective%20Negotiation%20skills.pdf',
   rackham2: 'https://altaprorpg.com/wp-content/uploads/2025/08/Rackham-and-Carlisle-2.pdf',
   tey: 'https://ink.library.smu.edu.sg/lkcsb_research/6735',
   curhan: 'https://dspace.mit.edu/handle/1721.1/144112',

@@ -20,7 +20,7 @@ export function CommitteeSection() {
       <CommitteePath />
       <p>
         New reps spend their practice time on the presentation they would give the committee. At a hospital like this one they
-        will never give it. The skill to train is briefing a busy clinician so well that they can answer a pharmacist’s or a
+        will never give it. The skill to train is briefing a busy clinician so well that they can answer a nurse’s or a
         finance manager’s question without calling you. A weak brief is a folder of PDFs and “let me know if they need
         anything”. A stronger one is a two-minute rehearsal: “Pretend I’m the person from supply chain. Why can’t we keep using
         the one we have?”
@@ -47,14 +47,12 @@ export function MathSection() {
       </p>
       <MinuteMath />
       <p>
-        With the example numbers, the device wins on your slide and loses in their spreadsheet. It is the same device. The
-        rep who shows the lower rate first, and says which costs will not go away, has an easier meeting than the rep whose
-        sponsor finds out from finance.
+        With the example numbers, the same device wins on your slide and loses in their spreadsheet. Show the lower rate
+        first, and say which costs will not go away. It is better than your sponsor hearing it from finance.
       </p>
       <p>
-        Saved minutes also have to turn into something. If twelve minutes a case lets the room fit one more operation in a
-        day, say so and show the schedule. If it means the team goes home slightly earlier, say that instead, and lead with
-        the clinical evidence.
+        Saved minutes also have to turn into something. If they let the room fit one more operation in a day, show the
+        schedule. If they mean the team goes home slightly earlier, lead with the clinical evidence instead.
       </p>
     </Section>
   )
@@ -167,8 +165,8 @@ export function PracticeToolsSection() {
       <Disclosure />
       <p>
         Anatomy, sizing and sterile conduct need a real room, real instruments and an experienced rep beside you. No software
-        replaces that. The talking is different. A senior rep can play a hurried surgeon convincingly about twice, and then
-        both of you have a territory to cover.
+        replaces that. The talking is different. A senior rep can play a hurried surgeon about twice before both of you have a
+        territory to cover.
       </p>
       <p>
         This is where <ExtLink href={SRC.ttai}>Tough Tongue AI</ExtLink> fits. You describe the surgeon, the supply chain

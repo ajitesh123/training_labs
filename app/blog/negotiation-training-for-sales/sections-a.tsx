@@ -14,7 +14,7 @@ export function BuyersSection() {
     <Section id="buyers" title="What are buyers taught to do to you?">
       <p>
         Professional buyers negotiate for a living, and some of their training is public. Government purchasing offices publish
-        their manuals, so we read four of them. The advice is sensible and mostly polite. It is also aimed squarely at a rep
+        their manuals, so we read four of them. The advice is sensible and polite. It also works very well on a rep
         who wants to be liked and has a number to hit by Friday.
       </p>
       <DataTable
@@ -22,7 +22,7 @@ export function BuyersSection() {
         rows={[
           [
             'Do not accept the first no',
-            <ExtLink key="v" href={SRC.vita}>Virginia IT Agency</ExtLink>,
+            <ExtLink key="v" href={SRC.vita}>Virginia IT Agency, 2025</ExtLink>,
             '“Is that the best you can do?”',
             'Saying no twice in the same calm voice',
           ],
@@ -55,14 +55,12 @@ export function BuyersSection() {
       />
       <p>
         Look at the fourth row. Buyers are told never to concede without a return, which means most of them expect you to ask
-        for one. Reps often feel that asking is pushy. To a trained buyer it is ordinary, and not asking is a pleasant
-        surprise.
+        for one. Reps often feel that asking is pushy. To a trained buyer it is ordinary.
       </p>
       <p>
         The last row has aged, but it still holds. Redress Compliance, which negotiates for buyers, wrote in December 2026 that
         timing a deal to the vendor’s quarter end is worth{' '}
-        <ExtLink href={SRC.redress}>three to seven points at most software vendors</ExtLink>, and that preparation is worth
-        more. If your prices get softer in the last week of a quarter, your customers have noticed.
+        <ExtLink href={SRC.redress}>three to seven points at most software vendors</ExtLink>. If your prices get softer in the last week of a quarter, your customers have noticed.
       </p>
     </Section>
   )
@@ -72,7 +70,7 @@ export function SkilledSection() {
   return (
     <Section id="skilled" title="What do skilled negotiators do differently?">
       <p>
-        Most negotiation advice is opinion. One old study did something better. Neil Rackham, who later wrote SPIN Selling, and
+        Most negotiation advice is opinion. One old study counted instead. Neil Rackham, who later wrote SPIN Selling, and
         John Carlisle found 49 negotiators whom both sides rated as effective, whose deals held up afterward, and{' '}
         <ExtLink href={SRC.rackham}>sat in on 103 of their sessions</ExtLink> counting what they did. Then they compared them with an
         average group.
@@ -86,8 +84,7 @@ export function SkilledSection() {
         with five options has somewhere else to go.
       </p>
       <p>
-        This is why a list of closing tactics makes poor training material. The useful behaviors are small and countable. You
-        can listen to a recording and tally them, the way Rackham did, and so can your managers.
+        These behaviors are small and countable. Your managers can listen to a recording and tally them, the way Rackham did.
       </p>
     </Section>
   )
@@ -105,8 +102,7 @@ export function MathSection() {
       <p>
         On the example deal, 20% off removes a third of the gross profit, and it takes 15 deals at that price to earn what 10
         used to. Move the margin slider down to 30%, which is closer to a distributor or an agency, and the same discount takes
-        two thirds. Put your own numbers in and show this to reps on the first day of training. It does more than a speech about
-        holding the line.
+        two thirds. Put your own numbers in and show reps on the first day.
       </p>
     </Section>
   )

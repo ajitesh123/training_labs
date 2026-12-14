@@ -135,8 +135,8 @@ export function HoldTheSilence() {
               style={{ width: `${(t / TRACK_S) * 100}%` }}
             />
             <div className="absolute inset-y-0 w-0.5 bg-ink" style={{ left: `${(3 / TRACK_S) * 100}%` }} />
-            <p className="absolute inset-y-0 right-3 flex items-center font-mono text-[18px] font-bold tabular-nums text-ink">{t.toFixed(1)} s</p>
           </div>
+          <p className="absolute bottom-full right-0 mb-1 font-mono text-[20px] font-bold leading-none tabular-nums text-ink">{t.toFixed(1)} s</p>
         </div>
 
         <div className="mt-4 min-h-[128px]">

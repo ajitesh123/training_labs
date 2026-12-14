@@ -34,8 +34,9 @@ export function TheatreWalkHero() {
     >
       <div className="mb-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
         <p className="tl-mono text-[11.5px] font-semibold text-ink-2">[ Five stops to one square of floor ]</p>
-        <p className="flex items-center gap-2 text-[12.5px] text-ink">
-          <span className="h-3.5 w-3.5 border-2 border-ink bg-butter" /> You, the rep
+        <p className="flex items-center gap-1.5 text-[12.5px] text-ink">
+          <span className="h-3.5 w-3.5 border-2 border-ink bg-butter" /> You
+          <span className="ml-2 h-3.5 w-3.5 rounded-full border-2 border-ink bg-sky-soft" /> Team
           <span className="ml-2 h-3.5 w-3.5 border-2 border-dashed border-ink bg-mint" /> Sterile field
         </p>
       </div>
@@ -84,7 +85,7 @@ export function TheatreWalkHero() {
           </g>
         </svg>
         <span
-          className="tl-stamp absolute left-[33%] top-[6%] bg-sheet text-[10px] text-stamp-red sm:text-[13px]"
+          className="tl-stamp absolute left-[37.5%] top-[7%] bg-sheet text-[10px] text-stamp-red sm:text-[13px]"
           style={{ ...stampStyle(arrived, 0.35, '-5deg'), mixBlendMode: 'normal' }}
         >
           Hands off
@@ -119,7 +120,7 @@ function Room({ shown }: { shown: boolean }) {
   const ink = 'var(--color-ink)'
   return (
     <g className="transition-opacity duration-500" style={{ opacity: shown ? 1 : 0 }}>
-      <path d="M0 117 H110 M0 227 H110" stroke={ink} strokeWidth="4" strokeOpacity="0.5" />
+      <path d="M0 117 H36 M88 117 H205 M0 227 H124 M176 227 H205" stroke={ink} strokeWidth="5" />
       <path d="M205 0 V248 M205 316 V330" stroke={ink} strokeWidth="9" />
       <path d="M205 248 L240 222" stroke={ink} strokeWidth="4" />
       <rect x="330" y="34" width="252" height="262" fill="var(--color-mint)" stroke={ink} strokeWidth="3" strokeDasharray="10 8" />

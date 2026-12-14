@@ -112,16 +112,16 @@ function Tally({ who, value, unit, step, fill }: TallyProps) {
           <span className="text-[12.5px] text-ink-2">{unit}</span>
         </span>
       </p>
-      <div aria-hidden className="flex min-h-[34px] flex-wrap gap-1 border-2 border-ink bg-paper p-1.5">
+      <div aria-hidden className="flex min-h-[42px] flex-wrap gap-1 border-2 border-ink bg-paper p-2">
         {Array.from({ length: blocks }, (_, i) => {
           const part = Math.min(value - i, 1)
           return (
             <span
               key={i}
-              className={`h-[18px] border-2 border-ink transition-[opacity,scale] duration-200 ease-out motion-reduce:transition-none ${fill} ${
+              className={`h-[22px] border-2 border-ink transition-[opacity,scale] duration-200 ease-out motion-reduce:transition-none ${fill} ${
                 step > i ? 'scale-100 opacity-100' : 'scale-50 opacity-0'
               }`}
-              style={{ width: `${Math.max(part * 18, 5)}px` }}
+              style={{ width: `${Math.max(part * 24, 6)}px` }}
             />
           )
         })}

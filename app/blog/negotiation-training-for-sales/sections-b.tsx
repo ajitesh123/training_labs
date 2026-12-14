@@ -18,9 +18,8 @@ export function StepsSection() {
       </p>
       <ConcessionRhythm />
       <p>
-        Use this honestly. The pattern works as a signal, so it should be true: plan your steps so that they get smaller
-        because you really are getting close. The same study has a lesson for the rep as a target. Buyers who wrote their ideal
-        price down before they started were not moved by the pattern. So write yours down too.
+        Use this honestly: let your steps get smaller because you really are getting close. And take the other lesson too. Buyers
+        who wrote their ideal price down before they started were not moved by the pattern, so write yours down.
       </p>
       <p>
         <strong>Run it like this.</strong> Give the rep a range and three concessions to spend. The buyer pushes five times.
@@ -49,7 +48,7 @@ export function SilenceSection() {
       <p>
         <strong>Run it like this.</strong> The rep says the price ten times in a row, to ten different reactions: a sigh, a
         laugh, “wow”, nothing. After each one they count to four in their head. Pass: no words after the number, ten times out
-        of ten. It takes six minutes and most people fail the first round.
+        of ten. 
       </p>
     </Section>
   )
@@ -64,8 +63,7 @@ export function EvidenceSection() {
         negotiated again. Those who watched a skilled example, and those who compared two cases, reached better deals than a
         group with experience alone. Those given a page from a textbook did not. Oddly, the group that learned by watching did
         best and{' '}
-        <ExtLink href={SRC.movius}>could not explain what they had learned</ExtLink>. Testing reps with a quiz would have missed
-        it.
+        <ExtLink href={SRC.movius}>could not explain what they had learned</ExtLink>. A quiz would have missed it.
       </p>
       <p>Three more findings are worth building a program around:</p>
       <ul className="list-disc space-y-2 pl-6">
@@ -77,7 +75,7 @@ export function EvidenceSection() {
         <li>
           <strong>Use someone else’s industry first.</strong> In a study of 420 managers, those who worked on a{' '}
           <ExtLink href={SRC.kim}>case from an unfamiliar industry</ExtLink> and were asked broad questions were more open to
-          learning, and that openness helped them in the next negotiation. With your own deals, people argue about the details.
+          learning, and that openness helped them in the next negotiation.
         </li>
         <li>
           <strong>Keep going.</strong> A 2010 review of 36 studies found{' '}
@@ -86,9 +84,8 @@ export function EvidenceSection() {
         </li>
       </ul>
       <p>
-        Nearly all of this was measured in classrooms. We found very little good evidence on what training does to real discounts,
-        so plan to measure your own. If a vendor quotes you a margin figure, ask which customer, over how long, compared with
-        what.
+        Nearly all of this was measured in classrooms and simulations. We found very little good evidence on what training does to
+        real discounts, so plan to measure your own.
       </p>
     </Section>
   )
@@ -146,9 +143,8 @@ export function ProgramsSection() {
         ]}
       />
       <p>
-        Ask every provider the question in the last column, in minutes: how long will each of my reps spend negotiating out loud,
-        and who tells them what they did? Then ask what happens in week three. If you are comparing software, our sister site has
-        a separate review of{' '}
+        Ask every provider for the last column in minutes: how long will each rep spend negotiating out loud, and who tells them
+        what they did? If you are comparing software, our sister site has a review of{' '}
         <ExtLink href={SRC.sister}>AI negotiation training tools</ExtLink>.
       </p>
     </Section>
@@ -195,8 +191,7 @@ export function PlanSection() {
         ]}
       />
       <p>
-        Managers have to keep their side of this. If a rep holds the price on Tuesday and their manager approves 15% on
-        Thursday to make the month, the team has learned which of you to wait for. Agree the limit in week one, and make
+        Managers have to keep their side of this. If a rep holds the price on Tuesday and a manager approves 15% on Thursday, the customer learns who to call. Agree the limit in week one, and make
         exceptions trade for something too. For the follow-up after week five, use the schedule in{' '}
         <Link href="/blog/why-sales-training-fails" className={LINK}>
           why sales training fails
@@ -212,8 +207,7 @@ export function PracticeToolsSection() {
     <Section id="practice-tools" title="Who plays the buyer?">
       <Disclosure />
       <p>
-        The best partner is someone from your own purchasing team. They know the tactics and enjoy using them. Invite one to week
-        five. For weeks one to four you need somebody who will ask for ten discounts in a row without smiling, and colleagues
+        The best partner is someone from your own purchasing team, so invite one to week five. For weeks one to four you need somebody who will ask for ten discounts in a row without smiling, and colleagues
         find that hard.
       </p>
       <p>

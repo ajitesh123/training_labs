@@ -55,13 +55,11 @@ export function CostSection() {
       <p>
         Medical Sales College reports that 82% of its graduates are placed in jobs, after an average of 102 to 126 days
         depending on the program. It also says something few schools do: if you already have business-to-business sales or
-        clinical experience, apply for jobs first. For context on what the job pays back, the{' '}
-        <ExtLink href={SRC.bls}>Bureau of Labor Statistics</ExtLink> puts the median wage for reps selling technical and
-        scientific products at $104,920 in May 2025. That covers far more than devices.
+        clinical experience, apply for jobs first. The <ExtLink href={SRC.bls}>Bureau of Labor Statistics</ExtLink> puts the
+        median wage for reps selling technical and scientific products, not only devices, at $104,920 in May 2025.
       </p>
       <p>
-        If you train a team that is already hired, none of these is your program. You need your own product training plus
-        practice in the conversations below. Our{' '}
+        If your team is already hired, you need your own product training plus practice in the conversations below. Our{' '}
         <Link href="/blog/healthcare-sales-training" className={LINK}>
           healthcare sales training guide
         </Link>{' '}
@@ -78,7 +76,7 @@ export function DoorSection() {
         Paperwork, an invitation, and consent. Every hospital has its own version, and the{' '}
         <ExtLink href={SRC.acs}>American College of Surgeons</ExtLink> and{' '}
         <ExtLink href={SRC.aorn}>AORN</ExtLink>, the association of perioperative nurses, describe what it should contain.
-        Budget for this in the first weeks of any training plan, because a rep without clearance cannot cover a case.
+        Start it in week one, because a rep without clearance cannot cover a case.
       </p>
       <ul className="list-disc space-y-2 pl-6">
         <li>
@@ -126,14 +124,13 @@ export function OrRulesSection() {
       <p>
         The line does get crossed. That same study cites an anonymous survey of 43 industry reps in which 88% had given verbal
         instruction to a surgical team during an operation, and 21% had been in direct physical contact with a patient or the
-        team. Sixteen of the 43 had been part of a case where they felt their own involvement was excessive. It is a small
-        survey, but those are the reps saying it.
+        team. Sixteen of the 43 had been part of a case where they felt their own involvement was excessive.
       </p>
       <p>
         The memory one deserves its own drill. Among incidents{' '}
         <ExtLink href={SRC.paReports}>reported in Pennsylvania</ExtLink>, a rep told a surgical team to flash sterilize a drill
-        for 10 minutes. The manufacturer’s instructions said 15. Nobody was being careless. Someone asked an expert, and the
-        expert answered. Train reps to open the document every time, even when they are sure.
+        for 10 minutes. The manufacturer’s instructions said 15. Someone asked an expert, and the expert answered from
+        memory. Train reps to open the document every time, even when they are sure.
       </p>
     </Section>
   )
@@ -154,11 +151,11 @@ export function OffLabelSection() {
         hints at it and invites a request, the question counts as solicited. The surgeon has to have raised it alone.
       </p>
       <p>
-        The rules moved in January 2025, when FDA finalized{' '}
-        <ExtLink href={SRC.fda2025}>guidance on sharing scientific information about unapproved uses</ExtLink>. Companies now
-        have a clearer way to do it, with disclosures, separation from promotion, and specialized training for whoever does the
-        sharing. Some companies will let trained field staff take part. Others will not. So the training question is not what FDA
-        permits. It is whether every rep on the team can say your company’s version without stopping to think.
+        In January 2025 FDA finalized{' '}
+        <ExtLink href={SRC.fda2025}>guidance on sharing scientific information about unapproved uses</ExtLink>. It gives
+        companies a clearer way to do that, with disclosures, separation from promotion, and specialized training for whoever
+        does the sharing. Your company decides whether field staff take part. The thing to train is that every rep can say your
+        company’s version without stopping to think.
       </p>
     </Section>
   )
