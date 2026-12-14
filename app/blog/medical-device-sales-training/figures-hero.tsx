@@ -85,7 +85,7 @@ export function TheatreWalkHero() {
           </g>
         </svg>
         <span
-          className="tl-stamp absolute left-[37.5%] top-[7%] bg-sheet text-[10px] text-stamp-red sm:text-[13px]"
+          className="tl-stamp absolute bottom-[3%] left-[61%] bg-sheet text-[10px] text-stamp-red sm:text-[13px]"
           style={{ ...stampStyle(arrived, 0.35, '-5deg'), mixBlendMode: 'normal' }}
         >
           Hands off

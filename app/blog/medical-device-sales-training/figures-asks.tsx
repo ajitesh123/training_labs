@@ -28,7 +28,7 @@ export function RoomRequests() {
       source="American College of Surgeons, revised statement, October 2016; AORN position statement, reaffirmed March 2025; Pennsylvania Patient Safety Advisory, March 2006."
     >
       <div ref={ref}>
-        <div className="mb-4 flex items-center justify-between gap-4">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="flex gap-1.5">
             {ASKS.map((q, k) => (
               <button
@@ -46,7 +46,7 @@ export function RoomRequests() {
             ))}
           </div>
           <p className="tl-mono shrink-0 text-[11px] font-semibold text-ink-2">
-            {right} of {count} right
+            {count === 0 ? `${ASKS.length} requests` : `${right} of ${count} right`}
           </p>
         </div>
 
