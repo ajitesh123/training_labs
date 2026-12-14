@@ -126,7 +126,12 @@ export default function ObjectionHandlingPage() {
           <strong>Boomerang</strong> can sound glib if the objection is a hard constraint, so use it
           only when the objection restates the problem you solve. And none of the seven starts with
           a discount. Leading with price on a timing or trust objection teaches the buyer that your
-          price was never firm.
+          price was never firm. Once the buyer wants the product and it really is about the price,
+          the skill changes: see our guide to{' '}
+          <Link href="/blog/negotiation-training-for-sales" className={LINK}>
+            negotiation training for sales
+          </Link>
+          .
         </p>
         <p>
           You do not need all seven on day one. Most reps get the biggest gain from the first two,

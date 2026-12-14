@@ -91,8 +91,8 @@ Check both blog indexes each run; they publish daily.
 | 43 | done 2026-12-12 /blog/meddic-certification | MEDDIC Certification: Cost, Options and How to Practice | meddic certification | Pricing | Autocomplete |
 | 44 | done 2026-12-13 /blog/recruiter-training-program | Recruiter Training Program: Intake and Candidate Calls | recruiter training program | HR | Autocomplete |
 | 45 | done 2026-12-13 /blog/why-sales-training-fails | Why Sales Training Fades, and a Reinforcement Plan That Holds | why sales training fails (row keyword sales training reinforcement had no autocomplete demand on 13 Dec) | Core coaching | Calls: classroom fades 3; autocomplete 13 Dec: why sales training fails |
-| 46 | todo | Medical Device Sales Training | medical device sales training | Healthcare | Autocomplete |
-| 47 | todo | Negotiation Training for Sales Teams | negotiation training for sales | Core sales | Autocomplete |
+| 46 | done 2026-12-14 /blog/medical-device-sales-training | Medical Device Sales Training | medical device sales training | Healthcare | Autocomplete |
+| 47 | done 2026-12-14 /blog/negotiation-training-for-sales | Negotiation Training for Sales Teams | negotiation training for sales | Core sales | Autocomplete |
 | 48 | todo | Clinical Communication Skills Practice for Frontline Staff | clinical communication skills training | Healthcare | Calls: diagnostics 2 |
 | 49 | todo | Soft Skills Training for Employees, With Role Play Activities | soft skills training for employees | HR | Autocomplete |
 | 50 | todo | Role Play Exercises for Managers | role play exercises for managers | Management | Autocomplete |
@@ -127,6 +127,8 @@ Check both blog indexes each run; they publish daily.
 | 79 | todo | MEDDIC Discovery Questions: What to Ask for Each Letter, With Pass Marks | meddic discovery questions | Core sales | Autocomplete 12 Dec: meddic questions to ask, meddic discovery questions, meddic qualification questions, meddic identify pain questions; top results list questions but not what counts as an answer |
 | 80 | todo | Recruiter Intake Meeting Questions: A Form, and What to Ask When the Answer Is Vague | recruiter intake meeting | HR | Autocomplete 13 Dec: recruiter intake meeting form, recruiting intake meeting template, recruiting intake meeting questions, hiring manager intake meeting questions, recruiter intake meeting with hiring manager; AIHR gives intake 3 of 43 course hours |
 | 81 | todo | Recruiter Phone Screen Questions: What to Ask, Score and Never Ask | recruiter phone screen questions | HR | Autocomplete 13 Dec: recruiter phone screen questions, recruiter phone screen template, recruiter phone screen tips; Sackett and others (2022) put structured interviews at .42 validity against .19 for unstructured |
+| 82 | todo | Medical Device Sales Interview Questions: What Managers Ask, With Answers to Practice | medical device sales interview questions | Healthcare | Autocomplete 14 Dec: medical device sales interview questions, interview prep, questions and answers, why medical device sales interview question; Medical Sales College says most device jobs draw 200 to 300 applicants |
+| 83 | todo | How to Negotiate With Procurement: What Their Manuals Say, and Your Replies | how to negotiate with procurement | Core sales | Autocomplete 14 Dec: how to negotiate with procurement, how to deal with procurement, how to deal with difficult procurement, how to negotiate price in procurement; public manuals (Virginia VITA, NIGP, NASPO, New York OGS) give the buyer's side and no sales page cites them |
 
 ## Key Files
 

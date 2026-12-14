@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'negotiation-training-for-sales',
+    title: 'Negotiation Training for Sales: What Your Buyer Was Taught, What Skilled Negotiators Do, and a Five-Week Drill Plan',
+    excerpt:
+      'Public purchasing manuals tell buyers to ignore your first no and stay quiet. What skilled negotiators do instead, three drills, course prices from $295 and a five-week plan.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 14, 2026',
+    featured: false,
+  },
+  {
+    slug: 'medical-device-sales-training',
+    title: 'Medical Device Sales Training: What You Can Do in the Operating Room, What the Committee Asks, and a 90-Day Practice Plan',
+    excerpt:
+      'Course prices from $499 to $19,495, what a rep may and may not do in the OR, the off-label question, the math a hospital will check, and a 90-day plan with gates.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 14, 2026',
+    featured: false,
+  },
+  {
     slug: 'why-sales-training-fails',
     title: 'Why Sales Training Fails: What the 87% Statistic Really Said, Six Places It Breaks, and an Eight-Week Plan to Fix It',
     excerpt:
