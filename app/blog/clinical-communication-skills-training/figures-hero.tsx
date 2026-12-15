@@ -28,29 +28,35 @@ export function TubeHero() {
       <p className="tl-mono text-[11.5px] font-semibold text-ink-2">[ One blood test, five conversations ]</p>
       <div className="mt-3 grid grid-cols-[74px_1fr] gap-3 sm:grid-cols-[150px_1fr] sm:gap-6">
         <Tube level={Math.min(step, MOMENTS.length)} done={done} />
-        <ol className="space-y-2">
-          {MOMENTS.map((m, i) => (
-            <li
-              key={m.name}
-              className={`border-2 border-ink bg-paper px-2.5 py-2 transition-[opacity,transform] duration-300 ease-out motion-reduce:transition-none sm:px-3.5 ${
-                step > i ? 'translate-x-0 opacity-100' : 'translate-x-3 opacity-0'
-              }`}
-            >
-              <p className="tl-mono text-[10px] font-semibold text-ink-2">
-                {i + 1}. {m.name}
-              </p>
-              <div className="sm:grid sm:grid-cols-2 sm:gap-3">
-                <p className="text-[14.5px] leading-snug text-ink sm:text-[16px]">{m.say}</p>
-                <p
-                  className="text-[14.5px] font-semibold leading-snug text-ink motion-reduce:![clip-path:none] sm:text-[16px]"
-                  style={printStyle(step > i, 0.4)}
-                >
-                  <span className="bg-peach px-1">{m.hear}</span>
+        <div className="flex flex-col">
+          <p aria-hidden className="tl-mono mb-1.5 hidden grid-cols-2 gap-3 px-4 text-[10.5px] font-semibold text-ink-2 sm:grid">
+            <span>What was said</span>
+            <span>What came back</span>
+          </p>
+          <ol className="flex flex-1 flex-col justify-between gap-2">
+            {MOMENTS.map((m, i) => (
+              <li
+                key={m.name}
+                className={`border-2 border-ink bg-paper px-2.5 py-2 transition-[opacity,transform] duration-300 ease-out motion-reduce:transition-none sm:px-3.5 ${
+                  step > i ? 'translate-x-0 opacity-100' : 'translate-x-3 opacity-0'
+                }`}
+              >
+                <p className="tl-mono text-[10px] font-semibold text-ink-2">
+                  {i + 1}. {m.name}
                 </p>
-              </div>
-            </li>
-          ))}
-        </ol>
+                <div className="sm:grid sm:grid-cols-2 sm:gap-3">
+                  <p className="text-[14.5px] leading-snug text-ink sm:text-[16px]">{m.say}</p>
+                  <p
+                    className="text-[14.5px] font-semibold leading-snug text-ink motion-reduce:![clip-path:none] sm:text-[16px]"
+                    style={printStyle(step > i, 0.4)}
+                  >
+                    <span className="bg-peach px-1">{m.hear}</span>
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
       </div>
       <div
         className={`mt-3 border-2 border-ink bg-butter p-3.5 transition-[opacity,transform] duration-500 ease-out motion-reduce:transition-none ${
@@ -61,7 +67,7 @@ export function TubeHero() {
           The needle work was perfect and nobody was rude. Five short sentences did the damage.
         </p>
       </div>
-      <p className="mt-3 text-[11px] leading-snug text-ink-2">An invented visit. Each slip is one the studies in this guide describe.</p>
+      <p className="mt-3 text-[11px] leading-snug text-ink-2">An invented visit, built from the problems covered in this guide.</p>
     </div>
   )
 }

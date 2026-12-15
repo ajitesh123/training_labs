@@ -55,16 +55,14 @@ export function PressHero() {
 
       <ol className="mx-auto max-w-[600px]">
         {SKILLS.map((s, i) => (
-          <li
-            key={s.vague}
-            className={`grid transition-[grid-template-rows] duration-500 ease-out motion-reduce:transition-none ${printed > i ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}
-            style={{ order: SKILLS.length - i }}
-          >
-            <div className="overflow-hidden">
-              <div className="mx-3 border-x-2 border-b-2 border-dashed border-ink bg-mint px-3 py-2.5 sm:mx-6 sm:px-4">
-                <p className="text-[12px] leading-tight text-ink-2 line-through decoration-stamp-red decoration-2">{s.vague}</p>
-                <p className="mt-0.5 text-[15.5px] font-semibold leading-snug text-ink sm:text-[17.5px]">{s.hear}</p>
-              </div>
+          <li key={s.vague} className="overflow-hidden">
+            <div
+              className={`mx-3 border-x-2 border-b-2 border-dashed border-ink bg-mint px-3 py-2.5 transition-transform duration-700 ease-out motion-reduce:transition-none sm:mx-6 sm:px-4 ${
+                printed > i ? 'translate-y-0' : '-translate-y-[102%]'
+              }`}
+            >
+              <p className="text-[12px] leading-tight text-ink-2 line-through decoration-stamp-red decoration-2">{s.vague}</p>
+              <p className="mt-0.5 text-[15.5px] font-semibold leading-snug text-ink sm:text-[17.5px]">{s.hear}</p>
             </div>
           </li>
         ))}

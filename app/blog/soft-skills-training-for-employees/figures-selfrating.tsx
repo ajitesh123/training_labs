@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Figure, Segmented, useInView } from '@/components/blog/figures'
+import { CountUp, Figure, Segmented, useInView } from '@/components/blog/figures'
 
 // ------------------------------------------------------------------------------
 // what people say about a skill against how they do: one cloud per correlation
@@ -38,17 +38,22 @@ export function SelfRatingCloud() {
   return (
     <Figure
       title="If self-ratings worked, the dots would form a line"
-      caption="The dots are generated to show each correlation. They are not real people."
+      caption="The dots are generated to show each correlation. They are not real people. An r of 1 would be a straight line, and 0 would be no link at all."
       source="Correlations from Mabe and West’s 1982 review, as reported in Dunning, Heath and Suls, Flawed Self-Assessment, 2004."
     >
       <div ref={ref}>
-        <Segmented<Area>
-          label="Skill"
-          value={area}
-          onChange={setArea}
-          options={(Object.keys(AREAS) as Area[]).map((k) => ({ value: k, label: AREAS[k].tab }))}
-        />
-        <div className="relative mt-5 border-2 border-ink bg-paper">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <Segmented<Area>
+            label="Skill"
+            value={area}
+            onChange={setArea}
+            options={(Object.keys(AREAS) as Area[]).map((k) => ({ value: k, label: AREAS[k].tab }))}
+          />
+          <p className="border-2 border-ink bg-butter px-3 py-1.5 font-mono text-[20px] font-bold leading-none text-ink">
+            r = <CountUp value={r} start={inView} durationMs={900} format={(n) => n.toFixed(2)} />
+          </p>
+        </div>
+        <div className="mt-4 border-2 border-ink bg-paper">
           <svg viewBox="0 0 600 340" className="block w-full" role="img" aria-label={`Scatter of self-rating against performance with a correlation of ${r}`}>
             <path d={`M${PLOT.x} ${PLOT.y} V${PLOT.y + PLOT.h} H${PLOT.x + PLOT.w}`} fill="none" stroke="var(--color-ink)" strokeWidth="4" />
             <line
@@ -79,16 +84,13 @@ export function SelfRatingCloud() {
                 }}
               />
             ))}
-            <text x={PLOT.x + PLOT.w / 2} y="326" textAnchor="middle" fontSize="19" fontWeight="600" fontFamily="var(--font-mono)" fill="var(--color-ink)">
+            <text x={PLOT.x + PLOT.w / 2} y="328" textAnchor="middle" fontSize="25" fontWeight="600" fontFamily="var(--font-mono)" fill="var(--color-ink)">
               How good they say they are
             </text>
-            <text x="-155" y="36" textAnchor="middle" transform="rotate(-90)" fontSize="19" fontWeight="600" fontFamily="var(--font-mono)" fill="var(--color-ink)">
+            <text x="-155" y="36" textAnchor="middle" transform="rotate(-90)" fontSize="25" fontWeight="600" fontFamily="var(--font-mono)" fill="var(--color-ink)">
               How good they are
             </text>
           </svg>
-          <p className="absolute right-2 top-2 border-2 border-ink bg-sheet px-2 py-1 font-mono text-[17px] font-bold leading-none text-ink sm:right-4 sm:top-4 sm:px-3 sm:py-2 sm:text-[26px]">
-            r = {r.toFixed(2)}
-          </p>
         </div>
         <p key={area} className="blog-fade-up mt-3 text-[14.5px] leading-snug text-ink">
           {read}

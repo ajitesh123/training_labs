@@ -58,7 +58,7 @@ export function ObserverSheet() {
         <div className="relative mt-4 min-h-[86px] border-2 border-ink bg-butter p-3.5 pr-[108px] sm:pr-[150px]">
           <p className="text-[15px] font-semibold leading-snug text-ink sm:text-[16px]">
             {finished
-              ? 'Dana was warm, quick and kind, and learned nothing. On a 1 to 5 scale most people would give her a 4. The sheet gives her one out of four, and tells her which sentence to add.'
+              ? 'Dana was warm, quick and kind, and learned nothing. On a 1 to 5 scale many people would give that a 4. The sheet gives one out of four, and shows which sentence was missing.'
               : 'Mark all four lines to see how Dana did.'}
           </p>
           <span

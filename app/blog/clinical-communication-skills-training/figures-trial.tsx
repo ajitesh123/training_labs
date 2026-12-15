@@ -59,7 +59,7 @@ export function MriTrial() {
             {X.map((x, i) => (
               <g key={x}>
                 <path d={`M${x} ${TOP - 14} V${TOP + H + 10}`} stroke="var(--color-ink)" strokeWidth="2" strokeDasharray="4 6" />
-                <text x={x} y={TOP + H + 32} textAnchor="middle" fontSize="18" fontWeight="600" fontFamily="var(--font-mono)" fill="var(--color-ink)">
+                <text x={i === 0 ? x : 592} y={TOP + H + 36} textAnchor={i === 0 ? 'middle' : 'end'} fontSize="25" fontWeight="600" fontFamily="var(--font-mono)" fill="var(--color-ink)">
                   {i === 0 ? 'Before' : 'Nine months on'}
                 </text>
               </g>
@@ -99,7 +99,7 @@ function Slope({ pair, y, live, color }: SlopeProps) {
             x={X[i] + (i === 0 ? -24 : 24)}
             y={y(v) + 9}
             textAnchor={i === 0 ? 'end' : 'start'}
-            fontSize="27"
+            fontSize="31"
             fontWeight="700"
             fontFamily="var(--font-mono)"
             fill="var(--color-ink)"

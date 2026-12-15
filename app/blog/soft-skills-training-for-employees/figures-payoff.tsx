@@ -77,7 +77,7 @@ export function PayoffDates() {
             <p className="mt-1 font-mono text-[46px] font-bold leading-none text-ink">
               <CountUp value={r.net} start={inView} durationMs={900} format={(n) => `${Math.round(n)}%`} />
             </p>
-            <p className="mt-2 text-[13px] leading-snug text-ink">on every dollar the employer spent</p>
+            <p className="mt-2 text-[13px] leading-snug text-ink">earned on top of the money spent</p>
           </div>
         </div>
         <p key={when} className="blog-fade-up mt-4 text-[14.5px] leading-snug text-ink">

@@ -65,7 +65,7 @@ export function WaitingRoom() {
           <p className="mt-3 w-fit max-w-full border-2 border-ink bg-butter px-3 py-2 text-[16px] font-semibold leading-snug text-ink motion-reduce:![clip-path:none] sm:text-[18px]" key={`say-${ask}`} style={printStyle(step > 0, 0)}>
             {a.say}
           </p>
-          <svg viewBox="0 0 600 218" className="mt-2 block w-full" role="img" aria-label={`Three people in a waiting room. Marta answers: ${a.reply}`}>
+          <svg viewBox="0 0 600 246" className="mt-2 block w-full" role="img" aria-label={`Three people in a waiting room. Marta answers: ${a.reply}`}>
             <path d="M0 206 H600" stroke="var(--color-ink)" strokeWidth="5" />
             <Person x={110} fill="var(--color-mint)" name="Maria" hair="bun" />
             <Person x={300} fill="var(--color-peach)" name="Marta" hair="short" up={step > 1} />
@@ -100,14 +100,14 @@ function Person({ x, fill, name, hair, up = false }: PersonProps) {
       >
         {hair === 'bun' && <circle cx="0" cy="36" r="13" fill="var(--color-ink)" />}
         <path d={`M-34 ${up ? 204 : 178} V122 a34 24 0 0 1 68 0 V${up ? 204 : 178} Z`} fill={fill} stroke="var(--color-ink)" strokeWidth="5" />
-        <text y="154" textAnchor="middle" fontSize="18" fontWeight="700" fontFamily="var(--font-mono)" fill="var(--color-ink)">
-          {name}
-        </text>
         <circle cx="0" cy="70" r="27" fill="var(--color-sheet)" stroke="var(--color-ink)" strokeWidth="5" />
         {hair !== 'none' && <path d="M-27 66 a27 27 0 0 1 54 0 q-27 -16 -54 0 Z" fill="var(--color-ink)" />}
         <path d="M-9 72 v5 M9 72 v5" stroke="var(--color-ink)" strokeWidth="4" strokeLinecap="round" />
         <path d={up ? 'M-8 85 q8 8 16 0' : 'M-7 87 H7'} fill="none" stroke="var(--color-ink)" strokeWidth="3.5" strokeLinecap="round" />
       </g>
+      <text y="238" textAnchor="middle" fontSize="27" fontWeight="700" fontFamily="var(--font-mono)" fill="var(--color-ink)">
+        {name}
+      </text>
     </g>
   )
 }
