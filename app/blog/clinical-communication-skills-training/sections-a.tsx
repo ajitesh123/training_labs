@@ -16,8 +16,8 @@ export function EvidenceSection() {
       <p>
         Most research on clinical communication is about doctors. One trial is about the people who run the machine. In 2015 a US
         hospital system took six outpatient MRI sites, picked three at random and{' '}
-        <ExtLink href={SRC.mriTrial}>trained their technologists</ExtLink> in building quick rapport, calming anxious patients and
-        choosing words that do not frighten people.
+        <ExtLink href={SRC.mriTrial}>trained their technologists</ExtLink> in building quick rapport, encouraging patients and
+        helping them through pain and anxiety.
       </p>
       <MriTrial />
       <p>

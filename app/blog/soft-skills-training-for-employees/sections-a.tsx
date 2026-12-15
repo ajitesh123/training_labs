@@ -43,8 +43,8 @@ export function EvidenceSection() {
     <Section id="evidence" title="Does soft skills training pay?">
       <p>
         The best evidence comes from a sewing floor. Researchers worked with a large garment exporter in Bengaluru, India, and put{' '}
-        <ExtLink href={SRC.jpe}>2,703 workers into a randomized trial</ExtLink>. Those chosen got two hours a week for a year on
-        communication, problem solving and managing time. They sewed the same seams as before, and they became 13.5% more productive.
+        <ExtLink href={SRC.jpe}>2,703 workers into a randomized trial</ExtLink>. Those chosen got two hours a week for a year, mostly
+        on communication, problem solving and managing time, with some health, money and legal basics. They sewed the same seams as before, and they became 13.5% more productive.
       </p>
       <PayoffDates />
       <p>

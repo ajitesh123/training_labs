@@ -13,7 +13,7 @@ export function ResultsSection() {
       <p>
         Patients ask. In a study of 1,171 outpatients, <ExtLink href={SRC.askResults}>45% asked about their results</ExtLink> before
         leaving the room, and after an ultrasound or an MRI it was 55%. Many will also read the report alone. In a 2024 US survey,{' '}
-        <ExtLink href={SRC.jmir}>58% of people who had a test</ExtLink> saw the result in their portal before they heard from anyone,
+        <ExtLink href={SRC.jmir}>58% of people who had a test</ExtLink> saw the result in their portal before they heard from their clinician,
         and a third of them did not understand it well.
       </p>
       <p>
