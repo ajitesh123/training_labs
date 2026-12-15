@@ -93,8 +93,8 @@ Check both blog indexes each run; they publish daily.
 | 45 | done 2026-12-13 /blog/why-sales-training-fails | Why Sales Training Fades, and a Reinforcement Plan That Holds | why sales training fails (row keyword sales training reinforcement had no autocomplete demand on 13 Dec) | Core coaching | Calls: classroom fades 3; autocomplete 13 Dec: why sales training fails |
 | 46 | done 2026-12-14 /blog/medical-device-sales-training | Medical Device Sales Training | medical device sales training | Healthcare | Autocomplete |
 | 47 | done 2026-12-14 /blog/negotiation-training-for-sales | Negotiation Training for Sales Teams | negotiation training for sales | Core sales | Autocomplete |
-| 48 | todo | Clinical Communication Skills Practice for Frontline Staff | clinical communication skills training | Healthcare | Calls: diagnostics 2 |
-| 49 | todo | Soft Skills Training for Employees, With Role Play Activities | soft skills training for employees | HR | Autocomplete |
+| 48 | done 2026-12-15 /blog/clinical-communication-skills-training | Clinical Communication Skills Practice for Frontline Staff | clinical communication skills training | Healthcare | Calls: diagnostics 2 |
+| 49 | done 2026-12-15 /blog/soft-skills-training-for-employees | Soft Skills Training for Employees, With Role Play Activities | soft skills training for employees | HR | Autocomplete |
 | 50 | todo | Role Play Exercises for Managers | role play exercises for managers | Management | Autocomplete |
 | 51 | todo | Sales Enablement vs Sales Training | sales enablement vs sales training | Core sales | Autocomplete |
 | 52 | todo | Privacy Checklist for AI Training Tools (HIPAA, GDPR, DPDP) | ai training tools privacy | Buying | Calls: privacy 6 |
@@ -129,6 +129,8 @@ Check both blog indexes each run; they publish daily.
 | 81 | todo | Recruiter Phone Screen Questions: What to Ask, Score and Never Ask | recruiter phone screen questions | HR | Autocomplete 13 Dec: recruiter phone screen questions, recruiter phone screen template, recruiter phone screen tips; Sackett and others (2022) put structured interviews at .42 validity against .19 for unstructured |
 | 82 | todo | Medical Device Sales Interview Questions: What Managers Ask, With Answers to Practice | medical device sales interview questions | Healthcare | Autocomplete 14 Dec: medical device sales interview questions, interview prep, questions and answers, why medical device sales interview question; Medical Sales College says most device jobs draw 200 to 300 applicants |
 | 83 | todo | How to Negotiate With Procurement: What Their Manuals Say, and Your Replies | how to negotiate with procurement | Core sales | Autocomplete 14 Dec: how to negotiate with procurement, how to deal with procurement, how to deal with difficult procurement, how to negotiate price in procurement; public manuals (Virginia VITA, NIGP, NASPO, New York OGS) give the buyer's side and no sales page cites them |
+| 84 | todo | Medical Receptionist Training: Check-In, Phones and Results Calls, With Scripts | medical receptionist training | Healthcare | Autocomplete 15 Dec: medical receptionist training, online free, manual pdf, program, cost; the fasting surveys found on 15 Dec (Zenica 2019, Croatia 2013) show instructions fail at the desk, and frontline courses we priced ($12.88 to $277) are written for phlebotomists and medical assistants |
+| 85 | todo | How to Give Feedback to a Coworker: Role Play Scenarios With Pass Marks | how to give feedback to a coworker | Management | Autocomplete 15 Dec: how to give feedback to a coworker, examples, constructive feedback to a coworker, giving feedback role play scenarios, giving and receiving feedback role play; Kluger and DeNisi (1996) found over a third of feedback interventions lowered performance |
 
 ## Key Files
 

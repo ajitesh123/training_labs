@@ -211,7 +211,7 @@ export default function PatientCommunicationTrainingPage() {
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
         <RelatedReading
-          slugs={['healthcare-sales-training', 'parent-teacher-conference-role-play-scenarios', 'difficult-conversations-with-patients', 'de-escalation-training-healthcare-workers']}
+          slugs={['healthcare-sales-training', 'clinical-communication-skills-training', 'difficult-conversations-with-patients', 'de-escalation-training-healthcare-workers']}
         />
       </section>
     </PostShell>
