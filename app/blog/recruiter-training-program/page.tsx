@@ -75,7 +75,7 @@ export default function RecruiterTrainingProgramPage() {
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
         <RelatedReading
-          slugs={['mock-interviews-for-college-students', 'sales-role-play-rubric', 'sales-onboarding-checklist', 'bpo-training-program']}
+          slugs={['mock-interviews-for-college-students', 'sales-role-play-rubric', 'sales-onboarding-checklist', 'soft-skills-training-for-employees']}
         />
       </section>
     </PostShell>

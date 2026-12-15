@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'soft-skills-training-for-employees',
+    title: 'Soft Skills Training for Employees: Turn Each Skill Into a Sentence You Can Hear, Then Role-Play It',
+    excerpt:
+      'Six role play cards with a hidden side, an observer sheet you can try, what a trial with 2,703 workers found, course prices from $149 and an eight-week plan.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 15, 2026',
+    featured: false,
+  },
+  {
+    slug: 'clinical-communication-skills-training',
+    title: 'Clinical Communication Skills Training for Frontline Staff: Five Moments Around a Test, and the Words for Each',
+    excerpt:
+      'For phlebotomists, technologists, medical assistants and front desks: what to say about fasting, names, needles and results, a trial at six MRI sites, and a five-week plan.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 15, 2026',
+    featured: false,
+  },
+  {
     slug: 'negotiation-training-for-sales',
     title: 'Negotiation Training for Sales: What Your Buyer Was Taught, What Skilled Negotiators Do, and a Five-Week Drill Plan',
     excerpt:
