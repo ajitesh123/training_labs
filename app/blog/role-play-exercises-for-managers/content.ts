@@ -58,12 +58,12 @@ export const toc = [
 // All opened December 16, 2026.
 export const SRC = {
   schaerer: 'https://www.sciencedirect.com/science/article/pii/S0749597816301807',
-  sugarcoat: 'https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=7410&context=lkcsb_research',
+  sugarcoat: 'https://hbr.org/2019/10/are-you-sugarcoating-your-feedback-without-realizing-it',
   pi: 'https://www.predictiveindex.com/blog/how-to-have-difficult-conversations-with-employees',
   virtualspeech: 'https://virtualspeech.com/blog/difficult-conversations-at-work',
   manning: 'https://news.byu.edu/news/delivering-bad-news-dont-beat-around-bush',
   latham: 'https://psycnet.apa.org/record/1980-28986-001',
-  latham2003: 'https://www-2.rotman.utoronto.ca/facbios/file/10%20-%20Latham%20&%20Heslin%20CAN%20Psych%202003.pdf',
+  latham2003: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1275117',
   taylor: 'https://psycnet.apa.org/fulltext/2005-08269-007.html',
   eeocAda: 'https://www.eeoc.gov/laws/guidance/enforcement-guidance-reasonable-accommodation-and-undue-hardship-under-ada',
   eeocHarassment: 'https://www.eeoc.gov/employers/small-business/harassment-policy-tips',
