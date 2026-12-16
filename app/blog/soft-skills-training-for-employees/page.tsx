@@ -74,7 +74,7 @@ export default function SoftSkillsTrainingForEmployeesPage() {
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
         <RelatedReading
-          slugs={['sales-role-play-rubric', 'why-sales-training-fails', 'role-play-in-teaching', 'pilot-success-criteria']}
+          slugs={['role-play-exercises-for-managers', 'sales-role-play-rubric', 'why-sales-training-fails', 'role-play-in-teaching']}
         />
       </section>
     </PostShell>

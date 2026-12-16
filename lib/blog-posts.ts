@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'sales-enablement-vs-sales-training',
+    title: 'Sales Enablement vs Sales Training: Two Counts That Tell You Which One You Need',
+    excerpt:
+      'Count one behavior on five calls and in five role plays. What the two numbers mean, what 1,370 cashiers show about skill and habit, and the team size where a hire beats a seminar.',
+    category: 'Buying Guide',
+    readTime: '11 min read',
+    date: 'December 16, 2026',
+    featured: false,
+  },
+  {
+    slug: 'role-play-exercises-for-managers',
+    title: 'Role Play Exercises for Managers: Ten Conversations, and a Slip That Shows What the Employee Heard',
+    excerpt:
+      'Ten exercises with hidden cards and pass marks, a 21-minute run sheet for groups of three, opening lines to try, and the quiet sentences that belong with HR.',
+    category: 'Scenario Guide',
+    readTime: '12 min read',
+    date: 'December 16, 2026',
+    featured: false,
+  },
+  {
     slug: 'soft-skills-training-for-employees',
     title: 'Soft Skills Training for Employees: Turn Each Skill Into a Sentence You Can Hear, Then Role-Play It',
     excerpt:

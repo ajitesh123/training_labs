@@ -71,7 +71,7 @@ export default function WhySalesTrainingFailsPage() {
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
         <RelatedReading
-          slugs={['sales-coaching-framework', 'sales-training-roi', 'sales-coaching-techniques', 'how-much-does-sales-training-cost']}
+          slugs={['sales-enablement-vs-sales-training', 'sales-coaching-framework', 'sales-training-roi', 'sales-coaching-techniques']}
         />
       </section>
     </PostShell>
