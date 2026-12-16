@@ -21,13 +21,13 @@ const CREWS: Record<Crew, { tab: string; r: string; shift: number[]; read: strin
     tab: 'Experienced cashiers',
     r: '.32',
     shift: [1, 4, 5, 3, 2, 7, 6, 9, 8, 0],
-    read: 'A link, but a loose one. Follow the red line: near the bottom when the clock is running, and at the top on an ordinary shift.',
+    read: 'A link, but a loose one. Follow the red line: last when the clock is running, and first on an ordinary shift.',
   },
   new: {
     tab: 'New hires',
     r: '.14',
     shift: [2, 4, 1, 8, 6, 5, 7, 3, 9, 0],
-    read: 'Barely a link. A test score in week one tells you very little about what a new person will do when nobody is timing them.',
+    read: 'Barely a link. A new person’s test score tells you very little about what they will do when nobody is timing them.',
   },
 }
 const N = 10

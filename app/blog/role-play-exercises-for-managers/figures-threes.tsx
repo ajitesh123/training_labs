@@ -42,7 +42,7 @@ export function TableOfThree() {
   return (
     <Figure
       title="21 minutes, three seats, everyone is the manager once"
-      caption="Our run sheet. The comparison counts seven-minute turns: one at a time in front of the room, or in groups of three at once. With numbers that do not divide by three, one group has a second observer."
+      caption="Our run sheet. The comparison counts seven-minute turns: one at a time in front of the room, or in groups of three at once. Anyone left over joins a group as a second observer and takes a turn next time."
     >
       <div ref={ref}>
         <Segmented<string>
@@ -94,12 +94,15 @@ export function TableOfThree() {
         </div>
         <div className="mt-3 grid grid-cols-2 gap-3">
           <Turns label="One pair at the front" value={ROUNDS} total={managers} on={inView} fill="bg-peach" />
-          <Turns label="Groups of three" value={managers} total={managers} on={inView} fill="bg-mint" />
+          <Turns label="Groups of three" value={inThrees(managers)} total={managers} on={inView} fill="bg-mint" />
         </div>
       </div>
     </Figure>
   )
 }
+
+// Anyone left over joins a group as a second observer and does not get a turn.
+const inThrees = (managers: number) => Math.floor(managers / 3) * 3
 
 // Person i sits in seat (i + round) % 3, and seat 0 is the manager.
 const managerIn = (round: number) => (PEOPLE.length - round) % PEOPLE.length

@@ -49,15 +49,6 @@ export function CostPerRep() {
             className="transition-[stroke-dashoffset] duration-[1600ms] ease-out motion-reduce:transition-none"
             style={{ strokeDashoffset: inView ? 0 : 100 }}
           />
-          <text x="150" y="78" fontSize="25" fontWeight="700" fontFamily="var(--font-mono)" fill="var(--color-stamp-red)">
-            One enablement manager
-          </text>
-          <text x="340" y={py(SEMINAR_SEAT) - 14} fontSize="25" fontWeight="700" fontFamily="var(--font-mono)" fill="var(--color-signal)">
-            Seminar seat
-          </text>
-          <g className="transition-opacity delay-[1500ms] duration-500" style={{ opacity: inView ? 1 : 0 }}>
-            <circle cx={px(CROSS)} cy={py(SEMINAR_SEAT)} r="13" fill="var(--color-butter)" stroke="var(--color-ink)" strokeWidth="4" />
-          </g>
           <line
             x1="0"
             x2="0"
@@ -68,6 +59,15 @@ export function CostPerRep() {
             strokeDasharray="9 7"
             style={{ transform: `translateX(${px(reps)}px)` }}
           />
+          <text x="150" y="78" fontSize="25" fontWeight="700" fontFamily="var(--font-mono)" fill="var(--color-stamp-red)" stroke="var(--color-paper)" strokeWidth="10" paintOrder="stroke">
+            One enablement manager
+          </text>
+          <text x="340" y={py(SEMINAR_SEAT) - 14} fontSize="25" fontWeight="700" fontFamily="var(--font-mono)" fill="var(--color-signal)" stroke="var(--color-paper)" strokeWidth="10" paintOrder="stroke">
+            Seminar seat
+          </text>
+          <g className="transition-opacity delay-[1500ms] duration-500" style={{ opacity: inView ? 1 : 0 }}>
+            <circle cx={px(CROSS)} cy={py(SEMINAR_SEAT)} r="13" fill="var(--color-butter)" stroke="var(--color-ink)" strokeWidth="4" />
+          </g>
           <text x={PLOT.x} y="298" fontSize="25" fontFamily="var(--font-mono)" fill="var(--color-ink)">
             10 reps
           </text>

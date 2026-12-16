@@ -29,7 +29,7 @@ const STUDIES: Record<Study, { tab: string; told: number; thought: number; heard
     told: 90,
     thought: 80,
     heard: 80,
-    read: 'No gap at all. Nobody has trouble saying pleasant things clearly.',
+    read: 'No gap between the two sides. Nobody has trouble saying pleasant things clearly.',
   },
 }
 
