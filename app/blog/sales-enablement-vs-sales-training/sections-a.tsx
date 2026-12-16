@@ -143,8 +143,8 @@ export function FixesSection() {
       </p>
       <TransferPull />
       <p>
-        Look at the gap between the top crate and the third. A manager who is pleasant about the training does much less than one who says
-        “I heard you skip the budget question at minute twelve, try it earlier next time.” If nobody on your team has time for that, the
+        Look at the gap between the top crate and the third. A manager who is pleasant about the training is a good start. The stronger
+        link is with someone who says “I heard you skip the budget question at minute twelve, try it earlier next time.” If nobody on your team has time for that, the
         answer is neither a course nor a library. It is{' '}
         <Link href="/blog/sales-coaching-framework" className={LINK}>
           a weekly coaching habit

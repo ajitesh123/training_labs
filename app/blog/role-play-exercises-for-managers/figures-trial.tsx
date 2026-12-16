@@ -49,10 +49,10 @@ export function SupervisorTrial() {
           ))}
           <Track d={WAITING} drawn={WAITING_DRAWN[step]} color="var(--color-signal)" />
           <Track d={FIRST} drawn={FIRST_DRAWN[step]} color="var(--color-stamp-green)" />
-          <text x="168" y="50" fontSize="25" fontWeight="700" fontFamily="var(--font-mono)" fill="var(--color-stamp-green)">
+          <text x="168" y="50" fontSize="25" fontWeight="700" fontFamily="var(--font-mono)" fill="var(--color-stamp-green)" stroke="var(--color-paper)" strokeWidth="10" paintOrder="stroke">
             Trained first
           </text>
-          <text x="168" y="250" fontSize="25" fontWeight="700" fontFamily="var(--font-mono)" fill="var(--color-signal)">
+          <text x="168" y="250" fontSize="25" fontWeight="700" fontFamily="var(--font-mono)" fill="var(--color-signal)" stroke="var(--color-paper)" strokeWidth="10" paintOrder="stroke">
             Waiting
           </text>
           {CHECKS.map((c, i) => (

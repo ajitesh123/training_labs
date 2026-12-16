@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Figure, Segmented, useInView } from '@/components/blog/figures'
 import { useReplay } from './fx'
 
@@ -31,6 +31,8 @@ const CREWS: Record<Crew, { tab: string; r: string; shift: number[]; read: strin
   },
 }
 const N = 10
+const PLAY: Crew[] = ['perfect', 'experienced', 'new']
+const PLAY_MS = 2400
 const LEFT = 150
 const RIGHT = 450
 const yOf = (rank: number) => 62 + rank * 25
@@ -38,8 +40,22 @@ const yOf = (rank: number) => 62 + rank * 25
 export function CashierRanks() {
   const { ref, inView } = useInView<HTMLDivElement>(0.3)
   const [crew, setCrew] = useState<Crew>('perfect')
+  const [touched, setTouched] = useState(false)
   const live = useReplay(inView, 'ranks')
   const { r, shift, read } = CREWS[crew]
+
+  // Plays through the three groups once, then waits for the reader.
+  useEffect(() => {
+    const next = PLAY[PLAY.indexOf(crew) + 1]
+    if (!inView || touched || !next) return
+    const id = window.setTimeout(() => setCrew(next), PLAY_MS)
+    return () => window.clearTimeout(id)
+  }, [inView, touched, crew])
+
+  const choose = (c: Crew) => {
+    setTouched(true)
+    setCrew(c)
+  }
 
   return (
     <Figure
@@ -52,7 +68,7 @@ export function CashierRanks() {
           <Segmented<Crew>
             label="Group"
             value={crew}
-            onChange={setCrew}
+            onChange={choose}
             options={(Object.keys(CREWS) as Crew[]).map((k) => ({ value: k, label: CREWS[k].tab }))}
           />
           <p className="border-2 border-ink bg-butter px-3 py-1.5 font-mono text-[20px] font-bold leading-none text-ink">r = {r}</p>

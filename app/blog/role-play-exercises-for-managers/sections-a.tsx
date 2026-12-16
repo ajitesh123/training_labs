@@ -29,8 +29,8 @@ export function GapSection() {
         were. These managers were not being cowardly. They thought they had said it.
       </p>
       <p>
-        What closed the gap was small. It went away when managers were warned that people would not hear the message the way they meant
-        it. It also went away when the employee sent one line first, asking for the feedback to be as accurate as possible. Knowing that
+        What closed the gap was small. In later rounds, done by email, it went away when managers were warned that people would not hear
+        the message the way they meant it. It also went away when the employee sent one line first, asking for the feedback to be as accurate as possible. Knowing that
         someone will check seems to be enough to make people say the thing.
       </p>
       <p>So build the check into the exercise. We call it the slip, and it takes a minute:</p>

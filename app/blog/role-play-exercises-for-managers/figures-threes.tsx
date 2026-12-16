@@ -84,8 +84,8 @@ export function TableOfThree() {
               className={`blog-fade-up overflow-hidden border-r-2 border-ink py-2 text-center last:border-r-0 ${m.fill}`}
               style={{ flex: m.min, animationDelay: `${i * 160}ms` }}
             >
-              <p className="font-mono text-[13px] font-semibold leading-tight text-ink sm:text-[15px]">{m.label}</p>
-              <p className="font-mono text-[12px] text-ink-2">{m.min} min</p>
+              <p className="font-mono text-[11.5px] font-semibold leading-tight text-ink sm:text-[15px]">{m.label}</p>
+              <p className="font-mono text-[11px] text-ink-2 sm:text-[12px]">{m.min} min</p>
             </div>
           ))}
         </div>

@@ -19,7 +19,7 @@ const ZONES: Record<Zone, { label: string; fill: string; title: string; body: st
     label: 'Enable',
     fill: 'bg-butter',
     title: 'Enablement: they can, and they don’t',
-    body: 'Another course will feel good and change nothing. Ask the three questions in the next section.',
+    body: 'Another course will feel good and change nothing. Ask the three questions further down this page.',
   },
   train: {
     label: 'Train',
