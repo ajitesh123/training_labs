@@ -95,8 +95,8 @@ Check both blog indexes each run; they publish daily.
 | 47 | done 2026-12-14 /blog/negotiation-training-for-sales | Negotiation Training for Sales Teams | negotiation training for sales | Core sales | Autocomplete |
 | 48 | done 2026-12-15 /blog/clinical-communication-skills-training | Clinical Communication Skills Practice for Frontline Staff | clinical communication skills training | Healthcare | Calls: diagnostics 2 |
 | 49 | done 2026-12-15 /blog/soft-skills-training-for-employees | Soft Skills Training for Employees, With Role Play Activities | soft skills training for employees | HR | Autocomplete |
-| 50 | todo | Role Play Exercises for Managers | role play exercises for managers | Management | Autocomplete |
-| 51 | todo | Sales Enablement vs Sales Training | sales enablement vs sales training | Core sales | Autocomplete |
+| 50 | done 2026-12-16 /blog/role-play-exercises-for-managers | Role Play Exercises for Managers | role play exercises for managers | Management | Autocomplete |
+| 51 | done 2026-12-16 /blog/sales-enablement-vs-sales-training | Sales Enablement vs Sales Training | sales enablement vs sales training | Core sales | Autocomplete |
 | 52 | todo | Privacy Checklist for AI Training Tools (HIPAA, GDPR, DPDP) | ai training tools privacy | Buying | Calls: privacy 6 |
 | 53 | todo | Call Center Training Program: A New-Hire Curriculum | call center training program | Support | Autocomplete |
 | 54 | todo | Getting Reps to Actually Practice: An Adoption Playbook | sales training adoption | Buying | Calls: adoption 7 |
@@ -131,6 +131,8 @@ Check both blog indexes each run; they publish daily.
 | 83 | todo | How to Negotiate With Procurement: What Their Manuals Say, and Your Replies | how to negotiate with procurement | Core sales | Autocomplete 14 Dec: how to negotiate with procurement, how to deal with procurement, how to deal with difficult procurement, how to negotiate price in procurement; public manuals (Virginia VITA, NIGP, NASPO, New York OGS) give the buyer's side and no sales page cites them |
 | 84 | todo | Medical Receptionist Training: Check-In, Phones and Results Calls, With Scripts | medical receptionist training | Healthcare | Autocomplete 15 Dec: medical receptionist training, online free, manual pdf, program, cost; the fasting surveys found on 15 Dec (Zenica 2019, Croatia 2013) show instructions fail at the desk, and frontline courses we priced ($12.88 to $277) are written for phlebotomists and medical assistants |
 | 85 | todo | How to Give Feedback to a Coworker: Role Play Scenarios With Pass Marks | how to give feedback to a coworker | Management | Autocomplete 15 Dec: how to give feedback to a coworker, examples, constructive feedback to a coworker, giving feedback role play scenarios, giving and receiving feedback role play; Kluger and DeNisi (1996) found over a third of feedback interventions lowered performance |
+| 86 | todo | How to Say No to a Raise Request: What to Say, and What Must Come With the No | how to say no to a raise request | Management | Autocomplete 16 Dec: how to say no to a raise request, how to say no to a salary increase request, how to tell an employee no to a raise, how to say no to an employee asking for a raise; VirtualSpeech (Oct 2026) found pay, promotion and layoff talks were 6% of manager role plays built and 1% of practice |
+| 87 | todo | Sales Enablement Manager Job Description, With Interview Questions That Test for Results | sales enablement manager job description | Buying | Autocomplete 16 Dec: sales enablement manager job description, sales enablement specialist job description, sales enablement manager interview questions, sales enablement manager salary; SBI (Feb 2025) found 89% of teams own measurement and 44% rate themselves good at it |
 
 ## Key Files
 
