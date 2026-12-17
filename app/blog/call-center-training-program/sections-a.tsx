@@ -95,12 +95,12 @@ export function PlanSection() {
       <DataTable
         columns={['Days', 'Learning', 'Live on the phone', 'They move on when']}
         rows={[
-          ['1 to 5', 'Logins, data security, and “Where’s my order?” from hello to the note', 'Nothing yet. Two hours of listening to real ones', 'Five in a row are right, on the real screens'],
-          ['6 to 8', 'Afternoons: “I want to return this”', 'Mornings: order calls only', 'Five in a row, and yesterday’s live calls checked'],
-          ['9 to 12', 'Afternoons: “You charged me twice”', 'Orders and returns', 'The same'],
-          ['13 to 16', 'Afternoons: “I’ve moved house”', 'Plus charges', 'The same'],
-          ['17 to 20', 'Afternoons: “I want to cancel”, and angrier versions of the first four', 'Plus house moves', 'The same, with a supervisor playing the customer'],
-          ['21 on', 'The rare calls, one a week', 'All five', 'A short check each month'],
+          [<span key="d" className="whitespace-nowrap">1 to 5</span>, 'Logins, data security, and “Where’s my order?” from hello to the note', 'Nothing yet. Two hours of listening to real ones', 'Five in a row are right, on the real screens'],
+          [<span key="d" className="whitespace-nowrap">6 to 8</span>, 'Afternoons: “I want to return this”', 'Mornings: order calls only', 'Five in a row, and yesterday’s live calls checked'],
+          [<span key="d" className="whitespace-nowrap">9 to 12</span>, 'Afternoons: “You charged me twice”', 'Orders and returns', 'The same'],
+          [<span key="d" className="whitespace-nowrap">13 to 16</span>, 'Afternoons: “I’ve moved house”', 'Plus charges', 'The same'],
+          [<span key="d" className="whitespace-nowrap">17 to 20</span>, 'Afternoons: “I want to cancel”, and angrier versions of the first four', 'Plus house moves', 'The same, with a supervisor playing the customer'],
+          [<span key="d" className="whitespace-nowrap">21 on</span>, 'The rare calls, one a week', 'All five', 'A short check each month'],
         ]}
         note="An example for five call types. Harder calls need more days each. Keep the order even if you stretch the calendar."
       />

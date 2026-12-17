@@ -18,7 +18,7 @@ export function ScoreSection() {
       <p>
         There is a practical reason to stay low on the stairs. Researchers pooled 94 samples of people who were{' '}
         <ExtLink href={SRC.ravid}>monitored electronically at work</ExtLink>. They found no evidence that it made anyone better at the job. It
-        did make people more stressed, and more likely to feel their privacy had been invaded.
+        came with more stress, and with a stronger feeling that privacy had been invaded.
       </p>
       <WatchedBars />
       <p>
@@ -82,8 +82,8 @@ export function LawsSection() {
         note="As of December 17, 2026. Many states and countries also have rules on recording calls. Tell people before you record, everywhere."
       />
       <p>
-        If you read down the middle column, two choices take care of most of it: invented customers, and scores that stay out of reviews. Both
-        are yours to make, and neither costs anything.
+        Two free choices keep you out of the hardest rows: invented customers, and scores that stay out of reviews. The rest is paperwork, and
+        it still needs doing: a signed agreement, a notice to your team and a deletion date.
       </p>
     </Section>
   )

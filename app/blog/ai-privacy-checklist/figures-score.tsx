@@ -68,7 +68,7 @@ export function ScoreStairs() {
                 type="button"
                 aria-pressed={at === i}
                 onClick={() => setPicked(i)}
-                className={`flex w-1/4 cursor-pointer flex-col items-center border-2 border-b-0 border-ink px-1 pt-2 transition-colors duration-300 hover:bg-butter [&:not(:first-child)]:-ml-0.5 ${at >= i ? r.fill : 'bg-sheet'}`}
+                className={`flex min-w-0 flex-1 cursor-pointer flex-col items-center border-2 border-b-0 border-ink px-1 pt-2 transition-colors duration-300 first:border-l-0 last:border-r-0 hover:bg-butter [&:not(:first-child)]:-ml-0.5 ${at >= i ? r.fill : 'bg-sheet'}`}
                 style={{ height: BASE_PX + i * STEP_PX }}
               >
                 <span className="block text-center text-[13px] font-semibold leading-tight text-ink sm:text-[15px]">{r.who}</span>
