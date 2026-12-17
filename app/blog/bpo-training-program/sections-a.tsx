@@ -135,7 +135,11 @@ export function MockCallsSection() {
         <Link href="/blog/sales-role-play-rubric" className={LINK}>
           role play rubric guide
         </Link>{' '}
-        covers how to write anchors trainers will score the same way.
+        covers how to write anchors trainers will score the same way. If you run a smaller in-house team, our{' '}
+        <Link href="/blog/call-center-training-program" className={LINK}>
+          call center training program
+        </Link>{' '}
+        teaches one call type at a time and puts new hires on it in week two.
       </p>
       <p>
         Volume is the hard part, because a trainer playing the customer can run only one call at a

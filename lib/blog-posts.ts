@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'call-center-training-program',
+    title: 'Call Center Training Program: Teach One Whole Call at a Time, Not One Subject at a Time',
+    excerpt:
+      'A four-week outline that puts new hires on the phone on day six, what the IRS learned by trying both ways, how to teach one call in five passes, and what it costs.',
+    category: 'Training Guide',
+    readTime: '11 min read',
+    date: 'December 17, 2026',
+    featured: false,
+  },
+  {
+    slug: 'ai-privacy-checklist',
+    title: 'AI Privacy Checklist for Training Tools: The Customer Is Invented, Your Employee Isn’t',
+    excerpt:
+      'Twelve questions for the vendor, an answer sheet to mark after the call, who still has a copy after you press delete, and a note to send your team before the first login.',
+    category: 'Buying Guide',
+    readTime: '11 min read',
+    date: 'December 17, 2026',
+    featured: false,
+  },
+  {
     slug: 'sales-enablement-vs-sales-training',
     title: 'Sales Enablement vs Sales Training: Two Counts That Tell You Which One You Need',
     excerpt:
