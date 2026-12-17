@@ -97,8 +97,8 @@ Check both blog indexes each run; they publish daily.
 | 49 | done 2026-12-15 /blog/soft-skills-training-for-employees | Soft Skills Training for Employees, With Role Play Activities | soft skills training for employees | HR | Autocomplete |
 | 50 | done 2026-12-16 /blog/role-play-exercises-for-managers | Role Play Exercises for Managers | role play exercises for managers | Management | Autocomplete |
 | 51 | done 2026-12-16 /blog/sales-enablement-vs-sales-training | Sales Enablement vs Sales Training | sales enablement vs sales training | Core sales | Autocomplete |
-| 52 | todo | Privacy Checklist for AI Training Tools (HIPAA, GDPR, DPDP) | ai training tools privacy | Buying | Calls: privacy 6 |
-| 53 | todo | Call Center Training Program: A New-Hire Curriculum | call center training program | Support | Autocomplete |
+| 52 | done 2026-12-17 /blog/ai-privacy-checklist | Privacy Checklist for AI Training Tools (HIPAA, GDPR, DPDP) | ai privacy checklist (row keyword ai training tools privacy had no autocomplete demand on 17 Dec) | Buying | Calls: privacy 6; autocomplete 17 Dec: ai privacy checklist, ai vendor due diligence checklist |
+| 53 | done 2026-12-17 /blog/call-center-training-program | Call Center Training Program: A New-Hire Curriculum | call center training program | Support | Autocomplete |
 | 54 | todo | Getting Reps to Actually Practice: An Adoption Playbook | sales training adoption | Buying | Calls: adoption 7 |
 | 55 | todo | Sales Coaching Certification Options | sales coaching certification | Core coaching | Autocomplete |
 | 56 | todo | Role Play Exercises for Students (Communication Skills) | role play exercises for students | Education | Autocomplete |
@@ -133,6 +133,8 @@ Check both blog indexes each run; they publish daily.
 | 85 | todo | How to Give Feedback to a Coworker: Role Play Scenarios With Pass Marks | how to give feedback to a coworker | Management | Autocomplete 15 Dec: how to give feedback to a coworker, examples, constructive feedback to a coworker, giving feedback role play scenarios, giving and receiving feedback role play; Kluger and DeNisi (1996) found over a third of feedback interventions lowered performance |
 | 86 | todo | How to Say No to a Raise Request: What to Say, and What Must Come With the No | how to say no to a raise request | Management | Autocomplete 16 Dec: how to say no to a raise request, how to say no to a salary increase request, how to tell an employee no to a raise, how to say no to an employee asking for a raise; VirtualSpeech (Oct 2026) found pay, promotion and layoff talks were 6% of manager role plays built and 1% of practice |
 | 87 | todo | Sales Enablement Manager Job Description, With Interview Questions That Test for Results | sales enablement manager job description | Buying | Autocomplete 16 Dec: sales enablement manager job description, sales enablement specialist job description, sales enablement manager interview questions, sales enablement manager salary; SBI (Feb 2025) found 89% of teams own measurement and 44% rate themselves good at it |
+| 88 | todo | Call Center Training Manual: What to Put on One Page per Call Type, With a Template | call center training manual | Support | Autocomplete 17 Dec: call center training manual pdf, call center training manual, call center training guide pdf, call center agent training manual pdf, outbound call center training manual pdf; top results for the program keyword (Zendesk, Seismic, Nextiva) list modules by subject and give no page for a single call |
+| 89 | todo | AI Vendor Evaluation Checklist for L&D: How to Test a Training Tool Before You Buy | ai vendor evaluation checklist | Buying | Autocomplete 17 Dec: ai vendor evaluation checklist, ai vendor evaluation framework, ai vendor risk assessment questionnaire, ai vendor assessment; the search results list (GEP, Vanta, Captain Compliance) is about legal and security risk, not whether people learn |
 
 ## Key Files
 

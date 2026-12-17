@@ -91,6 +91,13 @@ export function TemplateSection() {
       </p>
       <SameScenarioRescore />
       <p>
+        For the security and privacy gate, our{' '}
+        <Link href="/blog/ai-privacy-checklist" className={LINK}>
+          AI privacy checklist
+        </Link>{' '}
+        has twelve questions to put to the vendor in week one.
+      </p>
+      <p>
         If you need a rubric, our{' '}
         <Link href="/blog/sales-role-play-rubric" className={LINK}>
           sales role play rubric guide
