@@ -64,7 +64,6 @@ export const SRC = {
   deepgram: 'https://developers.deepgram.com/docs/the-deepgram-model-improvement-partnership-program',
   eleven: 'https://elevenlabs.io/docs/developers/resources/zero-retention-mode',
   hyperbound: 'https://www.hyperbound.ai/privacy-policy',
-  quantified: 'https://www.quantified.ai/privacy-policy',
   mursion: 'https://www.mursion.com/privacy-policy/',
   ravid: 'https://onlinelibrary.wiley.com/doi/10.1111/peps.12514',
   euGuide: 'https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-01/guide-prohibited_en.pdf',

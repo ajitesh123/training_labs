@@ -20,36 +20,36 @@ const EMPLOYEE: Line[] = [
   { label: 'Problem', text: 'Interrupted her twice' },
   { label: 'Score', text: '41 out of 100' },
 ]
-// Each pair of lines is checked customer first, then employee. Two stamps follow.
-const CHECKS = CUSTOMER.length * 2
-const LAST = CHECKS + 2
+// Four lines, a beat, then the stamp.
+const STAMP_AT = CUSTOMER.length + 1
+const LAST = STAMP_AT
 
 export function WhoIsRealHero() {
-  const { ref, inView } = useInView<HTMLDivElement>(0.2)
-  const step = useStepper(inView, LAST, 520, 'hero')
-
   return (
     <div
-      ref={ref}
       className="tl-dots relative mb-12 border-2 border-ink bg-sheet px-3 pb-4 pt-4 shadow-[7px_7px_0_var(--color-ink)] sm:px-6 sm:pb-6 sm:pt-5"
     >
       <p className="tl-mono text-[11.5px] font-semibold text-ink-2">[ One practice call. Who is it about? ]</p>
       <div className="mt-4 grid gap-5 sm:grid-cols-2">
-        <Person title="The customer" lines={CUSTOMER} checked={Math.ceil(step / 2)} real={false} done={step > CHECKS} />
-        <Person title="Your employee" lines={EMPLOYEE} checked={Math.floor(step / 2)} real done={step > CHECKS + 1} />
+        <Person title="The customer" lines={CUSTOMER} real={false} />
+        <Person title="Your employee" lines={EMPLOYEE} real />
       </div>
       <p className="mt-5 text-[11px] leading-snug text-ink-2">Both people here are invented. In your practice calls, only one of them is.</p>
     </div>
   )
 }
 
-type PersonProps = { title: string; lines: Line[]; checked: number; real: boolean; done: boolean }
+type PersonProps = { title: string; lines: Line[]; real: boolean }
 
-/** A record card. Invented lines are crossed out, real ones are highlighted. */
-function Person({ title, lines, checked, real, done }: PersonProps) {
+/** A record card. Invented lines are crossed out, real ones are highlighted. Each card starts when it is seen. */
+function Person({ title, lines, real }: PersonProps) {
+  const { ref, inView } = useInView<HTMLElement>(0.45)
+  const checked = useStepper(inView, LAST, 900, title)
+  const done = checked >= STAMP_AT
   const faded = done && !real
   return (
     <section
+      ref={ref}
       className={`relative border-2 px-3.5 pb-3 pt-3 transition-[background-color,border-color,box-shadow] duration-500 sm:px-4 ${
         faded ? 'border-dashed border-ink/50 bg-transparent' : 'border-ink bg-sheet'
       } ${done && real ? 'shadow-[5px_5px_0_var(--color-ink)]' : ''}`}

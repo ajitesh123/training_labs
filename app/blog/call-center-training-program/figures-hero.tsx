@@ -10,9 +10,9 @@ const CALLS = ['Order', 'Return', 'Charge', 'Move', 'Cancel']
 const PARTS = ['ID', 'Screen', 'Rule', 'Words', 'Note']
 const SIZE = 5
 const TAUGHT = 10
-// Ten tiles, a beat, the phone rings, then two stamps.
+// Ten tiles, a beat, the phone rings, then the stamp.
 const RING_AT = TAUGHT + 2
-const LAST = RING_AT + 3
+const LAST = RING_AT + 1
 
 /** The order a tile is taught in (0 is first), for each way of filling the grid. */
 const ORDER = {
@@ -21,18 +21,14 @@ const ORDER = {
 }
 
 export function TenLessonsHero() {
-  const { ref, inView } = useInView<HTMLDivElement>(0.2)
-  const step = useStepper(inView, LAST, 380, 'hero')
-
   return (
     <div
-      ref={ref}
       className="tl-dots relative mb-12 border-2 border-ink bg-sheet px-3 pb-4 pt-4 shadow-[7px_7px_0_var(--color-ink)] sm:px-6 sm:pb-6 sm:pt-5"
     >
       <p className="tl-mono text-[11.5px] font-semibold text-ink-2">[ Two new hires, ten lessons each ]</p>
       <div className="mt-4 grid gap-6 sm:grid-cols-2 sm:gap-6">
-        <Grid title="Ben learned subjects" order="rows" step={step} answer="Can’t take it" ok={false} stampAt={RING_AT + 1} />
-        <Grid title="Ana learned calls" order="columns" step={step} answer="Takes it" ok stampAt={RING_AT + 2} />
+        <Grid title="Ben learned subjects" order="rows" answer="Can’t take it" ok={false} />
+        <Grid title="Ana learned calls" order="columns" answer="Takes it" ok />
       </div>
       <p className="mt-4 text-[11px] leading-snug text-ink-2">
         Across: five kinds of call. Down: checking ID, finding it on screen, the rule, the words, the note. Invented people, ordinary calls.
@@ -41,12 +37,15 @@ export function TenLessonsHero() {
   )
 }
 
-type GridProps = { title: string; order: keyof typeof ORDER; step: number; answer: string; ok: boolean; stampAt: number }
+type GridProps = { title: string; order: keyof typeof ORDER; answer: string; ok: boolean }
 
-function Grid({ title, order, step, answer, ok, stampAt }: GridProps) {
+/** One new hire. Each grid starts when it is seen, so the second one is not over early on a phone. */
+function Grid({ title, order, answer, ok }: GridProps) {
+  const { ref, inView } = useInView<HTMLElement>(0.45)
+  const step = useStepper(inView, LAST, 420, order)
   const ringing = step >= RING_AT
   return (
-    <section>
+    <section ref={ref}>
       <h3 className="font-mono text-[18px] font-bold uppercase leading-none text-ink sm:text-[19px]">{title}</h3>
       <div className="mt-3 grid grid-cols-[52px_repeat(5,minmax(0,1fr))] gap-[5px]">
         <span />
@@ -70,7 +69,7 @@ function Grid({ title, order, step, answer, ok, stampAt }: GridProps) {
         </p>
         <span
           className={`tl-stamp shrink-0 bg-sheet text-[14.5px] sm:text-[15px] ${ok ? 'text-stamp-green' : 'text-stamp-red'}`}
-          style={{ ...stampStyle(step >= stampAt, 0.1, ok ? '3deg' : '-4deg'), mixBlendMode: 'normal' }}
+          style={{ ...stampStyle(step >= LAST, 0.1, ok ? '3deg' : '-4deg'), mixBlendMode: 'normal' }}
         >
           {answer}
         </span>

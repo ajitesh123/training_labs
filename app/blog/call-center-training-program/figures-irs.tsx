@@ -33,23 +33,25 @@ export function IrsFourYears() {
     >
       <div ref={ref} className="grid gap-4 sm:grid-cols-[1fr_1.35fr]">
         <div className="border-2 border-ink bg-paper p-3.5">
-          <p className="font-mono text-[26px] font-bold leading-none text-ink">{now.year}</p>
-          <div className="relative mt-3 h-[104px]" aria-hidden>
-            {CARD_FILLS.map((fill, i) => (
-              <span
-                key={fill}
-                className={`absolute h-[58px] w-[92px] border-2 border-ink transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.3,1.4,0.5,1)] motion-reduce:transition-none ${fill}`}
-                style={{
-                  left: i * 17,
-                  top: i * 10,
-                  opacity: i < now.cards ? 1 : 0,
-                  transform: i < now.cards ? `rotate(${(i % 2 ? 1 : -1) * (now.cards > 2 ? 5 : 2)}deg)` : 'translateY(-26px)',
-                }}
-              >
-                <span className="ml-2 mt-2 block h-1.5 w-12 bg-ink" />
-                <span className="ml-2 mt-1.5 block h-1 w-16 bg-ink/40" />
-              </span>
-            ))}
+          <div className="flex justify-between sm:block">
+            <p className="font-mono text-[26px] font-bold leading-none text-ink">{now.year}</p>
+            <div className="relative h-[104px] w-[164px] sm:mt-3 sm:w-auto" aria-hidden>
+              {CARD_FILLS.map((fill, i) => (
+                <span
+                  key={fill}
+                  className={`absolute h-[58px] w-[92px] border-2 border-ink transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.3,1.4,0.5,1)] motion-reduce:transition-none ${fill}`}
+                  style={{
+                    left: i * 17,
+                    top: i * 10,
+                    opacity: i < now.cards ? 1 : 0,
+                    transform: i < now.cards ? `rotate(${(i % 2 ? 1 : -1) * (now.cards > 2 ? 5 : 2)}deg)` : 'translateY(-26px)',
+                  }}
+                >
+                  <span className="ml-2 mt-2 block h-1.5 w-12 bg-ink" />
+                  <span className="ml-2 mt-1.5 block h-1 w-16 bg-ink/40" />
+                </span>
+              ))}
+            </div>
           </div>
           <p key={now.year} className="blog-fade-up mt-2 min-h-[110px] text-[15.5px] leading-snug text-ink sm:min-h-[150px]">
             {now.what}

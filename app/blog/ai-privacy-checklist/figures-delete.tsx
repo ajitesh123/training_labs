@@ -13,12 +13,12 @@ type Copy = { days: number | null; text: string }
 type Holder = { name: string } & Record<Mode, Copy>
 
 const HOLDERS: Holder[] = [
-  { name: 'The training app', before: { days: null, text: '“As long as necessary”' }, after: { days: 0, text: 'Gone the same day' } },
-  { name: 'The AI model supplier', before: { days: 30, text: 'Up to 30 days' }, after: { days: 0, text: 'Zero retention, if approved' } },
-  { name: 'The speech-to-text supplier', before: { days: null, text: 'Kept to improve its models' }, after: { days: 0, text: 'Opted out' } },
-  { name: 'The voice supplier', before: { days: null, text: 'Kept, no number given' }, after: { days: 0, text: 'Zero retention, on some plans' } },
+  { name: 'The app', before: { days: null, text: '“As long as necessary”' }, after: { days: 0, text: 'Gone the same day' } },
+  { name: 'AI model', before: { days: 30, text: 'Up to 30 days' }, after: { days: 0, text: 'Zero retention, if approved' } },
+  { name: 'Speech to text', before: { days: null, text: 'Kept to improve its models' }, after: { days: 0, text: 'Opted out' } },
+  { name: 'Voice', before: { days: null, text: 'Kept, no number given' }, after: { days: 0, text: 'Zero retention, on some plans' } },
   { name: 'Backups', before: { days: null, text: 'Ask' }, after: { days: 30, text: '30 days, in the contract' } },
-  { name: 'The file your manager saved', before: { days: null, text: 'On a laptop' }, after: { days: 0, text: 'Downloads switched off' } },
+  { name: 'Manager’s laptop', before: { days: null, text: 'A saved file' }, after: { days: 0, text: 'Downloads off' } },
 ]
 const AXIS_DAYS = 90
 const WAIT_MS = 4600
@@ -45,7 +45,7 @@ export function AfterDelete() {
   return (
     <Figure
       title="You press delete on day zero. Who still has a copy?"
-      caption="An example chain, not any one product. The three supplier rows follow the published defaults in the table below. Striped bars have no end date we could find, so they run off the page."
+      caption="An example chain, not any one product. The model, speech and voice rows follow the published defaults in the table below. Striped bars have no end date we could find, so they run off the page."
       source="OpenAI, Anthropic, Deepgram and ElevenLabs documentation, read December 2026."
     >
       <div ref={ref}>

@@ -51,7 +51,7 @@ export function ScoreStairs() {
       caption="Our reading of where practice stops and assessment starts. The European Union rule is in Annex III, point 4, of the AI Act."
     >
       <div ref={ref}>
-        <div className="relative border-2 border-ink bg-paper px-2 pt-[62px] sm:px-4">
+        <div className="relative border-2 border-ink bg-paper pt-[62px]">
           <div
             aria-hidden
             className="absolute z-10 w-1/4 px-1 transition-[left,bottom] duration-700 ease-[cubic-bezier(0.3,1.3,0.5,1)] motion-reduce:transition-none"
@@ -68,7 +68,7 @@ export function ScoreStairs() {
                 type="button"
                 aria-pressed={at === i}
                 onClick={() => setPicked(i)}
-                className={`w-1/4 cursor-pointer border-2 border-b-0 border-ink px-1 pt-2 align-top transition-colors duration-300 hover:bg-butter [&:not(:first-child)]:border-l-0 ${at >= i ? r.fill : 'bg-sheet'}`}
+                className={`flex w-1/4 cursor-pointer flex-col items-center border-2 border-b-0 border-ink px-1 pt-2 transition-colors duration-300 hover:bg-butter [&:not(:first-child)]:-ml-0.5 ${at >= i ? r.fill : 'bg-sheet'}`}
                 style={{ height: BASE_PX + i * STEP_PX }}
               >
                 <span className="block text-center text-[13px] font-semibold leading-tight text-ink sm:text-[15px]">{r.who}</span>

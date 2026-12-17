@@ -71,7 +71,7 @@ export function PracticeClock() {
           <Lane key={`${view}-g`} label="Took turns role-playing in a group" value={result.group} result={result} on={inView} fill="bg-peach" />
           <Lane key={`${view}-s`} label="Practiced every call alone, on a simulator" value={result.solo} result={result} on={inView} fill="bg-mint" />
         </div>
-        <p key={view} className="blog-fade-up mt-4 min-h-[88px] text-[15.5px] leading-snug text-ink sm:min-h-[66px]">
+        <p key={view} className="blog-fade-up mt-4 min-h-[108px] text-[15.5px] leading-snug text-ink sm:min-h-[44px]">
           {result.read}
         </p>
       </div>

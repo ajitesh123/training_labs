@@ -17,7 +17,7 @@ export default function CallCenterTrainingProgramPage() {
         date={meta.date}
         readTime={meta.readTime}
         title={post.title}
-        lede="Two people start on Monday. Ten lessons later, one of them can answer the phone and the other can’t, and nobody was lazy. A call center training program is mostly a question of order, and most of them have it backwards."
+        lede="Two people start on Monday. Ten lessons later, one of them can answer the phone and the other can’t, and nobody was lazy. A call center training program is mostly a question of order, and a lot of them have it backwards."
       />
       <TenLessonsHero />
 
