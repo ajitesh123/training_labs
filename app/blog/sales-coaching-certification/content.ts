@@ -5,7 +5,7 @@ export const post: PostSeo = {
   title: 'Sales Coaching Certification: What Each Program Makes You Prove, and What It Costs',
   seoTitle: 'Sales Coaching Certification: Programs, Prices, Tests',
   description:
-    'Sales coaching certification compared: programs from $197 to $9,000, what each one checks before it certifies you, the ICF route, and how to certify managers yourself.',
+    'Sales coaching certification compared: programs from $197 to $9,000, what each checks before it certifies you, the ICF route, and certifying managers in-house.',
   datePublished: '2026-12-18',
   faqs: [
     {
