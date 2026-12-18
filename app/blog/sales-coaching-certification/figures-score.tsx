@@ -78,12 +78,13 @@ export function CoachingScorecard() {
           ]}
         />
         <div className="mt-4 grid gap-4 md:grid-cols-[1.25fr_1fr]">
-          <div className="space-y-2">
+          {/* Phones show the latest turns in a fixed window, chat style, so the sheet stays in view below. */}
+          <div className="flex h-[300px] flex-col justify-end gap-2 overflow-hidden md:h-auto md:justify-start">
             {script.turns.map((t, i) => (
               <div
                 key={`${version}-${i}`}
-                className={`border-2 border-ink px-3 py-2 transition-opacity duration-300 ${t.who === 'Manager' ? 'mr-6 bg-sky-soft' : 'ml-6 bg-sheet'} ${
-                  i < shown ? 'blog-fade-up' : 'opacity-0'
+                className={`shrink-0 border-2 border-ink px-3 py-2 transition-opacity duration-300 ${t.who === 'Manager' ? 'mr-6 bg-sky-soft' : 'ml-6 bg-sheet'} ${
+                  i < shown ? 'blog-fade-up' : 'hidden md:block md:opacity-0'
                 }`}
               >
                 <p className="tl-mono text-[9.5px] font-semibold text-ink-2">{t.who}</p>

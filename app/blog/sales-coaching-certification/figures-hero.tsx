@@ -59,7 +59,7 @@ function Sheet({ cert, i, inView, lifted }: SheetProps) {
         <p className="mt-1 text-[11.5px] leading-tight text-ink-2">{cert.example}</p>
         <div className="mt-auto flex flex-col items-start gap-2 pt-3">
           <span
-            className={`tl-stamp bg-sheet text-[10px] sm:text-[11px] ${cert.watched ? 'text-stamp-green' : 'text-stamp-red'}`}
+            className={`tl-stamp ml-1.5 bg-sheet text-[10px] sm:text-[11px] ${cert.watched ? 'text-stamp-green' : 'text-stamp-red'}`}
             style={{ ...stampStyle(inView, 2.4 + i * 0.4, cert.watched ? '-6deg' : i % 2 ? '5deg' : '-4deg'), mixBlendMode: 'normal' }}
           >
             {cert.watched ? 'Watched' : 'Not watched'}

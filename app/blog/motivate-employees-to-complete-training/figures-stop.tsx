@@ -62,7 +62,7 @@ export function WhereTheyStop() {
   return (
     <Figure
       title="What does the report show? Find the step, then the fix"
-      caption="Each symptom points at one step. The checks in the first row come from Maxit’s December 2026 guide; the 32% who say they already know the material is from iSpring’s 2026 survey. The fixes are ours."
+      caption="Each symptom points at one step. The checks for “Never opened it” come from Maxit’s December 2026 guide; the 32% who say they already know the material is from iSpring’s 2026 survey. The fixes are ours."
     >
       <div ref={ref}>
         <p className="tl-mono mb-2 text-[11px] font-semibold text-ink-2">What you see</p>
