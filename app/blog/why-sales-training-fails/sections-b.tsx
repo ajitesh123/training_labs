@@ -120,7 +120,11 @@ export function PracticeToolsSection() {
       <p>
         The plan needs someone to play the buyer 64 times for a team of eight. Peers are fine for the first two weeks. After
         that they know the lines and go easy on each other. Managers do it well, and the figure above shows what it does to
-        their week.
+        their week. If reps stop turning up once the novelty wears off, our guide on{' '}
+        <Link href="/blog/motivate-employees-to-complete-training" className={LINK}>
+          how to motivate employees to complete training
+        </Link>{' '}
+        shows how to find the step where they stop.
       </p>
       <p>
         This is the part <ExtLink href={SRC.ttai}>Tough Tongue AI</ExtLink> is for. You describe the buyer, including the ones

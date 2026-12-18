@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'motivate-employees-to-complete-training',
+    title: 'How to Motivate Employees to Complete Training: Find Where They Stop, Then Fix That One Step',
+    excerpt:
+      'Five places people stop and the fix for each, what research says about managers, mandates and rewards, an if-then planner, and the four numbers to count instead of completions.',
+    category: 'Training Guide',
+    readTime: '11 min read',
+    date: 'December 18, 2026',
+    featured: false,
+  },
+  {
+    slug: 'sales-coaching-certification',
+    title: 'Sales Coaching Certification: What Each Program Makes You Prove, and What It Costs',
+    excerpt:
+      'Nine programs from $197 to $9,000 sorted by what earns the certificate, why 13 weeks beat two days, the ICF route, and how to certify your own managers by watching them coach.',
+    category: 'Coaching Guide',
+    readTime: '11 min read',
+    date: 'December 18, 2026',
+    featured: false,
+  },
+  {
     slug: 'call-center-training-program',
     title: 'Call Center Training Program: Teach One Whole Call at a Time, Not One Subject at a Time',
     excerpt:
