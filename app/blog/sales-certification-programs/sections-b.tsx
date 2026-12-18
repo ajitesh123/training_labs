@@ -54,7 +54,12 @@ export function InHouseSection() {
         <ExtLink href={SRC.ttai}>Tough Tongue AI</ExtLink> can play that buyer and score the five moves, so reps
         retake the role play without booking a manager. The Business plan is $299 a month for 15 seats and 2,990
         pooled minutes (December 2026). Keep a person on gate three. Software can check that a rep said the right
-        things. A manager should decide if they are ready for a customer.
+        things. A manager should decide if they are ready for a customer. The managers who run these gates can be
+        certified the same way; our guide to{' '}
+        <Link href="/blog/sales-coaching-certification" className={LINK}>
+          sales coaching certification
+        </Link>{' '}
+        shows how.
       </p>
     </Section>
   )
