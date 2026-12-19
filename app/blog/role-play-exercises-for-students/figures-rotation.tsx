@@ -47,7 +47,7 @@ export function TrioRotation() {
           {SEATS.map((s, i) => (
             <div key={s.label} className="absolute inset-y-0 w-1/3 border-ink" style={{ left: `${(i * 100) / 3}%`, borderLeftWidth: i ? 2 : 0 }}>
               <p className={`tl-mono border-b-2 border-ink py-1 text-center text-[10.5px] font-semibold text-ink ${s.fill}`}>{s.label}</p>
-              <p className="mt-1 text-center text-[11px] text-ink-2">{s.note}</p>
+              <p className="mt-1 px-1 text-center text-[11px] leading-tight text-ink-2">{s.note}</p>
             </div>
           ))}
           {STUDENTS.map((name, i) => {

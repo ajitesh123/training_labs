@@ -104,6 +104,10 @@ export function TeamShapeFit() {
                   </span>
                 </div>
                 <div className="relative flex h-5 border-2 border-ink bg-sheet">
+                  <span
+                    className="absolute z-10 -top-1 bottom-[-4px] w-[3px] bg-ink transition-[left] duration-300"
+                    style={{ left: `calc(${pos(reps) * 100}% - 1.5px)` }}
+                  />
                   {runs(s).map((r) => (
                     <div
                       key={r.from}
@@ -111,10 +115,6 @@ export function TeamShapeFit() {
                       style={{ width: `${(pos(r.to) - pos(r.from) + (r.to === MAX ? 0 : pos(r.to + 1) - pos(r.to))) * 100}%` }}
                     />
                   ))}
-                  <span
-                    className="absolute -top-1 bottom-[-4px] w-[3px] bg-ink transition-[left] duration-300"
-                    style={{ left: `calc(${pos(reps) * 100}% - 1.5px)` }}
-                  />
                 </div>
                 <p className="mt-1 font-mono text-xs font-semibold text-ink">{j.note}</p>
               </div>

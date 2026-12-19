@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { type CSSProperties, useState } from 'react'
 import { CountUp, Figure, Segmented, useInView } from '@/components/blog/figures'
 import { printStyle, stampStyle, useReplay } from './fx'
 
@@ -77,8 +77,10 @@ export function RewindChecklist() {
                 >
                   {who}
                 </span>
-                <span className={marked(take, i, who) ? 'tl-mark' : ''} style={marked(take, i, who) ? hl(live, checksAt) : undefined}>
-                  {line}
+                <span>
+                  <span className={marked(take, i, who) ? 'tl-mark' : ''} style={marked(take, i, who) ? hl(live, checksAt) : undefined}>
+                    {line}
+                  </span>
                 </span>
               </li>
             ))}
@@ -120,4 +122,8 @@ export function RewindChecklist() {
 const marked = (take: Take, i: number, who: string) => take === 'rewind' && i >= 2 && who === 'S'
 
 /** Highlighter swipe that runs after the lines print. */
-const hl = (on: boolean, at: number) => (on ? { animation: `tl-hl 0.55s ${at}s ease-out forwards` } : undefined)
+const hl = (on: boolean, at: number): CSSProperties => ({
+  boxDecorationBreak: 'clone',
+  WebkitBoxDecorationBreak: 'clone',
+  ...(on ? { animation: `tl-hl 0.55s ${at}s ease-out forwards` } : {}),
+})

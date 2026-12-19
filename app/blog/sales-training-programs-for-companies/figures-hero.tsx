@@ -33,8 +33,8 @@ export function ProgramsSieveHero() {
     >
       <p className="tl-mono text-[11.5px] font-semibold text-ink-2">[ 51 sales training programs, one directory ]</p>
       <div className="mt-4 grid gap-4 sm:grid-cols-[1.25fr_1fr]">
-        <div className="border-2 border-ink bg-paper p-3">
-          <div className="grid grid-cols-[repeat(17,minmax(0,1fr))] gap-[3px]">
+        <div className="flex flex-col border-2 border-ink bg-paper p-3">
+          <div className="grid grid-cols-[repeat(13,minmax(0,1fr))] gap-1">
             {Array.from({ length: TOTAL }, (_, k) => (
               <span
                 key={k}
@@ -45,7 +45,7 @@ export function ProgramsSieveHero() {
               />
             ))}
           </div>
-          <div className="mt-3 flex items-end justify-between gap-3">
+          <div className="mt-auto flex items-end justify-between gap-3 pt-3">
             <p className="text-[13.5px] font-semibold leading-snug text-ink">{f.label}</p>
             <p className="font-mono text-2xl font-bold text-ink">
               <CountUp value={inView ? f.count : 0} start={inView} durationMs={700} />
