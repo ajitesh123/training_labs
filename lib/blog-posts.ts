@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'role-play-exercises-for-students',
+    title: 'Role Play Exercises for Students: 12 Role Cards, and How to Run Them So Everyone Talks',
+    excerpt:
+      'Twelve exercises for middle school, high school and college, each with two role cards and a pass mark, a trio rotation that gives every student a turn, and how to debrief.',
+    category: 'Teaching Guide',
+    readTime: '12 min read',
+    date: 'December 19, 2026',
+    featured: false,
+  },
+  {
+    slug: 'sales-training-programs-for-companies',
+    title: 'Sales Training Programs for Companies: How to Choose One That Changes Your Calls',
+    excerpt:
+      'Find the gap on your calls, match the program to your team size, ask for the 90 days after, score finalists on one sheet, and pilot with one team before buying.',
+    category: 'Buying Guide',
+    readTime: '12 min read',
+    date: 'December 19, 2026',
+    featured: false,
+  },
+  {
     slug: 'motivate-employees-to-complete-training',
     title: 'How to Motivate Employees to Complete Training: Find Where They Stop, Then Fix That One Step',
     excerpt:
