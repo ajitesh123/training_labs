@@ -114,7 +114,12 @@ export function ExamplesSection() {
         into the curriculum did better than one-off activities. In content subjects, the scene is a way to use facts, so
         give students the facts first. As{' '}
         <ExtLink href={SRC.harvard}>Harvard’s ABLConnect</ExtLink> notes, students need a basic grasp of the material
-        before they can take on a role in it.
+        before they can take on a role in it. For communication skills on their own, such as asking for help or making
+        a phone call, see our{' '}
+        <Link href="/blog/role-play-exercises-for-students" className={LINK}>
+          role play exercises for students
+        </Link>
+        , with role cards and pass marks.
       </p>
     </Section>
   )
