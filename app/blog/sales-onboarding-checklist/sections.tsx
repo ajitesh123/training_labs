@@ -156,7 +156,11 @@ export function RoleSection() {
         <Link href="/blog/bpo-training-program" className={LINK}>
           BPO training program guide
         </Link>{' '}
-        covers both.
+        covers both. Selling subscription software, where reps may own renewals too? Our{' '}
+        <Link href="/blog/saas-sales-training" className={LINK}>
+          SaaS sales training guide
+        </Link>{' '}
+        adds the drills that come after the signature.
       </p>
     </Section>
   )
