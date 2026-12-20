@@ -86,9 +86,9 @@ export function MoreExercisesSection() {
             'Parker-Gibson: $3.50 per participant (educational soft copy), $5.50 hard copy; teacher’s package samples free',
           ],
           [
-            <ExtLink key="k" href={SRC.drrcSite}>Kellogg DRRC</ExtLink>,
-            'More than 200 negotiation, dispute and teamwork exercises with teaching notes; a course builder emails roles to students',
-            'Per exercise; students can pay DRRC directly',
+            <ExtLink key="k" href={SRC.drrc}>Kellogg DRRC</ExtLink>,
+            'More than 200 exercises and cases in negotiation, dispute resolution, decision-making and teamwork, each with teaching notes',
+            'Not listed on the DRRC page; ordered through TeachwithKellogg.com',
           ],
           [
             <ExtLink key="i" href={SRC.inp}>Harvard International Negotiation Program</ExtLink>,

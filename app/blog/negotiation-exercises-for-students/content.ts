@@ -61,7 +61,6 @@ export const SRC = {
   ponParker: 'https://pon.harvard.edu/shop/parker-gibson/',
   ponStore: 'https://www.pon.harvard.edu/store/role-simulations-resources',
   drrc: 'https://www.kellogg.northwestern.edu/academics-research/dispute-resolution-research-center/teaching-resources',
-  drrcSite: 'https://new.negotiationexercises.com/',
   inp: 'https://inp.harvard.edu/negotiation-curriculum-for-students',
   landmark: 'https://landmarkcases.org/teaching-strategies/mock-negotiation',
   loewenstein: 'https://link.springer.com/article/10.3758/BF03212967',
