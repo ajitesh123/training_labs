@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'saas-sales-training',
+    title: 'SaaS Sales Training: What Each Role Should Practice, From First Call to Renewal',
+    excerpt:
+      'What SDRs, AEs and CSMs should practice from the first call to the renewal, four drills with pass marks, a weekly 45-minute plan, and what SaaS courses cost in 2026.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 20, 2026',
+    featured: false,
+  },
+  {
+    slug: 'negotiation-exercises-for-students',
+    title: 'Negotiation Exercises for Students: Six Free Role Plays With Numbers, Timings and a Debrief',
+    excerpt:
+      'Six exercises from middle school to law school with secret role sheets and point tables, a run sheet for one class period, and a results-board debrief backed by research.',
+    category: 'Teaching Guide',
+    readTime: '12 min read',
+    date: 'December 20, 2026',
+    featured: false,
+  },
+  {
     slug: 'role-play-exercises-for-students',
     title: 'Role Play Exercises for Students: 12 Role Cards, and How to Run Them So Everyone Talks',
     excerpt:

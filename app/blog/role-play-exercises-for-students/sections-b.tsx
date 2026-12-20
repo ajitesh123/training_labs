@@ -61,6 +61,13 @@ export function DebriefSection() {
         A weak debrief says “good job, maybe more eye contact.” A stronger one names one ticked item and one missed item, and replays the
         missed one within the same minute, so the student leaves having said the better line, not just having heard about it.
       </p>
+      <p>
+        For exercises with a number at stake, such as a price or a job offer, post every pair’s result on the board before the debrief; our{' '}
+        <Link href="/blog/negotiation-exercises-for-students" className={LINK}>
+          negotiation exercises for students
+        </Link>{' '}
+        show how.
+      </p>
     </Section>
   )
 }
