@@ -87,15 +87,15 @@ export function ResultsBoard() {
         <div className="mt-4 grid grid-cols-3 gap-2 text-center">
           <div className="border-2 border-ink bg-sheet p-2">
             <p className="tl-mono text-[9.5px] font-semibold text-ink-2">Found 240</p>
-            <p className="font-mono text-xl font-bold text-ink">{best} of 12</p>
+            <p className="whitespace-nowrap font-mono text-base font-bold text-ink sm:text-xl">{best} of 12</p>
           </div>
           <div className="border-2 border-ink bg-sheet p-2">
             <p className="tl-mono text-[9.5px] font-semibold text-ink-2">Dropped the course</p>
-            <p className="font-mono text-xl font-bold text-ink">{dropped} of 12</p>
+            <p className="whitespace-nowrap font-mono text-base font-bold text-ink sm:text-xl">{dropped} of 12</p>
           </div>
           <div className="border-2 border-ink bg-sheet p-2">
             <p className="tl-mono text-[9.5px] font-semibold text-ink-2">Lowest joint</p>
-            <p className="font-mono text-xl font-bold text-ink">{low}</p>
+            <p className="whitespace-nowrap font-mono text-base font-bold text-ink sm:text-xl">{low}</p>
           </div>
         </div>
         <span className="tl-stamp mt-4 text-stamp-red" style={stampStyle(step >= DONE, 0, '3deg')}>

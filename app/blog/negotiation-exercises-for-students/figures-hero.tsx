@@ -80,8 +80,8 @@ export function BikeSaleHero() {
               clipPath: step >= ZONE_AT ? 'inset(0 0 0 0)' : 'inset(0 100% 0 0)',
             }}
           >
-            <span className="tl-mono absolute inset-0 flex items-center justify-center text-[9.5px] font-bold text-ink sm:text-[10.5px]">
-              Deal zone
+            <span className="tl-mono absolute inset-y-0 left-1.5 flex items-center text-[9.5px] font-bold text-ink sm:text-[10.5px]">
+              Zone
             </span>
           </div>
           <div className="absolute inset-x-0 top-1/2 h-0.5 bg-ink" />

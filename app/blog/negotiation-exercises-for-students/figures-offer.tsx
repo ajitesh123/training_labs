@@ -56,7 +56,7 @@ export function OfferCalculator() {
   return (
     <Figure
       title="The summer job offer: set the four terms and watch both scores"
-      caption="Point tables for exercise 2. In class, each student sees only their own column. The first deal shown is the split-the-difference result many pairs reach; the second trades weekends for the start date and keeps the course."
+      caption="Point tables for exercise 2. In class, each student sees only their own column. The first deal shown is an example of splitting the difference on every issue; the second trades weekends for the start date and keeps the course."
     >
       <div ref={ref}>
         <div className="mb-4 flex flex-wrap gap-2">
