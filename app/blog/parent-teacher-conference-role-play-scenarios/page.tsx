@@ -266,7 +266,7 @@ export default function ParentTeacherConferenceRolePlayPage() {
 
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
-        <RelatedReading slugs={['ai-roleplay-pricing', 'classroom-management-role-play-scenarios', 'admissions-counselor-training']} />
+        <RelatedReading slugs={['parent-communication-training', 'classroom-management-role-play-scenarios', 'admissions-counselor-training', 'ai-roleplay-pricing']} />
       </section>
     </PostShell>
   )
