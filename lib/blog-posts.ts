@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'parent-communication-training',
+    title: 'Parent Communication Training for School Staff: What Each Role Should Practice',
+    excerpt:
+      'A who-answers-what map for the office, teachers, aides and principals, the three-minute call home, what staff cannot share, course prices, and a twenty-minute monthly plan.',
+    category: 'Training Guide',
+    readTime: '11 min read',
+    date: 'December 21, 2026',
+    featured: false,
+  },
+  {
+    slug: 'medicare-agent-training',
+    title: 'Medicare Agent Training for 2027: Certification Costs, the New Call Rules, and How to Practice Them',
+    excerpt:
+      'AHIP and NABIP costs and pass marks, the call rules CMS changed on October 1, 2026, three drills with pass marks, a must-pass scorecard, and what to practice in each season.',
+    category: 'Industry Guide',
+    readTime: '12 min read',
+    date: 'December 21, 2026',
+    featured: false,
+  },
+  {
     slug: 'saas-sales-training',
     title: 'SaaS Sales Training: What Each Role Should Practice, From First Call to Renewal',
     excerpt:

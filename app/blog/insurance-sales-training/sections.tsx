@@ -123,7 +123,11 @@ export function ComplianceSection() {
         first minute as before. The 48-hour wait after a Scope of Appointment is gone, but the Scope of
         Appointment must still be agreed and recorded before the appointment. Sales calls{' '}
         <ExtLink href={SRC.cfrAgents}>must be recorded</ExtLink> and kept for at least six years, down
-        from ten. Agents must also be trained and tested every year and score 85 percent or higher.
+        from ten. Agents must also be trained and tested every year and score 85 percent or higher. Our guide to{' '}
+        <Link href="/blog/medicare-agent-training" className={LINK}>
+          Medicare agent training for 2027
+        </Link>{' '}
+        covers the certification costs and turns the new rules into drills.
       </p>
       <DisclaimerTimingFigure />
       <p>
