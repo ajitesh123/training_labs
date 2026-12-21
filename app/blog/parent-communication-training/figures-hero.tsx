@@ -136,7 +136,7 @@ export function SchoolMapHero() {
           Hallway
         </p>
         <span
-          className={`tl-mono absolute z-10 -translate-x-1/2 border-2 border-ink bg-butter px-2 py-0.5 text-[10px] font-bold text-ink shadow-[2px_2px_0_var(--color-ink)] transition-[left,top,opacity] duration-500 ease-in-out motion-reduce:transition-none ${
+          className={`tl-mono absolute z-10 -translate-x-1/2 whitespace-nowrap border-2 border-ink bg-butter px-2 py-0.5 text-[10px] font-bold text-ink shadow-[2px_2px_0_var(--color-ink)] transition-[left,top,opacity] duration-500 ease-in-out motion-reduce:transition-none ${
             step > 0 ? 'opacity-100' : 'opacity-0'
           }`}
           style={{ left: ROOMS.find((x) => x.id === at.room)?.x, top: slipTop(at) }}
@@ -164,12 +164,12 @@ export function SchoolMapHero() {
 /** Pencil tally marks, drawn one stroke at a time. */
 function Tally({ count }: { count: number }) {
   return (
-    <span className="flex h-7 items-end gap-1.5" role="img" aria-label={`${count}`}>
+    <span className="flex h-7 items-end gap-2" role="img" aria-label={`${count}`}>
       {[0, 1, 2, 3].map((i) => (
         <span
           key={i}
           className="w-[3px] origin-top bg-ink transition-[height] duration-300 ease-out motion-reduce:transition-none"
-          style={{ height: count > i ? '100%' : '0%', transform: `rotate(${i % 2 ? 5 : -4}deg)` }}
+          style={{ height: count > i ? '100%' : '0%', transform: 'rotate(5deg)' }}
         />
       ))}
     </span>

@@ -25,6 +25,7 @@ export function ReachPlanner() {
   const weeks = Math.ceil(roster / families)
   const minutes = roster * MINUTES[kind]
   const tooLong = weeks > SCHOOL_WEEKS
+  const square = roster <= 40 ? 'h-7 w-7' : roster <= 80 ? 'h-[22px] w-[22px]' : 'h-[18px] w-[18px]'
 
   return (
     <Figure
@@ -65,7 +66,7 @@ export function ReachPlanner() {
               return (
                 <span
                   key={i}
-                  className={`h-[18px] w-[18px] border-[1.5px] border-ink transition-colors duration-300 motion-reduce:transition-none ${
+                  className={`${square} border-[1.5px] border-ink transition-colors duration-300 motion-reduce:transition-none ${
                     live ? WEEK_FILLS[week % WEEK_FILLS.length] : 'bg-sheet'
                   }`}
                   style={{ transitionDelay: `${Math.min(week * 180, 2600)}ms` }}
@@ -78,7 +79,7 @@ export function ReachPlanner() {
               ? 'That is longer than a school year. Send everyone a message first, and keep calls for the families you have not reached.'
               : kind === 'call'
                 ? 'Start with the families you expect to call about a problem later. The good call has to come first.'
-                : 'Short enough to repeat. The message that worked in the study below was sent every week.'}
+                : 'Short enough to repeat. The messages in the study above went out every week.'}
           </p>
         </div>
       </div>

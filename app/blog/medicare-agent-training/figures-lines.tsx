@@ -40,15 +40,27 @@ const LINES: { text: string; verdict: Pick; after: string }[] = [
 export function LineCheck() {
   const { ref, inView } = useInView<HTMLDivElement>()
   const [picks, setPicks] = useState<Record<number, Pick>>({})
+  // The first line answers itself once as a demonstration; it never counts as the reader's pick.
+  const [demo, setDemo] = useState(false)
+  const [touched, setTouched] = useState(false)
   const answered = Object.keys(picks).length
   const right = LINES.filter((l, i) => picks[i] === l.verdict).length
 
-  // Answers the first line as a demonstration if the reader has not started.
   useEffect(() => {
-    if (!inView || answered > 0) return
-    const id = window.setTimeout(() => setPicks({ 0: LINES[0].verdict }), 3400)
+    if (!inView || touched) return
+    const id = window.setTimeout(() => setDemo(true), 3400)
     return () => window.clearTimeout(id)
-  }, [inView, answered])
+  }, [inView, touched])
+
+  const judge = (i: number, v: Pick) => {
+    setTouched(true)
+    setPicks((p) => ({ ...p, [i]: v }))
+  }
+  const restart = () => {
+    setTouched(true)
+    setDemo(false)
+    setPicks({})
+  }
 
   return (
     <Figure
@@ -61,13 +73,14 @@ export function LineCheck() {
           <p className="tl-mono text-[11px] font-semibold text-ink-2">
             {answered} of {LINES.length} judged · {right} right
           </p>
-          <button type="button" onClick={() => setPicks({})} className="tl-btn tl-btn-sm">
+          <button type="button" onClick={restart} className="tl-btn tl-btn-sm">
             Start over
           </button>
         </div>
         <ol className="space-y-3">
           {LINES.map((l, i) => {
-            const pick = picks[i]
+            const shownAsDemo = demo && i === 0 && !picks[0]
+            const pick = picks[i] ?? (shownAsDemo ? l.verdict : undefined)
             const ok = pick === l.verdict
             const risky = l.verdict === 'risky'
             return (
@@ -84,7 +97,7 @@ export function LineCheck() {
                 {pick ? (
                   <div className="mt-2 border-t-2 border-dashed border-ink/40 pt-2">
                     <p className="tl-mono text-[10.5px] font-bold text-ink">
-                      {ok ? 'You called it' : 'Look again'} · {risky ? 'Risky' : 'Fine'}
+                      {shownAsDemo ? 'Example' : ok ? 'You called it' : 'Look again'} · {risky ? 'Risky' : 'Fine'}
                     </p>
                     <p className="mt-1 text-[14px] font-medium leading-snug text-ink" style={printStyle(true, 0.15)}>
                       {l.after}
@@ -92,10 +105,10 @@ export function LineCheck() {
                   </div>
                 ) : (
                   <div className="mt-3 flex gap-2.5">
-                    <button type="button" onClick={() => setPicks((p) => ({ ...p, [i]: 'fine' }))} className="tl-btn tl-btn-sm bg-mint">
+                    <button type="button" onClick={() => judge(i, 'fine')} className="tl-btn tl-btn-sm bg-mint">
                       Fine
                     </button>
-                    <button type="button" onClick={() => setPicks((p) => ({ ...p, [i]: 'risky' }))} className="tl-btn tl-btn-sm bg-peach">
+                    <button type="button" onClick={() => judge(i, 'risky')} className="tl-btn tl-btn-sm bg-peach">
                       Risky
                     </button>
                   </div>

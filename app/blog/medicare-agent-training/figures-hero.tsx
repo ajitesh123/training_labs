@@ -38,50 +38,54 @@ export function BenefitsGateHero() {
       <p className="tl-mono text-[11.5px] font-semibold text-ink-2">[ Medicare sales call, 2027 rules: three checks before benefits ]</p>
       <div className="mt-4 grid gap-4 md:grid-cols-[1fr_1.35fr]">
         <div className="flex flex-col border-2 border-ink bg-paper p-3">
-          <svg viewBox="0 0 300 150" className="w-full" role="img" aria-label="A barrier gate in front of the benefits lane, open once all three checks are done">
+          <svg viewBox="0 0 300 205" className="w-full" role="img" aria-label="A barrier gate in front of the benefits lane, open once all three checks are done">
             {/* lane */}
-            <rect x="0" y="118" width="300" height="32" fill="var(--color-sheet)" stroke="var(--color-ink)" strokeWidth="2.5" />
-            <line x1="8" y1="134" x2="292" y2="134" stroke="var(--color-ink)" strokeWidth="2.5" strokeDasharray="16 12" />
-            {/* sign behind the gate */}
-            <rect x="168" y="30" width="124" height="38" fill={open ? 'var(--color-mint)' : 'var(--color-sheet)'} stroke="var(--color-ink)" strokeWidth="2.5" className="transition-[fill] duration-500" />
-            <text x="230" y="55" textAnchor="middle" fontSize="18" fontWeight="700" fill="var(--color-ink)" style={{ fontFamily: 'var(--font-mono)' }}>
+            <rect x="1.5" y="173" width="297" height="30" fill="var(--color-sheet)" stroke="var(--color-ink)" strokeWidth="2.5" />
+            <line x1="10" y1="188" x2="292" y2="188" stroke="var(--color-ink)" strokeWidth="2.5" strokeDasharray="16 12" />
+            {/* sign past the gate */}
+            <line x1="264" y1="90" x2="264" y2="173" stroke="var(--color-ink)" strokeWidth="3" />
+            <rect x="172" y="56" width="125" height="38" fill={open ? 'var(--color-mint)' : 'var(--color-sheet)'} stroke="var(--color-ink)" strokeWidth="2.5" className="transition-[fill] duration-500" />
+            <text x="234.5" y="81" textAnchor="middle" fontSize="18" fontWeight="700" fill="var(--color-ink)" style={{ fontFamily: 'var(--font-mono)' }}>
               BENEFITS
             </text>
-            <line x1="230" y1="68" x2="230" y2="118" stroke="var(--color-ink)" strokeWidth="3" />
+            {/* catch post */}
+            <rect x="212" y="142" width="12" height="31" fill="var(--color-butter)" stroke="var(--color-ink)" strokeWidth="2.5" />
             {/* arm */}
             <g
               style={{
-                transformOrigin: '42px 90px',
-                transform: open ? 'rotate(-72deg)' : 'rotate(0deg)',
-                transition: 'transform 0.9s cubic-bezier(0.5, 0, 0.2, 1.25)',
+                transformOrigin: '44px 145px',
+                transform: open ? 'rotate(-56deg)' : 'rotate(0deg)',
+                transition: 'transform 0.9s cubic-bezier(0.5, 0, 0.2, 1.15)',
               }}
             >
-              <rect x="42" y="83" width="236" height="14" fill="var(--color-sheet)" stroke="var(--color-ink)" strokeWidth="2.5" />
-              {[66, 122, 178, 234].map((x) => (
-                <rect key={x} x={x} y="84.2" width="28" height="11.6" fill="var(--color-flame)" />
+              <rect x="44" y="138" width="166" height="14" fill="var(--color-sheet)" stroke="var(--color-ink)" strokeWidth="2.5" />
+              {[70, 116, 162].map((x) => (
+                <rect key={x} x={x} y="139.2" width="24" height="11.6" fill="var(--color-flame)" />
               ))}
             </g>
             {/* post */}
-            <rect x="26" y="72" width="32" height="47" fill="var(--color-butter)" stroke="var(--color-ink)" strokeWidth="2.5" />
-            <circle cx="42" cy="90" r="5.5" fill="var(--color-ink)" />
+            <rect x="28" y="127" width="32" height="46" fill="var(--color-butter)" stroke="var(--color-ink)" strokeWidth="2.5" />
+            <circle cx="44" cy="145" r="5.5" fill="var(--color-ink)" />
           </svg>
-          <ul className="mt-3 space-y-1.5">
-            {CHECKS.map((c, i) => (
-              <li key={c} className="flex items-center gap-2.5 text-[13.5px] font-medium text-ink">
-                <span
-                  className={`flex h-5 w-5 shrink-0 items-center justify-center border-2 border-ink font-mono text-[12px] font-bold transition-colors duration-300 ${
-                    got(i) ? 'bg-mint' : 'bg-sheet'
-                  }`}
-                >
-                  {got(i) ? '✓' : ''}
-                </span>
-                {c}
-              </li>
-            ))}
-          </ul>
-          <span className="tl-stamp mt-4 self-start text-stamp-green" style={stampStyle(done, 0, '-4deg')}>
-            Now talk dental
-          </span>
+          <div className="mt-3 flex items-end justify-between gap-2">
+            <ul className="space-y-1.5">
+              {CHECKS.map((c, i) => (
+                <li key={c} className="flex items-center gap-2.5 text-[13.5px] font-medium text-ink">
+                  <span
+                    className={`flex h-5 w-5 shrink-0 items-center justify-center border-2 border-ink font-mono text-[12px] font-bold transition-colors duration-300 ${
+                      got(i) ? 'bg-mint' : 'bg-sheet'
+                    }`}
+                  >
+                    {got(i) ? '✓' : ''}
+                  </span>
+                  {c}
+                </li>
+              ))}
+            </ul>
+            <span className="tl-stamp mb-1.5 text-stamp-green" style={stampStyle(done, 0, '-5deg')}>
+              Gate open
+            </span>
+          </div>
         </div>
         <ol className="space-y-2.5 border-2 border-ink bg-sheet p-3">
           {TURNS.map((t, i) => (
