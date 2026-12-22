@@ -15,7 +15,7 @@ const LANES: Lane[] = [
     means: 'I guessed the price.',
     reply: '“What number did you have in mind? Let’s price a policy you could start with today.”',
     dont: '“You’ll get this rate for sure.”',
-    rule: 'Rate depends on underwriting',
+    rule: 'No rate promise',
   },
   {
     line: 'Home and auto',
@@ -23,7 +23,7 @@ const LANES: Lane[] = [
     means: 'My bill really went up.',
     reply: '“Let’s put this renewal next to last year’s and see what changed. Then I’ll shop it.”',
     dont: '“I can definitely get it lower.”',
-    rule: 'No promise before a quote',
+    rule: 'Quote first',
   },
   {
     line: 'Medicare',
@@ -31,7 +31,7 @@ const LANES: Lane[] = [
     means: 'I can’t take on another premium.',
     reply: '“This plan has a $0 monthly premium. Let’s check your copays and your drugs.”',
     dont: '“This plan is free.”',
-    rule: '42 CFR 422.2262 bans it',
+    rule: 'Banned word',
   },
 ]
 
@@ -86,7 +86,7 @@ export function ThreeLinesHero() {
                 <p className="text-[13px] text-ink-2">
                   Not: <span className="line-through decoration-stamp-red decoration-2">{l.dont}</span>
                 </p>
-                <span className="tl-stamp mt-2 text-stamp-red" style={stampStyle(at(i, 2), 0, i % 2 ? '4deg' : '-4deg')}>
+                <span className="tl-stamp mt-2 max-w-full text-stamp-red" style={stampStyle(at(i, 2), 0, i % 2 ? '4deg' : '-4deg')}>
                   {l.rule}
                 </span>
               </div>
@@ -95,8 +95,8 @@ export function ThreeLinesHero() {
         ))}
       </div>
       <p className="mt-3 text-[11px] leading-snug text-ink-2">
-        Replies written for this post as examples. The Medicare rule is federal; the life and home lines follow from state unfair trade
-        practices laws, which vary by state.
+        Replies written for this post as examples. Calling a $0 premium “free” is banned by 42 CFR 422.2262; the life and home lines follow
+        from state unfair trade practices laws, which vary by state.
       </p>
     </div>
   )

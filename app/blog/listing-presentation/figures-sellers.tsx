@@ -37,7 +37,7 @@ export function SellerChoiceFigure() {
   return (
     <Figure
       title="How sellers choose a listing agent, in three views"
-      caption="Percent of recent sellers who used an agent; each view is a separate survey question and adds to about 100%. Sellers who sold between July 2025 and June 2026."
+      caption="Percent of recent sellers who sold with an agent between July 2025 and June 2026; each view is a separate survey question. In the last two views, answers under 3% and “other” are left out."
       source="NAR, 2026 Profile of Home Buyers and Sellers (November 2026), exhibits 7-3, 7-6 and 7-7."
     >
       <div className="mb-5">

@@ -26,14 +26,14 @@ export function GuessVsQuote() {
       <div ref={ref}>
         <div className="relative mx-2 mb-2 mt-14 h-10 border-2 border-ink bg-paper sm:mx-4">
           <div
-            className={`absolute inset-y-0 border-x-2 border-dashed border-ink bg-butter/70 transition-opacity delay-1000 duration-500 ${inView ? 'opacity-100' : 'opacity-0'}`}
-            style={{ left: pos(5), width: `${100 / MAX_X}%` }}
-          />
-          <div
             className="absolute inset-y-0 left-0 border-r-2 border-ink bg-peach transition-[width] delay-300 duration-[1600ms] ease-out motion-reduce:transition-none"
             style={{ width: inView ? pos(5.5) : pos(1) }}
           />
           <div className="absolute inset-y-0 left-0 border-r-2 border-ink bg-mint" style={{ width: pos(1) }} />
+          <div
+            className={`absolute -inset-y-1.5 border-x-2 border-dashed border-ink transition-opacity delay-1000 duration-500 ${inView ? 'opacity-100' : 'opacity-0'}`}
+            style={{ left: pos(5), width: `${100 / MAX_X}%` }}
+          />
           <Tag at={1} fill="bg-mint" label="Real quote" />
           <div
             className="absolute bottom-full mb-1.5 -translate-x-3/4 transition-[left] delay-300 duration-[1600ms] ease-out motion-reduce:transition-none"

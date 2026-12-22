@@ -58,13 +58,15 @@ export function NetSheet() {
             </p>
             {r.net < 0 && <p className="mt-1 text-[13px] font-semibold text-stamp-red">The payoff and costs are more than the price.</p>}
           </div>
+          <p className="tl-mono -mb-2 text-[10.5px] font-semibold text-ink-2">
+            After the {usd(i.payoff)} mortgage: {usd(Math.max(i.price - i.payoff, 0))} to split
+          </p>
           <StackedBar
             start={inView}
             format={usd}
-            scaleMax={i.price}
+            scaleMax={Math.max(i.price - i.payoff, 1)}
             legendCols={1}
             segments={[
-              { label: 'Mortgage payoff', value: Math.min(i.payoff, i.price), colorClass: 'bg-sky-soft' },
               { label: 'Listing fee', value: r.fee, colorClass: 'bg-peach' },
               { label: 'Buyer’s agent', value: r.buyerAgent, colorClass: 'bg-butter' },
               { label: 'Other closing costs', value: r.other, colorClass: 'bg-sky' },

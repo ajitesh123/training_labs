@@ -40,7 +40,7 @@ const CARDS: Record<Key, Card> = {
     reflex: '“Sure, we’ll keep it quiet.”',
     flaw: 'Skips the required disclosure',
     reply:
-      '“You can. Your MLS calls it an office exclusive or a delayed marketing listing. You’d give up immediate exposure to every buyer searching online, and you’d sign a form saying you understand that. Who are you hoping to keep it from?”',
+      '“You can. Your MLS calls it an office exclusive or a delayed marketing listing. You’d give up immediate exposure to every buyer searching online, and you’d sign a form saying you understand that. What makes you want to keep it quiet?”',
     paper: 'Exempt listing disclosure',
   },
   think: {
@@ -148,6 +148,7 @@ export function RehearsalCard() {
     })
   const mustOk = MUST.every((_, i) => ticked.has(`m${i}`))
   const skill = SKILL.filter((_, i) => ticked.has(`s${i}`)).length
+  const verdict = !mustOk ? 'Run it again' : skill >= 3 ? 'Ready for a seller' : 'Passed, keep drilling'
 
   return (
     <Figure
@@ -198,11 +199,11 @@ export function RehearsalCard() {
             .
           </p>
           <span
-            key={mustOk ? 'pass' : 'fail'}
+            key={verdict}
             className={`tl-stamp ${mustOk ? 'text-stamp-green' : 'text-stamp-red'}`}
             style={stampStyle(inView, 0.6, '-5deg')}
           >
-            {mustOk ? 'Ready for a seller' : 'Run it again'}
+            {verdict}
           </span>
         </div>
       </div>

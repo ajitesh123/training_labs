@@ -65,7 +65,7 @@ export function LifeSection() {
           ]}
         />
       </Figure>
-      <p>Each of those reasons shows up as an objection on the call. Here is a reply for each, written to be said out loud:</p>
+      <p>Those reasons come back as objections on the call. Here are replies to five common ones, written to be said out loud:</p>
       <ul className="list-disc space-y-3 pl-6">
         <li>
           <strong>“I’m young and healthy. I’ll deal with it later.”</strong> “That’s the cheapest time to price it, because the rate depends

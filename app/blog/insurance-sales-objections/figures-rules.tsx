@@ -86,7 +86,7 @@ export function RedPenSheet() {
                 <p className="text-[15px] leading-snug text-ink">
                   <span style={strike(inView, i)}>{l.said}</span>
                 </p>
-                <p className="tl-mono mt-1 text-[10.5px] text-stamp-red">{l.rule}</p>
+                <p className="mt-1 font-mono text-[11px] text-stamp-red">{l.rule}</p>
                 {open[i] && (
                   <p className="mt-2 border-2 border-ink bg-mint px-2.5 py-1.5 text-[14px] font-medium leading-snug text-ink" style={printStyle(true, 0)}>
                     {l.fix}

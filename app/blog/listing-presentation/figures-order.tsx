@@ -50,6 +50,7 @@ export function OrderToggle() {
   const { ref, inView } = useInView<HTMLDivElement>()
   const [mode, setMode] = useState<Mode>('deck')
   const plan = PLANS[mode]
+  const lastBlock = plan.blocks.reduce((last, b, i) => (b.min > 0 ? i : last), 0)
   let start = 0
 
   return (
@@ -94,7 +95,7 @@ export function OrderToggle() {
               <div
                 key={i}
                 className={`h-full transition-[width] duration-700 ease-out motion-reduce:transition-none ${FILL[b.who]} ${
-                  b.min > 0 ? 'border-r-2 border-ink last:border-r-0' : ''
+                  i < lastBlock ? 'border-r-2 border-ink' : ''
                 }`}
                 style={{ width: inView ? left(b.min) : '0%' }}
               />

@@ -58,8 +58,8 @@ export function ObjectionsSection() {
       </p>
       <TableObjections />
       <p>
-        The private listing question is the newest one, and the one agents are least ready for. Saying yes is allowed. Saying yes without
-        the disclosure is the mistake. For the commission question across other kinds of agent conversations, see our guide to{' '}
+        The private listing question is the newest of the five. Saying yes is allowed. Saying yes without the disclosure is the
+        mistake. For the commission question across other kinds of agent conversations, see our guide to{' '}
         <Link href="/blog/real-estate-sales-training" className={LINK}>
           real estate sales training
         </Link>
