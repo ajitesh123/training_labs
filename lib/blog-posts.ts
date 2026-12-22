@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'insurance-sales-objections',
+    title: 'Insurance Sales Objections: Replies for Life, Home and Auto, and Medicare Calls, and the Lines Not to Say',
+    excerpt:
+      'Why “too expensive” means three different things, replies for life, home and auto renewals and Medicare calls, 2026 premium data, the lines agents must not say, and a two-objection drill.',
+    category: 'Industry Guide',
+    readTime: '12 min read',
+    date: 'December 22, 2026',
+    featured: false,
+  },
+  {
+    slug: 'listing-presentation',
+    title: 'Listing Presentation: What to Say at the Kitchen Table, in What Order, and How to Practice It',
+    excerpt:
+      'A seller-first order for 45 minutes, example lines for each part, what NAR’s rules now require you to say about the fee, a net sheet calculator, and four rehearsal rounds.',
+    category: 'Industry Guide',
+    readTime: '12 min read',
+    date: 'December 22, 2026',
+    featured: false,
+  },
+  {
     slug: 'parent-communication-training',
     title: 'Parent Communication Training for School Staff: What Each Role Should Practice',
     excerpt:
