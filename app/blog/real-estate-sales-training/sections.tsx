@@ -198,7 +198,11 @@ export function RolePlaysSection() {
         <Link href="/blog/sales-coaching-techniques" className={LINK}>
           sales coaching techniques for call reviews
         </Link>
-        .
+        . For the listing appointment itself, our{' '}
+        <Link href="/blog/listing-presentation" className={LINK}>
+          listing presentation guide
+        </Link>{' '}
+        covers the order, the words and the fee rules.
       </p>
     </Section>
   )

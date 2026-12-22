@@ -214,7 +214,12 @@ export function ObjectionsSection() {
         <Link href="/blog/objection-handling-techniques" className={LINK}>
           objection handling techniques
         </Link>{' '}
-        has the general method and the drills that go with it.
+        has the general method and the drills that go with it. For replies by line, including home and
+        auto renewals and Medicare calls, see our guide to{' '}
+        <Link href="/blog/insurance-sales-objections" className={LINK}>
+          insurance sales objections
+        </Link>
+        .
       </p>
     </Section>
   )
