@@ -106,7 +106,11 @@ export function SeriousNewsSection() {
       <p>
         A weak version front-loads detail: “the scan shows a 3 cm lesion in segment 6 with features
         concerning for…” A stronger version says the headline, then waits for the patient to ask for
-        the detail they want.
+        the detail they want. When the news has to go by phone, our guide on{' '}
+        <Link href="/blog/deliver-bad-news-over-the-phone" className={LINK}>
+          how to deliver bad news over the phone
+        </Link>{' '}
+        adds the identity, setting and voicemail checks a phone call needs.
       </p>
     </Section>
   )

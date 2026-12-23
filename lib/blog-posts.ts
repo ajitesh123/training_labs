@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'nesting-in-bpo',
+    title: 'Nesting in BPO: What the Nesting Period Is, How Long It Lasts, and When Agents Should Exit',
+    excerpt:
+      'How long nesting lasts by source, a week-by-week glide path for handle time and call types, what a nesting day should hold, a score-based exit rule, and what to do when an agent misses it.',
+    category: 'Training Guide',
+    readTime: '11 min read',
+    date: 'December 23, 2026',
+    featured: false,
+  },
+  {
+    slug: 'deliver-bad-news-over-the-phone',
+    title: 'How to Deliver Bad News Over the Phone: The First Minute, Family Calls and Voicemail',
+    excerpt:
+      'The checks before you dial, the first minute word for word, who may hear the news, what to leave on voicemail, patients who saw the portal first, and how to rehearse the call.',
+    category: 'Skills Guide',
+    readTime: '11 min read',
+    date: 'December 23, 2026',
+    featured: false,
+  },
+  {
     slug: 'insurance-sales-objections',
     title: 'Insurance Sales Objections: Replies for Life, Home and Auto, and Medicare Calls, and the Lines Not to Say',
     excerpt:
