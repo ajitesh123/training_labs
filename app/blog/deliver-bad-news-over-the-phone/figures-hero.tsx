@@ -41,7 +41,7 @@ const TURNS: Turn[] = [
 ]
 
 const CLOCK = ['0:00', ...TURNS.map((x) => x.t), '1:00']
-const STEP_MS = 1300
+const STEP_MS = 1000
 
 export function FirstMinuteHero() {
   const { ref, inView } = useInView<HTMLDivElement>(0.2)
