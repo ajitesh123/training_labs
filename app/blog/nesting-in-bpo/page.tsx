@@ -69,9 +69,9 @@ export default function NestingInBpoPage() {
         <p>
           Our recommendation: before the next batch starts, write three things on one page and agree them with the client. The glide path, week
           by week. The exit rule, with the quality bar, the count, the window and the critical errors. And the plan for agents who miss it,
-          by reason. Then hold to it. The <ExtLink href={SRC.copcR8}>COPC CX Standard</ExtLink> already expects trainees to be verified before
-          live work and people who make frequent errors to be taken off transactions until fixed. A written exit rule is how you show you do
-          both.
+          by reason. Then hold to it. Release 8.0 of the <ExtLink href={SRC.copcR8}>COPC CX Standard</ExtLink> requires that people who make
+          frequent errors be disabled from transactions until the issue is fixed. A written exit rule, with its critical errors, is how you
+          show you already do that for new agents.
         </p>
       </Section>
 

@@ -42,8 +42,8 @@ export function ExitRuleSection() {
         average in the batch, because one missed identity check on a live call is the kind of mistake a client audits for.
       </p>
       <p>
-        Agree the rule with the client before the batch starts. Clients often have their own go-live criteria in the statement of work, and
-        the nesting exit rule should be at least as strict. Our guide to the{' '}
+        Agree the rule with the client before the batch starts. If the client has its own go-live criteria, the nesting exit rule should be
+        at least as strict. Our guide to the{' '}
         <Link href="/blog/bpo-training-program" className={LINK}>
           BPO training program
         </Link>{' '}
