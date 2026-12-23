@@ -28,7 +28,11 @@ export function NestingSection() {
         agents move to production once they meet the process’s quality threshold for a set number
         of days. Write that rule down before the batch starts, for example “QA at or above the
         client target on 15 scored calls across five consecutive days,” and let each agent exit
-        when they meet it.
+        when they meet it. Our guide to{' '}
+        <Link href="/blog/nesting-in-bpo" className={LINK}>
+          nesting in BPO
+        </Link>{' '}
+        sets out a week-by-week glide path, a full exit rule and what to do when an agent misses it.
       </p>
       <p>Four habits make nesting work:</p>
       <ul className="list-disc space-y-2 pl-6">
