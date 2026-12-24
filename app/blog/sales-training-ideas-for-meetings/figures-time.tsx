@@ -128,7 +128,10 @@ export function SpacingCalendar() {
             { value: 'weekly', label: 'Eight 15-minute drills' },
           ]}
         />
-        <div className="mt-5 flex h-40 items-end gap-1.5 border-b-2 border-ink sm:gap-3">
+        <div className="relative mt-5 flex h-40 items-end gap-1.5 border-b-2 border-ink sm:gap-3">
+          <div className="pointer-events-none absolute inset-x-0 top-[12%] border-t-2 border-dashed border-ink/30" aria-hidden>
+            <span className="tl-mono absolute -top-4 right-0 text-[9.5px] text-ink-2">120 min</span>
+          </div>
           {p.minutes.map((m, i) => (
             <div key={i} className="flex h-full flex-1 flex-col justify-end">
               <div

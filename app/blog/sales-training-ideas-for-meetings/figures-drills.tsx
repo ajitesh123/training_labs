@@ -45,7 +45,7 @@ const CLIPS: Record<ClipId, { turns: Turn[]; drill: DrillId; why: string }> = {
   },
 }
 
-const TURN_S = 0.75
+const TURN_S = 0.5
 
 export function ClipToDrill() {
   const { ref, inView } = useInView<HTMLDivElement>()
@@ -88,7 +88,7 @@ export function ClipToDrill() {
                     t.line
                   )}
                   {t.moment && (
-                    <span className="tl-mono ml-2 bg-ink px-1.5 py-0.5 text-[9.5px] font-bold text-sheet" style={pop(markAt + 0.4)}>
+                    <span className="tl-mono ml-2 bg-ink px-1.5 py-0.5 text-[9.5px] font-bold text-sheet" style={pop(markAt + 0.3)}>
                       The moment
                     </span>
                   )}
@@ -96,7 +96,7 @@ export function ClipToDrill() {
               </li>
             ))}
           </ol>
-          <div className="flex flex-col gap-2 border-2 border-ink bg-sheet p-4 shadow-[5px_5px_0_var(--color-ink)]" style={pop(markAt + 0.9)}>
+          <div className="flex flex-col gap-2 border-2 border-ink bg-sheet p-4 shadow-[5px_5px_0_var(--color-ink)]" style={pop(markAt + 0.5)}>
             <p className="text-[13px] leading-snug text-ink-2">{why}</p>
             <p className="tl-mono mt-1 text-[10.5px] font-bold text-ink-2">
               This week: drill {d.n} · {d.minutes} min
@@ -106,7 +106,7 @@ export function ClipToDrill() {
               <span className="tl-mono mr-1.5 text-[10px] font-bold text-stamp-green">Pass mark</span>
               {d.pass}
             </p>
-            <span className="tl-stamp mt-1 self-start text-stamp-green" style={stampStyle(live, markAt + 1.4, '-4deg')}>
+            <span className="tl-stamp mt-1 self-start text-stamp-green" style={stampStyle(live, markAt + 1.0, '-4deg')}>
               Keep 3 weeks
             </span>
           </div>

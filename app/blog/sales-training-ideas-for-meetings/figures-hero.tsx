@@ -37,7 +37,9 @@ export function MeetingRunHero() {
         {RUN_SHEET.map((s) => (
           <span
             key={s.from}
-            className="tl-mono absolute -top-5 -translate-x-1/2 text-[10px] font-semibold text-ink-2"
+            className={`tl-mono absolute -top-5 -translate-x-1/2 text-[10px] font-semibold text-ink-2 ${
+              s.to - s.from < 5 && s.from > 0 ? 'hidden sm:block' : ''
+            }`}
             style={{ left: `${(s.from / TOTAL) * 100}%` }}
           >
             {s.from}
