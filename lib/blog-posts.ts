@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'hotel-staff-training-manual',
+    title: 'Hotel Staff Training Manual: What to Put in It, Page by Page, With a Template',
+    excerpt:
+      'How to build a hotel staff training manual from one-page task cards by role, the words staff need, the training the law requires by state and city, a sign-off sheet and a copyable template.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 24, 2026',
+    featured: false,
+  },
+  {
+    slug: 'real-estate-objection-handling-scripts',
+    title: 'Real Estate Objection Handling Scripts: 12 Replies for Expired, FSBO, Commission and Buyer Calls',
+    excerpt:
+      'Twelve scripts with the reply, the second push and pass marks, the Do Not Call check before expired and FSBO calls, buyer agreement answers and the price reduction call.',
+    category: 'Industry Guide',
+    readTime: '13 min read',
+    date: 'December 24, 2026',
+    featured: false,
+  },
+  {
     slug: 'sales-training-ideas-for-meetings',
     title: 'Sales Training Ideas for Meetings: 10 Drills That Fit in 30 Minutes, With Pass Marks',
     excerpt:

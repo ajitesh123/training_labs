@@ -138,7 +138,11 @@ export function PlanSection() {
       <p>
         After week four, keep one card in every pre-shift meeting and rotate through the list. That is the
         habit that survives the next round of turnover, because it does not depend on any one trainer still
-        being there.
+        being there. To write the plan down for every role, our{' '}
+        <Link href="/blog/hotel-staff-training-manual" className={LINK}>
+          hotel staff training manual
+        </Link>{' '}
+        guide has a one-page task card template and a sign-off sheet.
       </p>
     </Section>
   )

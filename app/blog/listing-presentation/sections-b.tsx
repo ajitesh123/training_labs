@@ -67,6 +67,10 @@ export function ObjectionsSection() {
         <Link href="/blog/objection-handling-techniques" className={LINK}>
           objection handling techniques
         </Link>
+        . For expired listing, FSBO and buyer calls, with the second push and pass marks, see our{' '}
+        <Link href="/blog/real-estate-objection-handling-scripts" className={LINK}>
+          real estate objection handling scripts
+        </Link>
         .
       </p>
     </Section>
