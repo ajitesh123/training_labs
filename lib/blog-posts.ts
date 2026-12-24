@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'sales-training-ideas-for-meetings',
+    title: 'Sales Training Ideas for Meetings: 10 Drills That Fit in 30 Minutes, With Pass Marks',
+    excerpt:
+      'A 30-minute run sheet, ten drills with a set-up, a run and a pass mark, how to find the drill in a call clip, an airtime calculator, and what research says about games and spacing.',
+    category: 'Coaching Guide',
+    readTime: '12 min read',
+    date: 'December 24, 2026',
+    featured: false,
+  },
+  {
+    slug: 'front-desk-role-play-script',
+    title: 'Front Desk Role Play Scripts: 12 Hotel Scenarios With Lines and Pass Marks',
+    excerpt:
+      'Twelve front desk scripts with the guest’s line, a hidden fact, the passing reply and pass marks, including fees, holds, service animals, room numbers and accessible rooms.',
+    category: 'Industry Guide',
+    readTime: '13 min read',
+    date: 'December 24, 2026',
+    featured: false,
+  },
+  {
     slug: 'nesting-in-bpo',
     title: 'Nesting in BPO: What the Nesting Period Is, How Long It Lasts, and When Agents Should Exit',
     excerpt:

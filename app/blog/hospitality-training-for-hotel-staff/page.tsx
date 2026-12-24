@@ -83,7 +83,7 @@ export default function HospitalityTrainingForHotelStaffPage() {
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
         <RelatedReading
-          slugs={['bpo-training-program', 'sales-role-play-rubric', 'de-escalation-training-healthcare-workers', 'retail-sales-training']}
+          slugs={['front-desk-role-play-script', 'bpo-training-program', 'sales-role-play-rubric', 'retail-sales-training']}
         />
       </section>
     </PostShell>
