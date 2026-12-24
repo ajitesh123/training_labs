@@ -17,7 +17,7 @@ export default function FrontDeskRolePlayScriptPage() {
         date={meta.date}
         readTime={meta.readTime}
         title={post.title}
-        lede="Most front desk training tells agents what to practice and leaves the words to them. These twelve scripts give the words: the guest’s line, the fact only the guest knows, what a passing reply sounds like, and the marks an observer checks, including the calls where the friendly answer breaks a rule."
+        lede="Most front desk training tells agents what to practice and leaves the words to them. These twelve front desk role play scripts give the words: the guest’s line, the fact only the guest knows, what a passing reply sounds like, and the marks an observer checks, including the calls where the friendly answer breaks a rule."
       />
       <ScriptCardHero />
 
