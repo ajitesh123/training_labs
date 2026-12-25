@@ -5,7 +5,7 @@ export const post: PostSeo = {
   title: 'Mock Interviews for High School Students: Questions, Answers Without a Work History, and a Run Sheet',
   seoTitle: 'Mock Interviews for High School Students: A Run Sheet',
   description:
-    'How to run mock interviews for high school students: questions by goal, answers for teens with no work history, a 20-minute run sheet, volunteer math and a rubric.',
+    'Run mock interviews for high school students: questions by goal, answers for teens with no work history, a 20-minute run sheet, volunteer math and a rubric.',
   datePublished: '2026-12-25',
   faqs: [
     {

@@ -5,7 +5,7 @@ export const post: PostSeo = {
   title: 'SBAR Role Play Scenarios: 10 Nurse-to-Doctor Calls With the Physician’s Lines and Pass Marks',
   seoTitle: 'SBAR Role Play Scenarios: 10 Calls With Pass Marks',
   description:
-    'Ten SBAR role play scenarios for nurses and nursing students, each with the physician’s script, the fact that is easy to skip, pass marks and a 20-minute format.',
+    'Ten SBAR role play scenarios for nurses and students, each with the physician’s script, the fact that is easy to skip, pass marks and a 20-minute format.',
   datePublished: '2026-12-25',
   faqs: [
     {
