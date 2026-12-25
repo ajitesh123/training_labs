@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'mock-interviews-for-high-school-students',
+    title: 'Mock Interviews for High School Students: Questions, Answers Without a Work History, and a Run Sheet',
+    excerpt:
+      'Core and goal-based questions, how teens answer with examples from school and sports, the hours question for 14 and 15 year olds, a 20-minute run sheet, volunteer math and a four-row rubric.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 25, 2026',
+    featured: false,
+  },
+  {
+    slug: 'sbar-role-play-scenarios',
+    title: 'SBAR Role Play Scenarios: 10 Nurse-to-Doctor Calls With the Physician’s Lines and Pass Marks',
+    excerpt:
+      'Ten practice calls with a nurse’s card, a physician’s card that pushes back and never rescues, the fact that is easy to skip, five pass marks and a 20-minute session for groups of three.',
+    category: 'Skills Guide',
+    readTime: '12 min read',
+    date: 'December 25, 2026',
+    featured: false,
+  },
+  {
     slug: 'hotel-staff-training-manual',
     title: 'Hotel Staff Training Manual: What to Put in It, Page by Page, With a Template',
     excerpt:
