@@ -30,7 +30,11 @@ export function QuestionsSection() {
         <Link href="/blog/sales-role-play-interview" className={LINK}>
           sales role play interview
         </Link>{' '}
-        covers that format.
+        covers that format. Career centers that also host local high schools can use our{' '}
+        <Link href="/blog/mock-interviews-for-high-school-students" className={LINK}>
+          mock interviews for high school students
+        </Link>{' '}
+        guide, which covers answers for students with no work history.
       </p>
     </Section>
   )

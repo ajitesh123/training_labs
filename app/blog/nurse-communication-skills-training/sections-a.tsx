@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { Section } from '@/components/blog/post/post-shell'
 import { DataTable, ExtLink } from '@/components/blog/post/prose'
 import { SRC } from './content'
@@ -65,7 +66,12 @@ export function SbarSection() {
       </p>
       <p>
         When you run this as a drill, give the nurse the chart and let them decide what to leave out. Choosing is
-        the skill. Reading a filled-in form aloud is not.
+        the skill. Reading a filled-in form aloud is not. For ten ready-made calls with the physician’s side written
+        out, use our{' '}
+        <Link href="/blog/sbar-role-play-scenarios" className="text-signal underline decoration-signal/40 underline-offset-2 hover:decoration-signal">
+          SBAR role play scenarios
+        </Link>
+        .
       </p>
     </Section>
   )
