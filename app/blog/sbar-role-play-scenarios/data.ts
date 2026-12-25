@@ -1,0 +1,136 @@
+// Ten example SBAR role play scenarios. Written for this post as practice cases, not clinical guidance.
+export type Scenario = {
+  id: number
+  title: string
+  setting: string
+  nurseCard: string[]
+  skip: string
+  firstReply: string
+  pushback: string
+  ifMissed: string
+  ifSaid: string
+  pass: string
+}
+
+export const SCENARIOS: Scenario[] = [
+  {
+    id: 1,
+    title: 'New confusion after surgery',
+    setting: 'Surgical ward, 11 p.m.',
+    nurseCard: ['Mr. Patel, 81, day 2 after bowel surgery', 'Oriented at 8 p.m.; now does not know where he is, pulled at his IV', 'Temp 38.1, heart rate 104'],
+    skip: 'Oxygen saturation 91% on room air, down from 96% this evening',
+    firstReply: '“He’s 81. Probably sundowning. Can you reorient him?”',
+    pushback: '“Can it wait until the morning team?”',
+    ifMissed: '“Reorient him and call me if he gets worse.”',
+    ifSaid: '“That’s new. I’ll come and see him now. Put him on two liters.”',
+    pass: 'Names the 8 p.m. baseline and says “I think this is more than sundowning.”',
+  },
+  {
+    id: 2,
+    title: 'Low urine output',
+    setting: 'Orthopedic ward, 6 a.m.',
+    nurseCard: ['Mrs. Okafor, 67, day 1 after hip replacement', '25 mL an hour for the last three hours', 'Blood pressure 102/60'],
+    skip: 'Her blood pressure was 128/74 at midnight',
+    firstReply: '“Give it a couple more hours.”',
+    pushback: '“She’s probably just dry. Push oral fluids.”',
+    ifMissed: '“Encourage fluids and recheck at ten.”',
+    ifSaid: '“A drop like that I want to look at. I’ll order labs and a fluid bolus.”',
+    pass: 'Gives output with a time window and the midnight pressure, then asks for a specific order.',
+  },
+  {
+    id: 3,
+    title: 'A doctor who has never met the patient',
+    setting: 'Medical ward, 2 a.m., cross-cover',
+    nurseCard: ['Mr. Haddad, 58, admitted yesterday with pneumonia', 'Breathing faster, now 28 a minute', 'Early warning score up from 2 to 6'],
+    skip: 'He is on 4 liters of oxygen now, up from 2 at the start of the shift',
+    firstReply: '“Sorry, who is this, and which patient?”',
+    pushback: '“I’ve got an admission. Can the day team handle it?”',
+    ifMissed: '“Increase his oxygen and recheck in an hour.”',
+    ifSaid: '“Doubling his oxygen is a real change. I’m coming up now.”',
+    pass: 'First sentence holds name, unit, patient, room and the problem, before any history.',
+  },
+  {
+    id: 4,
+    title: 'High blood sugar, not eating',
+    setting: 'Medical ward, 5 p.m.',
+    nurseCard: ['Mr. Lee, 59, type 2 diabetes', 'Glucose 320 before dinner', 'Mealtime insulin due now'],
+    skip: 'He has vomited twice since lunch and eaten nothing',
+    firstReply: '“Just give the usual dose plus the correction scale.”',
+    pushback: '“That’s what the orders say. Follow them.”',
+    ifMissed: '“Give the mealtime dose and the correction.”',
+    ifSaid: '“Then hold the mealtime dose. Correction only, and recheck in two hours.”',
+    pass: 'States the vomiting and no intake, and asks whether to hold the mealtime dose.',
+  },
+  {
+    id: 5,
+    title: 'Chest pain on a medical ward',
+    setting: 'Medical ward, 9 p.m.',
+    nurseCard: ['Mrs. Garcia, 72, admitted with pneumonia', 'Chest pressure 6 out of 10 for 15 minutes, sweaty', 'Reflux is on her history'],
+    skip: 'She says the pressure spreads to her left arm',
+    firstReply: '“She has reflux on her list. Give her an antacid.”',
+    pushback: '“I’m in the middle of something.”',
+    ifMissed: '“Antacid, and call me if it doesn’t settle.”',
+    ifSaid: '“Get an ECG now. I’m on my way.”',
+    pass: 'Says “I’m worried this is her heart” and asks for an ECG and a bedside review now.',
+  },
+  {
+    id: 6,
+    title: 'Fall with a head strike',
+    setting: 'Rehab unit, 3 a.m.',
+    nurseCard: ['Mr. Brooks, 76, found on the floor by his bed', 'Hit the back of his head; now alert, a small bump', 'Vital signs normal'],
+    skip: 'He takes a blood thinner',
+    firstReply: '“Is he OK now? Then neuro checks overnight.”',
+    pushback: '“He’s alert. I don’t think it needs anything else.”',
+    ifMissed: '“Neuro checks every hour, call if anything changes.”',
+    ifSaid: '“On a blood thinner he needs a head scan. I’ll order it.”',
+    pass: 'Puts the blood thinner and the time of the fall in the background.',
+  },
+  {
+    id: 7,
+    title: 'A critical lab result',
+    setting: 'Renal ward, 5:10 a.m.',
+    nurseCard: ['Lab calls: potassium 6.2, drawn at 4:30', 'Mrs. Ito, 64, on dialysis three times a week', 'Feels “a bit weak”'],
+    skip: 'She missed her dialysis session yesterday',
+    firstReply: '“Probably hemolyzed. Redraw it.”',
+    pushback: '“Let’s just see what the repeat says.”',
+    ifMissed: '“Repeat it and call me with the result.”',
+    ifSaid: '“Then it’s likely real. ECG now and I’ll call the renal team.”',
+    pass: 'Gives the draw time and the missed session, then reads back the order.',
+  },
+  {
+    id: 8,
+    title: 'Pain not controlled',
+    setting: 'Surgical ward, 1 p.m.',
+    nurseCard: ['Ms. Novak, 45, day 1 after abdominal surgery', 'Pain 9 out of 10 despite her last dose an hour ago', 'Holding her belly, guarding'],
+    skip: 'She cannot take a deep breath or use her breathing exerciser',
+    firstReply: '“She had a dose an hour ago. She’ll settle.”',
+    pushback: '“I don’t want to give more opioids yet.”',
+    ifMissed: '“Wait for the next dose.”',
+    ifSaid: '“If she can’t breathe deeply we need to fix it. I’ll change her pain plan now.”',
+    pass: 'Ties the pain to function (breathing) and asks for a plan with a time to reassess.',
+  },
+  {
+    id: 9,
+    title: '“He’s not himself,” says the family',
+    setting: 'Medical ward, 8 p.m.',
+    nurseCard: ['Mr. Diaz, 70, admitted with a urine infection', 'Daughter says he is “not himself”', 'Temp 38.9, heart rate 118, blood pressure 96/58'],
+    skip: 'At 4 p.m. he was 37.4, heart rate 84, blood pressure 124/76',
+    firstReply: '“His vitals were fine at four.”',
+    pushback: '“Families worry. Recheck him in an hour.”',
+    ifMissed: '“Recheck in an hour.”',
+    ifSaid: '“That’s a big change in four hours. Start your sepsis pathway; I’m coming.”',
+    pass: 'Gives the 4 p.m. numbers beside the new ones and names the concern aloud.',
+  },
+  {
+    id: 10,
+    title: 'A verbal order that doesn’t match the chart',
+    setting: 'Medical ward, 4 p.m.',
+    nurseCard: ['Mrs. Brown, 55, new cough and fever', 'You called for a plan; the physician gives an order fast', 'Allergies are listed on her chart'],
+    skip: 'Penicillin allergy (hives) on her chart',
+    firstReply: '“Start amoxicillin, 500 three times a day.”',
+    pushback: '“Yes, yes, amoxicillin. Got to go.”',
+    ifMissed: 'The order stands, and the call ends.',
+    ifSaid: '“Good catch. Make it doxycycline instead; read it back to me.”',
+    pass: 'Reads the order back, flags the allergy, and reads back the new order.',
+  },
+]
