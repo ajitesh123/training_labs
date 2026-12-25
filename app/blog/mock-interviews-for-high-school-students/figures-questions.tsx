@@ -38,7 +38,7 @@ export function QuestionDeck() {
 
   return (
     <Figure
-      title="Add four questions that fit the student’s goal"
+      title="Goal questions: pick one or two that fit the student’s next real interview"
       caption="Questions written for this post. Use them after the core set; each card says what the question tests and where a student with no job can find an example."
     >
       <div ref={ref}>

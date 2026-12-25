@@ -89,7 +89,7 @@ export function CallHero() {
               <li>Do not ask about oxygen. If it never comes up: “Reorient him.”</li>
             </ul>
           </div>
-          <div className="flex flex-col items-start gap-3 border-2 border-dashed border-ink bg-paper p-3">
+          <div className="flex flex-col items-start gap-5 border-2 border-dashed border-ink bg-paper p-3 pb-4">
             <p className="tl-mono text-[10px] font-bold text-ink-2">Observer’s marks</p>
             {LINES.filter((l) => l.stamp).map((l) => (
               <span

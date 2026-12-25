@@ -92,7 +92,7 @@ export function SessionRotation() {
 
   return (
     <Figure
-      title="A 20-minute SBAR role play: three rounds, everyone plays the nurse"
+      title="A 20-minute SBAR role play: one round each, everyone plays the nurse once"
       caption="Session format written for this post: a 2-minute briefing, then 6 minutes a round (1 to read the card, up to 3 for the call, 2 to debrief). In a group of four, the fourth person times the first sentence and the whole call."
     >
       <div ref={ref}>

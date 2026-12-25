@@ -58,7 +58,7 @@ export function HoursCheck() {
 
   return (
     <Figure
-      title="“What hours can you work?” A week a 14 or 15 year old can honestly offer"
+      title="“What hours can you work?” A week a student can honestly offer, by age"
       caption="Example schedules written for this post. Federal limits for 14 and 15 year olds: outside school hours only, no more than 3 hours on a school day, 18 hours in a school week, 8 hours on a non-school day and 40 hours in a non-school week, between 7 a.m. and 7 p.m. (9 p.m. from June 1 through Labor Day). Federal law sets no hour limits at 16 and 17; many states add their own. School hours are shown as 8 to 3 for illustration."
       source="U.S. Department of Labor, YouthRules; youth.gov; both read December 25, 2026."
     >
@@ -191,6 +191,10 @@ export function VolunteerPlanner() {
             {volunteers + spares > MAX_ICONS && (
               <span className="tl-mono self-end text-[10px] font-bold text-ink-2">+{volunteers + spares - MAX_ICONS} more</span>
             )}
+          </div>
+          <div className="tl-mono mt-3 flex gap-3 text-[9.5px] text-ink-2">
+            <span><span className="mr-1 inline-block h-2.5 w-2.5 border border-ink bg-sky" />Interviewer</span>
+            <span><span className="mr-1 inline-block h-2.5 w-2.5 border border-ink bg-peach" />Spare</span>
           </div>
         </div>
       </div>

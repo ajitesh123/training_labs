@@ -61,10 +61,18 @@ export function StationHero() {
               className={`absolute inset-y-0 left-0 transition-[width] duration-700 ease-out ${p.fill}`}
               style={{ width: at(p.at) ? '100%' : '0%' }}
             />
-            <span className="tl-mono relative z-10 flex h-full items-center justify-center truncate px-0.5 text-[8.5px] font-bold text-ink sm:text-[10px]">
+            <span className="tl-mono relative z-10 hidden h-full items-center justify-center truncate px-0.5 text-[10px] font-bold text-ink sm:flex">
               {p.label} {p.min}m
             </span>
           </div>
+        ))}
+      </div>
+      <div className="tl-mono mt-1.5 flex flex-wrap gap-x-3 gap-y-1 text-[9.5px] font-bold text-ink-2 sm:hidden">
+        {PHASES.map((p) => (
+          <span key={p.label}>
+            <span className={`mr-1 inline-block h-2.5 w-2.5 border border-ink ${p.fill}`} />
+            {p.label} {p.min}m
+          </span>
         ))}
       </div>
 

@@ -94,7 +94,7 @@ export function ScoreThisCall() {
                     <li key={m} className="flex items-start gap-2 text-[12.5px] leading-snug text-ink">
                       <span
                         className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center border-2 border-ink font-mono text-[11px] font-bold transition-all duration-300 ${
-                          shown ? (ok ? 'scale-100 bg-mint text-stamp-green' : 'scale-100 bg-peach text-stamp-red') : 'scale-75 bg-sheet text-transparent'
+                          shown ? (ok ? 'scale-100 bg-mint text-ink' : 'scale-100 bg-peach text-ink') : 'scale-75 bg-sheet text-transparent'
                         }`}
                       >
                         {ok ? '✓' : '✗'}
