@@ -8,14 +8,15 @@ import { stampStyle, useStepper } from './fx'
 // ------------------------------------------------------------------------------
 // the mitigation ladder: the same worry from a hint up to a command
 // ------------------------------------------------------------------------------
-type Rung = { id: string; name: string; line: string; note: string; stamp?: string }
+type Rung = { id: string; name: string; line: string; note: string; stamp?: string; study?: boolean }
 
 // top = most direct; classes from Fischer and Orasanu (1999), lines written for this post
 const RUNGS: Rung[] = [
-  { id: 'command', name: 'Command', line: '“Change the order to 25.”', note: 'Captains’ usual choice: 47% of their requests in low-risk incidents, 63% in high-risk ones.' },
+  { id: 'command', name: 'Command', study: true, line: '“Change the order to 25.”', note: 'Captains’ usual choice: 47% of their requests in low-risk incidents, 63% in high-risk ones.' },
   {
     id: 'obligation',
     name: 'Obligation statement',
+    study: true,
     line: '“I think we need to confirm this dose before it’s given.”',
     note: 'Captains and first officers rated it more effective than a command, even at high risk. First officers’ use rose from 4% to 16% as risk rose.',
     stamp: 'Rated most effective',
@@ -26,6 +27,7 @@ const RUNGS: Rung[] = [
   {
     id: 'hint',
     name: 'Hint',
+    study: true,
     line: '“His pressure’s been running low today.”',
     note: 'Names a problem and no action. First officers’ most common way to get a captain to act, even in high-risk incidents.',
     stamp: 'Most used by juniors',
@@ -81,8 +83,8 @@ export function MitigationLadder() {
         </div>
         <div className="flex flex-col justify-between border-2 border-ink bg-paper p-3">
           <div>
-            <p className="tl-mono text-[10.5px] font-bold text-ink-2">{rung.name}: what the pilots did</p>
-            <p className="mt-2 min-h-[96px] text-[13.5px] leading-snug text-ink">{rung.note}</p>
+            <p className="tl-mono text-[10.5px] font-bold text-ink-2">{rung.study ? `${rung.name}: what the study found` : rung.name}</p>
+            <p className="mt-2 min-h-[72px] text-[13.5px] leading-snug text-ink">{rung.note}</p>
           </div>
           <div className="mt-3 flex min-h-[44px] items-center">
             {rung.stamp && (

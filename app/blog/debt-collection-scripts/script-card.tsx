@@ -22,7 +22,7 @@ export function ScriptCard({ n, title, lines, never, pass, rule }: ScriptCardPro
         <p className="tl-mono text-[12px] font-bold text-ink">
           Script {n} · {title}
         </p>
-        <p className="tl-mono text-[10px] font-semibold text-ink-2">{rule}</p>
+        <p className="font-mono text-[10.5px] font-semibold text-ink-2">{rule}</p>
       </div>
       <div className="space-y-1.5 px-4 py-3">
         {lines.map((l) =>
@@ -31,9 +31,11 @@ export function ScriptCard({ n, title, lines, never, pass, rule }: ScriptCardPro
               {l.text}
             </p>
           ) : (
-            <p key={l.text} className="text-[14px] leading-snug text-ink">
-              <span className="tl-mono mr-2 inline-block w-[72px] text-[10px] font-bold text-ink-2">{l.who}</span>
-              <span className={l.must ? 'bg-butter px-0.5 font-semibold' : ''}>{l.text}</span>
+            <p key={l.text} className="grid grid-cols-[64px_1fr] items-baseline gap-2 text-[14px] leading-snug text-ink sm:grid-cols-[76px_1fr]">
+              <span className="tl-mono text-[10px] font-bold text-ink-2">{l.who}</span>
+              <span>
+                <span className={l.must ? 'bg-butter px-0.5 font-semibold [box-decoration-break:clone]' : ''}>{l.text}</span>
+              </span>
             </p>
           ),
         )}

@@ -104,7 +104,7 @@ export function WhoPickedUp() {
               <span className={`tl-stamp ${c.debt ? 'text-stamp-green' : 'text-stamp-red'}`} style={stampStyle(step >= 2, 0.05, '-4deg')}>
                 {c.debt ? 'May discuss the debt' : 'No debt talk'}
               </span>
-              <span className="tl-mono text-[10px] font-bold text-ink-2">§ {c.rule}</span>
+              <span className="font-mono text-[10.5px] font-bold text-ink-2">§ {c.rule}</span>
             </div>
           </div>
           <div className="flex flex-col gap-2">
