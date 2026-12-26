@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'debt-collection-scripts',
+    title: 'Debt Collection Scripts: 10 Calls Word for Word, From the Voicemail to a Stop Request, With Pass Marks',
+    excerpt:
+      'Ten word-for-word scripts for the opening, the voicemail, third parties, the ask, payment plans, hardship, disputes, stop requests, lawyers and lawsuit questions, each with the Regulation F line and a pass mark.',
+    category: 'Skills Guide',
+    readTime: '13 min read',
+    date: 'December 27, 2026',
+    featured: false,
+  },
+  {
+    slug: 'cus-nursing',
+    title: 'CUS in Nursing: What to Say When an Order Looks Wrong, With Examples for Eight Situations',
+    excerpt:
+      'What “concerned, uncomfortable, safety issue” signals, why nurses hint instead, the lines for eight situations, the two-challenge rule after the second no, and a 15-minute drill with pass marks.',
+    category: 'Skills Guide',
+    readTime: '12 min read',
+    date: 'December 27, 2026',
+    featured: false,
+  },
+  {
     slug: 'mock-interviews-for-high-school-students',
     title: 'Mock Interviews for High School Students: Questions, Answers Without a Work History, and a Run Sheet',
     excerpt:

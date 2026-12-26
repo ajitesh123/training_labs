@@ -87,7 +87,7 @@ export default function NurseCommunicationSkillsTrainingPage() {
             'patient-communication-training',
             'difficult-conversations-with-patients',
             'de-escalation-training-healthcare-workers',
-            'sales-role-play-rubric',
+            'cus-nursing',
           ]}
         />
       </section>
