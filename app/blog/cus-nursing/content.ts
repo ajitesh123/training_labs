@@ -45,7 +45,7 @@ export const SRC = {
   silent: 'https://www.aacn.org/-/media/aacn-website/nursing-excellence/healthy-work-environment/silenttreatmentexecutivesummary.pdf',
   schwappach: 'https://pubmed.ncbi.nlm.nih.gov/25287114/',
   fischer: 'https://bpb-us-e1.wpmucdn.com/sites.gatech.edu/dist/d/917/files/2018/10/Fischer_Orasanu-AIAA99.pdf',
-  chen: 'https://doi.org/10.1016/j.nedt.2023.105831',
+  chen: 'https://pubmed.ncbi.nlm.nih.gov/37121073/',
   raemer: 'https://pubmed.ncbi.nlm.nih.gov/26703413/',
   ttai: 'https://www.toughtongueai.com/pricing/',
 }
