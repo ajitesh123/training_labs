@@ -73,12 +73,14 @@ export function ScoreDisputeCall() {
             {call.lines.map((l, i) => (
               <div key={`${version}-${i}`} className={`flex ${l.who === 'Agent' ? 'justify-start' : 'justify-end'}`}>
                 <p
-                  className={`max-w-[92%] border-2 border-ink px-2.5 py-1.5 text-[13px] leading-snug text-ink transition-all duration-300 ${
+                  className={`flex max-w-[92%] items-baseline gap-1 border-2 border-ink px-2.5 py-1.5 text-[13px] leading-snug text-ink transition-all duration-300 ${
                     l.who === 'Agent' ? 'bg-sheet' : 'bg-sky-soft'
                   } ${step > i ? 'translate-y-0 opacity-100' : 'translate-y-2 opacity-0'}`}
                 >
-                  <span className="tl-mono mr-1 text-[9.5px] font-bold text-ink-2">{l.who}:</span>
-                  <span style={printStyle(step > i, 0.05)}>{l.text}</span>
+                  <span className="tl-mono shrink-0 text-[9.5px] font-bold text-ink-2">{l.who}:</span>
+                  <span className="block" style={printStyle(step > i, 0.05)}>
+                    {l.text}
+                  </span>
                 </p>
               </div>
             ))}

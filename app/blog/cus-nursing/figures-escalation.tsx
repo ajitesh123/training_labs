@@ -66,13 +66,13 @@ export function TwoChallengeClock() {
                   {r.t}
                 </span>
                 <div className="border-2 border-ink bg-sheet px-2.5 py-1.5">
-                  <span className="tl-mono mr-2 text-[10px] font-bold text-ink-2">{r.tag}</span>
+                  <span className="tl-mono block text-[10px] font-bold text-ink-2">{r.tag}</span>
                   {live ? (
-                    <span className="text-[13px] leading-snug text-ink" style={printStyle(shown, 0.05)}>
+                    <span className="block text-[13px] leading-snug text-ink" style={printStyle(shown, 0.05)}>
                       {r.line}
                     </span>
                   ) : (
-                    <span className="text-[12.5px] text-ink-2">Not needed</span>
+                    <span className="block text-[12.5px] text-ink-2">Not needed</span>
                   )}
                   {reply && (
                     <span className={`mt-1 block text-right text-[12.5px] italic text-ink-2 transition-opacity duration-300 ${shown ? 'opacity-100' : 'opacity-0'}`}>
