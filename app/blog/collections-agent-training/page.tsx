@@ -84,7 +84,7 @@ export default function CollectionsAgentTrainingPage() {
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
         <RelatedReading
-          slugs={['bpo-training-program', 'sales-role-play-rubric', 'objection-handling-script', 'insurance-sales-training']}
+          slugs={['debt-collection-scripts', 'bpo-training-program', 'sales-role-play-rubric', 'objection-handling-script']}
         />
       </section>
     </PostShell>
