@@ -100,7 +100,7 @@ export function ShiftManualHero() {
           </div>
         </div>
       </div>
-      <p className="mt-3 text-[11px] leading-snug text-ink-2">
+      <p className="mt-6 text-[11px] leading-snug text-ink-2">
         Example. The topic list mirrors the modules most free retail templates give; the shift order is what a new associate uses on a
         first solo shift. Times are illustrative.
       </p>
