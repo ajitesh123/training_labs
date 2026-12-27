@@ -45,12 +45,19 @@ export function IdDateCheck() {
   const { ref, inView } = useInView<HTMLDivElement>()
   // the date is read after mount so the server and browser render the same first frame
   const [today, setToday] = useState<Ymd | null>(null)
+  useEffect(() => setToday(toYmd(new Date())), [])
+  // one observed wrapper for both states, so the observer never watches a node that unmounts
+  return (
+    <div ref={ref}>
+      {today ? <IdCheckBody today={today} inView={inView} /> : <div className="my-8 h-[520px] border-2 border-ink bg-sheet" />}
+    </div>
+  )
+}
+
+function IdCheckBody({ today, inView }: { today: Ymd; inView: boolean }) {
   const [sample, setSample] = useState<Sample>('tomorrow')
   const [custom, setCustom] = useState<Ymd | null>(null)
-  useEffect(() => setToday(toYmd(new Date())), [])
-  const live = useReplay(inView && today !== null, `${sample}-${custom ? iso(custom) : ''}`)
-
-  if (!today) return <div ref={ref} className="my-8 h-[520px] border-2 border-ink bg-sheet" />
+  const live = useReplay(inView, `${sample}-${custom ? iso(custom) : ''}`)
 
   const dob = sample === 'custom' && custom ? custom : sampleDob(today, sample === 'custom' ? 'tomorrow' : sample)
   const age = ageOn(today, dob)
@@ -70,7 +77,7 @@ export function IdDateCheck() {
       caption="Uses today’s date on your device. Federal rule for cigarettes, smokeless tobacco and covered tobacco products including e-cigarettes; states and cities can set stricter rules, and alcohol follows state law. Sample IDs are made up."
       source="FDA, Tobacco 21 (updated February 2026) and the final rule effective September 30, 2024, read December 27, 2026."
     >
-      <div ref={ref}>
+      <div>
         <div className="grid gap-3 sm:grid-cols-2">
           <div className="border-2 border-ink bg-butter p-3">
             <p className="tl-mono text-[10px] font-bold text-ink-2">Can buy: 21 or older</p>

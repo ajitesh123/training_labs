@@ -50,7 +50,7 @@ export function GiftCardScamScene() {
       source="FTC, Avoiding and Reporting Gift Card Scams (updated January 2026) and the Stop Gift Card Scams retailer toolkit, read December 27, 2026."
     >
       <div ref={ref} className="grid gap-4 lg:grid-cols-[1.5fr_1fr]">
-        <div className="min-h-[360px] space-y-2">
+        <div className="order-2 min-h-[360px] space-y-2 lg:order-1">
           {TURNS.map((t, i) => {
             const shown = step >= i + 1
             const mine = t.who === 'Associate'
@@ -71,7 +71,7 @@ export function GiftCardScamScene() {
           })}
         </div>
 
-        <div className="flex flex-col gap-3">
+        <div className="order-1 flex flex-col gap-3 lg:order-2">
           <div className="border-2 border-ink bg-sheet p-3">
             <p className="tl-mono mb-2 text-[10px] font-bold text-ink">FTC warning signs</p>
             <ul className="space-y-1.5">

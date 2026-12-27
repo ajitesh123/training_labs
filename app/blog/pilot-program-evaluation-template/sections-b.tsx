@@ -80,7 +80,7 @@ export function SuccessCasesSection() {
       <SuccessCasePicker />
       <p>
         Listen for two kinds of story. From the top: what they practiced, right before which real call, and what they did differently on
-        it. Those are the quotes that belong in the report, with permission. From the bottom: what got in the way. Often it is a fixable
+        it. Those are the quotes that belong in the report, with permission. From the bottom: what got in the way. It may be a fixable
         implementation problem, such as no time on the calendar, a scenario that did not match their calls, or not knowing where to start.
         That is a finding about the rollout plan, not a verdict on the tool, and the report should say which it is.
       </p>

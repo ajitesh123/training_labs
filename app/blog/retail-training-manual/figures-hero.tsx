@@ -47,12 +47,12 @@ export function ShiftManualHero() {
       <div className="mt-4 grid gap-4 sm:grid-cols-[0.8fr_1.4fr]">
         <div>
           <p className="tl-mono mb-2 text-[10px] font-bold text-ink-2">Sorted by topic</p>
-          <ul className="space-y-1.5">
+          <ul className="flex flex-wrap gap-1.5 sm:block sm:space-y-1.5">
             {TOPICS.map((t, i) => (
               <li
                 key={t}
-                className={`border-2 border-ink px-2.5 py-1.5 text-[12.5px] text-ink transition-all duration-500 ${
-                  step >= 1 ? 'translate-x-1 bg-paper opacity-40' : 'bg-sheet'
+                className={`border-2 border-ink px-2 py-1 text-[11.5px] text-ink transition-all duration-500 sm:px-2.5 sm:py-1.5 sm:text-[12.5px] ${
+                  step >= 1 ? 'translate-x-1 bg-paper text-ink-2 line-through decoration-ink/40' : 'bg-sheet'
                 }`}
                 style={{ transitionDelay: `${i * 60}ms` }}
               >
@@ -94,7 +94,7 @@ export function ShiftManualHero() {
                 </li>
               ))}
             </ol>
-            <span className="tl-stamp absolute -top-3 right-2 text-stamp-green" style={stampStyle(step >= LAST, 0.05, '-5deg')}>
+            <span className="tl-stamp absolute -bottom-3 right-2 text-stamp-green" style={stampStyle(step >= LAST, 0.05, '-5deg')}>
               Pass mark on each
             </span>
           </div>

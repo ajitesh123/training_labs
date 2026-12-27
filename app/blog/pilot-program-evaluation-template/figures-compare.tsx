@@ -77,9 +77,9 @@ export function ComparisonTeamLift() {
 
           <div className="grid grid-cols-2 gap-3 border-t-2 border-ink pt-4">
             <div className="relative border-2 border-ink bg-sheet p-3">
-              <p className="tl-mono text-[10px] font-semibold text-ink-2">Before and after says</p>
+              <p className="tl-mono text-[10px] font-semibold text-ink-2">Before vs after</p>
               <CountUp value={pilotChange} start={inView} format={signed} className="font-mono text-3xl font-bold text-ink" />
-              <span className="tl-stamp absolute -right-1 -top-3 text-[0.58rem] text-stamp-red" style={stampStyle(live && overstates, 0.9, '6deg')}>
+              <span className="tl-stamp absolute -bottom-3 right-1 text-[0.58rem] text-stamp-red" style={stampStyle(live && overstates, 0.9, '6deg')}>
                 Overstates
               </span>
             </div>

@@ -62,7 +62,7 @@ export function PolicyTranslator() {
     <Figure
       title="Write each policy twice: the handbook sentence and the words said at the counter"
       caption="Example policies and wording, not legal advice; your store’s own terms decide the details. The highlighted part is the promise the customer hears, which is what a supervisor checks."
-      source="Written for this post. NRF and Happy Returns (October 2025) put fraudulent returns at 9% of all returns, which is why return pages need both versions."
+      source="Written for this post. Return pages carry real money: NRF and Happy Returns (October 2025) put fraudulent returns at 9% of all returns."
     >
       <div ref={ref}>
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
