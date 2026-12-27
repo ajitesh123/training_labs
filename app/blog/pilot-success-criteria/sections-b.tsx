@@ -100,6 +100,13 @@ export function ReadoutSection() {
         point <ExtLink href={SRC.offbook}>OffBook makes</ExtLink> about defining what happens next before the pilot
         starts.
       </p>
+      <p>
+        To write the pilot up afterwards, with a comparison team and a one-page report, use our{' '}
+        <Link href="/blog/pilot-program-evaluation-template" className={LINK}>
+          pilot program evaluation template
+        </Link>
+        .
+      </p>
     </Section>
   )
 }

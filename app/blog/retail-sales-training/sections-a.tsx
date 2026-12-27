@@ -45,7 +45,11 @@ export function SixMomentsSection() {
         </li>
       </ol>
       <p>
-        Product knowledge and till skills sit underneath all six, and you still need to teach them. But a new associate
+        Product knowledge and till skills sit underneath all six, and you still need to teach them; our{' '}
+        <Link href="/blog/retail-training-manual" className={LINK}>
+          retail training manual guide
+        </Link>{' '}
+        covers the till pages. But a new associate
         who knows the range and cannot get past “just looking” will spend the shift tidying shelves. The moments are
         where the money is, and they are the part of onboarding that gets the least rehearsal.
       </p>
