@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'pilot-program-evaluation-template',
+    title: 'Pilot Program Evaluation Template for Training Pilots: What a Small Pilot Can Prove, and the One-Page Report',
+    excerpt:
+      'What a 30-day training pilot can and cannot prove, the questions to answer, a data plan, a comparison team to credit the tool fairly, survey questions that produce evidence and a one-page report.',
+    category: 'Buying Guide',
+    readTime: '12 min read',
+    date: 'December 27, 2026',
+    featured: false,
+  },
+  {
+    slug: 'retail-training-manual',
+    title: 'Retail Training Manual: What to Put in It for Sales Associates and Cashiers, With the Words and a Template',
+    excerpt:
+      'A retail training manual sorted by the shift, with counter wording for no-receipt returns, the tobacco ID check as a date, the gift card scam line, what to do about theft, required training and a template.',
+    category: 'Training Guide',
+    readTime: '12 min read',
+    date: 'December 27, 2026',
+    featured: false,
+  },
+  {
     slug: 'debt-collection-scripts',
     title: 'Debt Collection Scripts: 10 Calls Word for Word, From the Voicemail to a Stop Request, With Pass Marks',
     excerpt:
