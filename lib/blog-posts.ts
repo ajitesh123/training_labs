@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'sales-pitch-in-hindi',
+    title: 'Sales Pitch in Hindi: Hinglish Scripts for Insurance, Personal Loans and Credit Cards That Pass the 2027 Mis-Selling Rules',
+    excerpt:
+      'Six Hinglish lines per product for term and health insurance, personal loans and credit cards, the disclosure each must carry, the APR on the KFS, and the lines RBI calls mis-selling from January 2027.',
+    category: 'Skills Guide',
+    readTime: '13 min read',
+    date: 'December 28, 2026',
+    featured: false,
+  },
+  {
+    slug: 'how-to-ask-for-referrals-financial-advisor',
+    title: 'How to Ask for Referrals as a Financial Advisor: Why Asking Less Works, and What to Say Instead',
+    excerpt:
+      'What the Kitces 2026 data says about asking, the one sentence clients can repeat, when to say it and when to stay quiet, scripts, the note to forward, and what a thank-you gift triggers under the SEC marketing rule.',
+    category: 'Skills Guide',
+    readTime: '12 min read',
+    date: 'December 28, 2026',
+    featured: false,
+  },
+  {
     slug: 'pilot-program-evaluation-template',
     title: 'Pilot Program Evaluation Template for Training Pilots: What a Small Pilot Can Prove, and the One-Page Report',
     excerpt:
