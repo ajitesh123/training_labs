@@ -30,14 +30,14 @@ function quote({ amount, rate, feePct, months }: Loan) {
   return { emi, fee, net, total: emi * months, apr: ((lo + hi) / 2) * 1200 }
 }
 
-// both bars share one scale so the gap reads honestly
-const SCALE = 30
 
 export function AprCalculator() {
   const { ref, inView } = useInView<HTMLDivElement>()
   const [loan, setLoan] = useState<Loan>(DEFAULTS)
   const set = (key: keyof Loan) => (v: number) => setLoan((prev) => ({ ...prev, [key]: v }))
   const q = quote(loan)
+  // both bars share one scale, so the gap reads honestly
+  const scale = Math.max(q.apr, loan.rate) * 1.15
   const bars = [
     { label: 'Rate you say on the call', value: loan.rate, fill: 'bg-sky' },
     { label: 'APR on the Key Facts Statement', value: q.apr, fill: 'bg-butter' },
@@ -76,7 +76,7 @@ export function AprCalculator() {
                 <div className="h-5 border-2 border-ink bg-sheet">
                   <div
                     className={`h-full border-r-2 border-ink transition-[width] duration-700 ease-out motion-reduce:transition-none ${b.fill}`}
-                    style={{ width: inView ? `${Math.min((b.value / SCALE) * 100, 100)}%` : '0%' }}
+                    style={{ width: inView ? `${(b.value / scale) * 100}%` : '0%' }}
                   />
                 </div>
               </div>

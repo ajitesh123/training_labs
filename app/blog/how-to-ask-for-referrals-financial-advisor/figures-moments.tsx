@@ -62,6 +62,8 @@ const MOMENTS: Moment[] = [
   },
 ]
 
+const FOCUS = MOMENTS.findIndex((m) => m.id === 'mention')
+
 const STAMP: Record<Verdict, { text: string; color: string }> = {
   say: { text: 'Say the sentence', color: 'text-stamp-green' },
   invite: { text: 'Invite, don’t ask', color: 'text-stamp-green' },
@@ -71,8 +73,9 @@ const STAMP: Record<Verdict, { text: string; color: string }> = {
 export function MomentsTimeline() {
   const { ref, inView } = useInView<HTMLDivElement>()
   const [picked, setPicked] = useState<number | null>(null)
-  const auto = useStepper(inView && picked === null, MOMENTS.length, 1600, 'auto')
-  const index = picked ?? Math.max(auto - 1, 0)
+  // play through the year once, then settle on the moment worth practising most
+  const auto = useStepper(inView && picked === null, MOMENTS.length + 1, 1600, 'auto')
+  const index = picked ?? (auto > MOMENTS.length ? FOCUS : Math.max(auto - 1, 0))
   const m = MOMENTS[index]
   const shown = picked !== null || auto > 0
 

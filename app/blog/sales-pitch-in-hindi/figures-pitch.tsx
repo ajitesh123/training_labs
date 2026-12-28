@@ -39,7 +39,7 @@ export function ProductPitch() {
               <li
                 key={`${id}-${l.step}`}
                 className={`grid gap-x-3 border-2 border-ink p-2.5 sm:grid-cols-[92px_1fr] sm:p-3 ${
-                  l.must ? 'bg-butter shadow-[5px_5px_0_var(--color-ink)]' : 'bg-paper'
+                  l.must ? 'bg-sheet shadow-[5px_5px_0_var(--color-ink)]' : 'bg-paper'
                 }`}
               >
                 <p className="tl-mono mb-1 text-[10.5px] font-bold text-ink-2 sm:mb-0 sm:pt-0.5">

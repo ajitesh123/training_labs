@@ -105,7 +105,7 @@ export function ThankYouMeter() {
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
-                <div className="mt-3 h-7">
+                <div className={`mt-3 h-8 ${active ? '' : 'hidden sm:block'}`}>
                   {active && (
                     <span key={`${tier}`} className={`tl-stamp ${t.color}`} style={stampStyle(inView, 0.1, i === 0 ? '-4deg' : '4deg')}>
                       {t.stamp}

@@ -88,7 +88,7 @@ const KINDS: Record<CallKind, { label: string; series: string; note: string }> =
   pitch: {
     label: 'Sales pitch',
     series: '140xx',
-    note: 'Promotional calls come from 140-series numbers, and only to people who have not blocked promotions.',
+    note: 'Promotional calls come from 140-series numbers and must respect each person’s Do Not Disturb choice.',
   },
   mixed: {
     label: 'Service call + an offer',
@@ -101,6 +101,13 @@ const KINDS: Record<CallKind, { label: string; series: string; note: string }> =
     note: 'Banks, NBFCs and insurers make service and transactional calls from 1600-series numbers.',
   },
 }
+
+const AXIS = [
+  { h: 6, label: '6 am' },
+  { h: 9, label: '9 am' },
+  { h: 19, label: '7 pm' },
+  { h: 23, label: '11 pm' },
+]
 
 const hourLabel = (h: number) => `${h % 12 === 0 ? 12 : h % 12}:00 ${h < 12 || h === 24 ? 'am' : 'pm'}`
 
@@ -128,11 +135,12 @@ export function PreDialCheck() {
                 style={{ left: `calc(${((hour - 6) / 17) * 100}% - 2px)` }}
               />
             </div>
-            <div className="mt-1 flex justify-between font-mono text-[10px] text-ink-2">
-              <span>6 am</span>
-              <span>9 am</span>
-              <span>7 pm</span>
-              <span>11 pm</span>
+            <div className="relative mt-1 h-4 font-mono text-[10px] text-ink-2">
+              {AXIS.map((a) => (
+                <span key={a.label} className="absolute -translate-x-1/2 whitespace-nowrap first:translate-x-0 last:-translate-x-full" style={{ left: `${((a.h - 6) / 17) * 100}%` }}>
+                  {a.label}
+                </span>
+              ))}
             </div>
           </div>
           <span
