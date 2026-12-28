@@ -106,7 +106,11 @@ export function ScriptsSection() {
           admissions counselor training
         </Link>{' '}
         covers the parent call and fee objections in more depth. The lines carry over directly once they are in the
-        customer’s mix.
+        customer’s mix. Selling insurance, loans or credit cards? Our{' '}
+        <Link href="/blog/sales-pitch-in-hindi" className={LINK}>
+          sales pitch in Hindi
+        </Link>{' '}
+        guide has six-line scripts for each, with the disclosure every pitch must carry.
       </p>
     </Section>
   )

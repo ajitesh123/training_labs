@@ -68,7 +68,11 @@ export function ReferralsSection() {
         So the referral conversation to train is the one in the sixth tab of the figure above. When a client thanks
         you, say once, in one sentence, who you work with best. Do not ask for a list of names. Practice it until it
         sounds like a fact about your work rather than a request, because a rehearsed version of that sentence is
-        the difference between a client who mentions you and one who does not know how.
+        the difference between a client who mentions you and one who does not know how. Our guide on{' '}
+        <Link href="/blog/how-to-ask-for-referrals-financial-advisor" className={LINK}>
+          how to ask for referrals as a financial advisor
+        </Link>{' '}
+        has scripts for each referral moment and the rules on thanking clients.
       </p>
     </Section>
   )
