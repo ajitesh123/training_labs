@@ -133,6 +133,10 @@ export function ObjectionsSection() {
         <Link href="/blog/objection-handling-techniques" className={LINK}>
           objection handling techniques
         </Link>
+        . For the whole pitch word for word, from the door to the cancellation talk, see our{' '}
+        <Link href="/blog/solar-sales-pitch-script" className={LINK}>
+          solar sales pitch script
+        </Link>
         .
       </p>
     </Section>
