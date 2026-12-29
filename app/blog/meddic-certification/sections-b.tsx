@@ -54,7 +54,12 @@ export function QuestionsSection() {
       </p>
       <p>
         They are also harder to say. “Where did the last one stall?” feels rude the first time. That is why reading them
-        here will not change your calls, and saying them ten times to someone who pushes back will.
+        here will not change your calls, and saying them ten times to someone who pushes back will. For the follow-up to
+        ask when the first answer is vague, and which letters belong on which call, see our{' '}
+        <Link href="/blog/meddic-discovery-questions" className={LINK}>
+          MEDDIC discovery questions
+        </Link>{' '}
+        guide.
       </p>
     </Section>
   )

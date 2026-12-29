@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'solar-sales-pitch-script',
+    title: 'Solar Sales Pitch Script for 2026: Door, Phone, Kitchen Table and Follow-Up, Word for Word, Without the Tax Credit',
+    excerpt:
+      'A solar pitch in four moments: the door opener and five replies, a phone opener that meets the telemarketing rules, the kitchen table in order with no federal credit, and the cancellation talk at signing.',
+    category: 'Skills Guide',
+    readTime: '13 min read',
+    date: 'December 29, 2026',
+    featured: false,
+  },
+  {
+    slug: 'meddic-discovery-questions',
+    title: 'MEDDIC Discovery Questions: What to Ask for Each Letter, the Follow-Up When the Answer Is Vague, and the Pass Mark',
+    excerpt:
+      'MEDDIC questions for each letter with the vague answer you will hear and the follow-up that gets a fact, how many to ask per call, which letters belong on which call, and a scorer for your own deal.',
+    category: 'Skills Guide',
+    readTime: '12 min read',
+    date: 'December 29, 2026',
+    featured: false,
+  },
+  {
     slug: 'sales-pitch-in-hindi',
     title: 'Sales Pitch in Hindi: Hinglish Scripts for Insurance, Personal Loans and Credit Cards That Pass the 2027 Mis-Selling Rules',
     excerpt:
