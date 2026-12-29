@@ -87,8 +87,16 @@ export function CancelCalendar() {
                 } ${isDeadline ? 'shadow-[4px_4px_0_var(--color-ink)]' : ''}`}
               >
                 <p className={`font-mono text-[10px] font-semibold leading-none ${off ? 'text-ink-2/60' : 'text-ink-2'}`}>{d}</p>
-                {isSign && <p className="tl-mono mt-auto text-center text-[8.5px] font-bold text-ink sm:text-[10px]">Signed</p>}
-                {d === HOLIDAY && <p className="tl-mono mt-auto text-center text-[8px] font-bold text-ink-2 sm:text-[9.5px]">Holiday</p>}
+                {isSign && (
+                  <p className="tl-mono mt-auto text-center text-[8px] font-bold text-ink sm:text-[10px]">
+                    Sign<span className="hidden sm:inline">ed</span>
+                  </p>
+                )}
+                {d === HOLIDAY && (
+                  <p className="tl-mono mt-auto text-center text-[8px] font-bold text-ink-2 sm:text-[9.5px]">
+                    Hol<span className="hidden sm:inline">iday</span>
+                  </p>
+                )}
                 {shown && (
                   <p className="blog-fade-up absolute inset-0 flex items-center justify-center pt-2 font-mono text-[18px] font-bold text-ink sm:text-[22px]">
                     {idx + 1}

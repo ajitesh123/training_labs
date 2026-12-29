@@ -72,7 +72,8 @@ export function FourMomentsHero() {
               style={{ width: step >= i + 1 ? '100%' : '0%' }}
             />
             <p className="tl-mono relative flex h-full items-center justify-center text-[9.5px] font-bold text-ink sm:text-[11px]">
-              {m.tag} · {m.time}
+              {m.tag}
+              <span className="hidden sm:inline">&nbsp;· {m.time}</span>
             </p>
           </div>
         ))}

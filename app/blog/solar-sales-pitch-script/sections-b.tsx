@@ -91,7 +91,7 @@ export function SignatureSection() {
       <CancelCalendar />
       <p>The cancellation talk takes under a minute:</p>
       <ul className="list-disc space-y-2 pl-6">
-        <li>“Before you sign: you can cancel this for any reason until midnight on Thursday, February 11.”</li>
+        <li>“Before you sign: you can cancel this for any reason until midnight on Tuesday, February 16.”</li>
         <li>“These are two copies of the cancellation notice. Keep both. To cancel, you sign one and send it to us.”</li>
         <li>“If you cancel, any payment comes back within ten business days. You don’t owe us a reason.”</li>
       </ul>

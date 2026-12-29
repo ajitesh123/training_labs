@@ -32,7 +32,7 @@ export function SpreadVsFrontload() {
   return (
     <Figure
       title="Twelve questions in a 30-minute call: front-loaded or spread out"
-      caption="Illustrative timelines: each pin is one question, labeled with the letter it covers. The pattern is Gong Labs’ finding from over 519,000 recorded B2B calls: average reps front-load their questions like a checklist, top reps spread them through the call."
+      caption="Illustrative timelines: each pin is one question; on wider screens it is labeled with the letter it covers. The pattern is Gong Labs’ finding from over 519,000 recorded B2B calls: average reps front-load their questions like a checklist, top reps spread them through the call."
       source="Gong Labs, “Data driven tips to mastering sales discovery calls” (read December 2026)."
     >
       <div ref={ref}>
@@ -67,7 +67,7 @@ export function SpreadVsFrontload() {
               style={{ left: `${(m / CALL_MIN) * 100}%`, opacity: step > i ? 1 : 0, transform: step > i ? 'none' : 'translateY(-10px)' }}
             >
               <div className="h-full w-[3px] -translate-x-1/2 bg-ink" />
-              <span className="absolute -top-6 left-0 -translate-x-1/2 border-2 border-ink bg-butter px-1 font-mono text-[9.5px] font-bold text-ink">
+              <span className="absolute -top-6 left-0 hidden -translate-x-1/2 border-2 border-ink bg-butter px-1 font-mono text-[9.5px] font-bold text-ink sm:block">
                 {ASKED[i]}
               </span>
             </div>
@@ -183,7 +183,7 @@ export function WhoCanAnswer() {
                     <div
                       className={`h-full border-2 border-ink px-2 py-2 text-[11.5px] leading-tight text-ink transition-[opacity,background-color,scale] duration-300 ${
                         p.outside ? 'border-dashed' : ''
-                      } ${can(p) ? 'bg-butter opacity-100' : 'scale-95 bg-paper opacity-35'} ${
+                      } ${can(p) ? 'bg-butter opacity-100' : 'scale-95 bg-paper opacity-50'} ${
                         p.role === CONTACT ? 'shadow-[3px_3px_0_var(--color-ink)]' : ''
                       }`}
                     >

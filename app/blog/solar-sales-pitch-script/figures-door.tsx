@@ -99,7 +99,7 @@ export function DoorBranches() {
         </div>
 
         <div className="grid gap-3 sm:grid-cols-[1fr_1.5fr]">
-          <div className="border-2 border-ink bg-peach p-3">
+          <div className="self-start border-2 border-ink bg-peach p-3">
             <p className="tl-mono mb-1 text-[10px] font-bold text-ink-2">Homeowner</p>
             <p className="text-[15px] font-semibold leading-snug text-ink">{b.says}</p>
           </div>
@@ -108,7 +108,7 @@ export function DoorBranches() {
             <p className="tl-line text-[15px] font-semibold leading-snug text-ink" style={printStyle(live, 0.1)}>
               {b.reply}
             </p>
-            <div className="mt-3 flex flex-wrap items-center gap-3">
+            <div className="mt-4 flex flex-col items-start gap-3">
               <span className="tl-stamp text-stamp-green" style={stampStyle(live, 0.9, '-4deg')}>
                 {b.goal}
               </span>

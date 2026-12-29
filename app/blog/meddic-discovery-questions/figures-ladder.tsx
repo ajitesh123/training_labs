@@ -127,7 +127,10 @@ export function ScoreYourDeal() {
       <div ref={ref}>
         <div className="space-y-2">
           {MEDDIC.map((l) => (
-            <div key={l.key} className="flex flex-wrap items-center justify-between gap-2 border-b border-ink/15 pb-2 last:border-b-0">
+            <div
+              key={l.key}
+              className="flex flex-col items-start gap-1.5 border-b border-ink/15 pb-2 last:border-b-0 sm:flex-row sm:items-center sm:justify-between sm:gap-2"
+            >
               <p className="text-sm text-ink">
                 <span className="mr-2 font-mono text-[16px] font-bold">{l.letter}</span>
                 {l.name}
