@@ -79,7 +79,7 @@ export function ScoreSheet() {
             </div>
           ))}
         </div>
-        <div className="flex flex-col items-start gap-3 border-2 border-ink bg-paper p-3 shadow-[5px_5px_0_var(--color-ink)]">
+        <div className="flex flex-col items-start gap-3 self-start border-2 border-ink bg-paper p-3 shadow-[5px_5px_0_var(--color-ink)]">
           <p className="tl-mono text-[10px] font-bold text-ink-2">Must-have total</p>
           <p className="font-mono text-4xl font-bold text-ink">
             <CountUp value={total} start={inView} durationMs={500} />

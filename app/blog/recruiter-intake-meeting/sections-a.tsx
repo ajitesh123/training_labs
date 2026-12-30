@@ -24,7 +24,7 @@ export function WhyItMattersSection() {
         point: politeness in the meeting, workarounds after it.
       </p>
       <Figure
-        title="Time per vacancy: setting the search up, then chasing it"
+        title="Minutes per vacancy: setting the search up, then chasing it"
         caption="Estimates from UK HR leaders, shown in minutes per vacancy. The first bar is the intake meeting; the other two are the work of getting feedback and decisions out of the people who were in it."
         source="Totaljobs survey of 748 UK HR leaders, June to July 2025, published August 2025: 2.8, 3.1 and 3.1 hours per vacancy."
       >

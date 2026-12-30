@@ -12,7 +12,7 @@ type Length = '15' | '30'
 
 const PLANS: Record<Length, Segment[]> = {
   '15': [
-    { label: 'Open: length, plan, notes', value: 1, colorClass: 'bg-paper' },
+    { label: 'Open: length, plan, notes', value: 1, colorClass: 'bg-ink/20' },
     { label: 'Knockouts', value: 2, colorClass: 'bg-peach' },
     { label: 'Why this job, why now', value: 2, colorClass: 'bg-butter' },
     { label: 'Must-have examples', value: 6, colorClass: 'bg-mint' },
@@ -20,7 +20,7 @@ const PLANS: Record<Length, Segment[]> = {
     { label: 'Their questions, next step', value: 2, colorClass: 'bg-sky-soft' },
   ],
   '30': [
-    { label: 'Open: length, plan, notes', value: 2, colorClass: 'bg-paper' },
+    { label: 'Open: length, plan, notes', value: 2, colorClass: 'bg-ink/20' },
     { label: 'Knockouts', value: 3, colorClass: 'bg-peach' },
     { label: 'Why this job, why now', value: 4, colorClass: 'bg-butter' },
     { label: 'Must-have examples', value: 12, colorClass: 'bg-mint' },
@@ -41,7 +41,7 @@ export function CallPlan() {
   return (
     <Figure
       title="Same six parts, two lengths. Most of the extra time goes to examples"
-      caption="Our plan for a structured screen. Both bars share one 30-minute scale, so the 15-minute call is drawn at half the width. The minutes are a starting point, not data."
+      caption="Our plan for a structured screen. The bar is drawn on a 30-minute scale, so the 15-minute plan fills half of it. The minutes are a starting point, not data."
     >
       <div ref={ref}>
         <Segmented<Length>
@@ -112,7 +112,7 @@ export function AnswerScorer() {
   return (
     <Figure
       title="Three answers to the same question. Tap one to see the line it reaches"
-      caption="Example answers written for this guide. The four levels on the right were written before any call; the score is the highest level the answer fully reaches."
+      caption="Example answers written for this guide. The four levels were written before any call; the score is the highest level the answer fully reaches."
     >
       <div ref={ref}>
         <Segmented<MustKey> label="Scored question" value={key} onChange={choose} options={MUSTS.map((x) => ({ value: x.key, label: x.tab }))} />
