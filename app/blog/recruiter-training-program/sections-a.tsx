@@ -53,7 +53,11 @@ export function IntakeSection() {
       <p>
         Most of those questions ask for a person or an event instead of an adjective. “Who
         was the best person in this job, and what did they do?” gets a story, and the story contains the requirement. Notice
-        that two answers made the search easier. The manager did not need five years, or the software.
+        that two answers made the search easier. The manager did not need five years, or the software. Our{' '}
+        <Link href="/blog/recruiter-intake-meeting" className={LINK}>
+          recruiter intake meeting
+        </Link>{' '}
+        guide has the full agenda, a one-page form and the follow-up for each vague answer.
       </p>
       <p>
         Give this conversation more time than courses do. AIHR publishes its curriculum in detail, and{' '}
@@ -117,7 +121,12 @@ export function ScreenSection() {
         <Link href="/blog/sales-role-play-rubric" className={LINK}>
           role play rubric
         </Link>{' '}
-        shows how to write levels that two people hear the same way.
+        shows how to write levels that two people hear the same way. For the questions themselves, in order and with score
+        levels, see our guide to{' '}
+        <Link href="/blog/recruiter-phone-screen-questions" className={LINK}>
+          recruiter phone screen questions
+        </Link>
+        .
       </p>
     </Section>
   )

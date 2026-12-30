@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'recruiter-phone-screen-questions',
+    title: 'Recruiter Phone Screen Questions: What to Ask, How to Score Each Answer, and What Never to Ask',
+    excerpt:
+      'Eight phone screen questions in the order to ask them, what a weak and a strong answer sound like, a 1 to 4 score sheet with a decision rule, how long to book, and the friendly questions you must never ask.',
+    category: 'Skills Guide',
+    readTime: '12 min read',
+    date: 'December 30, 2026',
+    featured: false,
+  },
+  {
+    slug: 'recruiter-intake-meeting',
+    title: 'Recruiter Intake Meeting: The Questions, a One-Page Form, and What to Ask When the Hiring Manager Is Vague',
+    excerpt:
+      'A 45-minute intake agenda, the follow-up for every vague answer, two questions that cut a wish list to three must-haves, the feedback deal that saves weeks, and a one-page form to copy.',
+    category: 'Skills Guide',
+    readTime: '12 min read',
+    date: 'December 30, 2026',
+    featured: false,
+  },
+  {
     slug: 'solar-sales-pitch-script',
     title: 'Solar Sales Pitch Script for 2026: Door, Phone, Kitchen Table and Follow-Up, Word for Word, Without the Tax Credit',
     excerpt:
