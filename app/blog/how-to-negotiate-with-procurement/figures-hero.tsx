@@ -75,7 +75,7 @@ export function ProcurementCallHero() {
           return (
             <div
               key={`${mode}-${run}-${i}`}
-              className={`grid gap-2 border-2 border-ink p-2.5 transition-colors duration-300 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)_104px] sm:items-center ${
+              className={`grid gap-2 border-2 border-ink p-2.5 transition-colors duration-300 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)_140px] sm:items-center ${
                 on ? 'bg-sheet' : 'bg-paper'
               }`}
             >

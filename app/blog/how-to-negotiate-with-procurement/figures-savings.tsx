@@ -134,7 +134,11 @@ export function PaymentTermsCalc() {
           </div>
           <div className="relative mt-1 h-4">
             {marks.map((m) => (
-              <span key={m} className="absolute -translate-x-1/2 font-mono text-[10px] text-ink-2" style={{ left: `${(m / 120) * 100}%` }}>
+              <span
+                key={m}
+                className={`absolute whitespace-nowrap font-mono text-[10px] text-ink-2 ${m === 0 ? '' : m === 120 ? '-translate-x-full' : '-translate-x-1/2'}`}
+                style={{ left: `${(m / 120) * 100}%` }}
+              >
                 {m === 0 ? 'Invoice' : `Day ${m}`}
               </span>
             ))}
