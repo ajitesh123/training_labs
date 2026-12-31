@@ -116,7 +116,12 @@ export function PlanSection() {
     <Section id="plan" title="A 90-day medical device sales training plan">
       <p>
         This is for a rep who has just been hired, and it runs alongside your own product training. Each stage ends in a gate.
-        A rep who does not pass repeats the stage, and does not cover a case alone.
+        A rep who does not pass repeats the stage, and does not cover a case alone. Still on the other side of the offer? Our
+        guide to{' '}
+        <Link href="/blog/medical-device-sales-interview-questions" className={LINK}>
+          medical device sales interview questions
+        </Link>{' '}
+        covers the stages, the role play and the field ride.
       </p>
       <DataTable
         columns={['When', 'Learn', 'Practice', 'Gate']}
