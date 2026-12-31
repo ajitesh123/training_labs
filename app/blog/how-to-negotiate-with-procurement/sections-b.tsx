@@ -113,8 +113,8 @@ export function PracticeSection() {
           each reply with one question: did you ask for something back?
         </li>
         <li>
-          <strong>The silence.</strong> Name your number and stop talking, while the other person says nothing for ten seconds.
-          It feels long. It is the moment most extra discounts are given.
+          <strong>The baseline question.</strong> Open every practice call by asking how the saving will be measured, then have
+          your partner give a different baseline each time, and adjust your first number to the answer out loud.
         </li>
       </ol>
       <Disclosure />

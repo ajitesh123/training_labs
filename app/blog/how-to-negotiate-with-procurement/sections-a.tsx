@@ -129,7 +129,7 @@ export function BeforeSection() {
 
 export function TradesSection() {
   return (
-    <Section id="trades" title="Trade, never give: build the list before the call">
+    <Section id="trades" title="Build your trade list before the call">
       <p>
         The rule nearly every guide repeats is give and get: no concession without something back. The{' '}
         <ExtLink href={SRC.bbc}>Business Builders Club guide (December 2026)</ExtLink> puts it well: every unconditional
