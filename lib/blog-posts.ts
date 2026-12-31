@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'how-to-negotiate-with-procurement',
+    title: 'How to Negotiate With Procurement: Give Them a Saving They Can Report Without Giving Away Your Margin',
+    excerpt:
+      'What procurement is measured on, how the saving is counted, a ranked trade list, what longer payment terms really cost, replies to eight lines buyers use, and how to handle a renewal with a price increase.',
+    category: 'Skills Guide',
+    readTime: '12 min read',
+    date: 'December 31, 2026',
+    featured: false,
+  },
+  {
+    slug: 'medical-device-sales-interview-questions',
+    title: 'Medical Device Sales Interview Questions: What Managers Ask at Each Stage, What a Strong Answer Has, and How to Practice',
+    excerpt:
+      'The questions at each of the five stages, weak and strong answers with the marks they earn, the three role play formats, the field ride, credentialing and pay questions, and a seven-day practice plan.',
+    category: 'Skills Guide',
+    readTime: '13 min read',
+    date: 'December 31, 2026',
+    featured: false,
+  },
+  {
     slug: 'recruiter-phone-screen-questions',
     title: 'Recruiter Phone Screen Questions: What to Ask, How to Score Each Answer, and What Never to Ask',
     excerpt:

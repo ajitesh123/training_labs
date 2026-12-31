@@ -61,6 +61,11 @@ export function BuyersSection() {
         The last row has aged, but it still holds. Redress Compliance, which negotiates for buyers, wrote in December 2026 that
         timing a deal to the vendor’s quarter end is worth{' '}
         <ExtLink href={SRC.redress}>three to seven points at most software vendors</ExtLink>. If your prices get softer in the last week of a quarter, your customers have noticed.
+        For the procurement stage itself, including how the buyer counts a saving and what longer payment terms cost you, see{' '}
+        <Link href="/blog/how-to-negotiate-with-procurement" className={LINK}>
+          how to negotiate with procurement
+        </Link>
+        .
       </p>
     </Section>
   )
