@@ -72,7 +72,7 @@ export default function RolePlayExercisesForManagersPage() {
       <section className="mb-12">
         <h2 className="tl-mono mb-4 text-sm font-semibold text-ink">[ Related reading ]</h2>
         <RelatedReading
-          slugs={['soft-skills-training-for-employees', 'sales-coaching-techniques', 'sales-role-play-rubric', 'role-play-in-teaching']}
+          slugs={['how-to-give-feedback-to-a-coworker', 'soft-skills-training-for-employees', 'sales-coaching-techniques', 'sales-role-play-rubric']}
         />
       </section>
     </PostShell>

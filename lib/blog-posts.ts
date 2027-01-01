@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'medical-receptionist-training',
+    title: 'Medical Receptionist Training: The Calls Courses Skip, With Scripts and a Two-Week Plan',
+    excerpt:
+      'What courses cost and teach, the emergency question before hold, results and family callers, voicemail limits, fasting instructions that work, desk scripts and a two-week plan with its cost.',
+    category: 'Skills Guide',
+    readTime: '12 min read',
+    date: 'January 1, 2027',
+    featured: false,
+  },
+  {
+    slug: 'how-to-give-feedback-to-a-coworker',
+    title: 'How to Give Feedback to a Coworker: Five Moves, Six Role Plays With Their Pushback, and What to Do When Nothing Changes',
+    excerpt:
+      'Why people hold back, how peer feedback differs from a manager’s, five moves with rewrites, six role plays with hidden cards and pass marks, replies to pushback, and a ladder for when nothing changes.',
+    category: 'Skills Guide',
+    readTime: '12 min read',
+    date: 'January 1, 2027',
+    featured: false,
+  },
+  {
     slug: 'how-to-negotiate-with-procurement',
     title: 'How to Negotiate With Procurement: Give Them a Saving They Can Report Without Giving Away Your Margin',
     excerpt:
