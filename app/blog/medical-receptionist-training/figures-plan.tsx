@@ -90,7 +90,7 @@ const PHASES = [
   { label: 'Shadow', short: 'Shadow', share: 0.2, color: 'bg-paper' },
   { label: 'Role play the six calls', short: 'Role play', share: 0.3, color: 'bg-butter' },
   { label: 'Live, supervisor listening', short: 'Live', share: 0.3, color: 'bg-sky' },
-  { label: 'Sign-off calls', short: 'Sign-off', share: 0.2, color: 'bg-mint' },
+  { label: 'Sign-off calls', short: 'Exam', share: 0.2, color: 'bg-mint' },
 ]
 
 const usd = (n: number) => `$${Math.round(n).toLocaleString('en-US')}`
