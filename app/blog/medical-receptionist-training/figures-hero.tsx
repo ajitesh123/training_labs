@@ -22,7 +22,7 @@ const REPLIES: Record<Mode, Omit<Row, 'time' | 'who' | 'line'>[]> = {
   new: [
     { reply: '“Let me put you on hold and check the book.”', stamp: 'On hold', good: false },
     { reply: '“It says 262. That’s flagged high.”', stamp: 'Read a result', good: false },
-    { reply: '“She saw Dr. Patel about her back.”', stamp: 'Shared her visit', good: false },
+    { reply: '“She saw Dr. Patel about her back.”', stamp: 'Shared visit', good: false },
     { reply: '“Yes, just skip breakfast.”', stamp: 'Vague', good: false },
     { reply: '“Hi Maria, your pregnancy test came back. Call us.”', stamp: 'Too much', good: false },
   ],

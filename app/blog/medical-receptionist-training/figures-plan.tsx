@@ -87,10 +87,10 @@ export function FastingEvidence() {
 // two-week plan: phases that scale with the days you give it, and what it costs
 // ------------------------------------------------------------------------------
 const PHASES = [
-  { label: 'Shadow', share: 0.2, color: 'bg-paper' },
-  { label: 'Role play the six calls', share: 0.3, color: 'bg-butter' },
-  { label: 'Live, supervisor listening', share: 0.3, color: 'bg-sky' },
-  { label: 'Sign-off calls', share: 0.2, color: 'bg-mint' },
+  { label: 'Shadow', short: 'Shadow', share: 0.2, color: 'bg-paper' },
+  { label: 'Role play the six calls', short: 'Role play', share: 0.3, color: 'bg-butter' },
+  { label: 'Live, supervisor listening', short: 'Live', share: 0.3, color: 'bg-sky' },
+  { label: 'Sign-off calls', short: 'Sign-off', share: 0.2, color: 'bg-mint' },
 ]
 
 const usd = (n: number) => `$${Math.round(n).toLocaleString('en-US')}`
@@ -121,7 +121,10 @@ export function TrainingPlanCost() {
                 className={`flex min-w-0 flex-col justify-center border-r-2 border-ink px-1.5 transition-[width] duration-700 ease-out last:border-r-0 motion-reduce:transition-none ${p.color}`}
                 style={{ width: inView ? `${p.share * 100}%` : '0%' }}
               >
-                <span className="tl-mono truncate text-[9.5px] font-bold text-ink sm:text-[10.5px]">{p.label}</span>
+                <span className="tl-mono truncate text-[9.5px] font-bold text-ink sm:text-[10.5px]">
+                  <span className="sm:hidden">{p.short}</span>
+                  <span className="hidden sm:inline">{p.label}</span>
+                </span>
                 <span className="font-mono text-[11px] text-ink-2">
                   {d} {d === 1 ? 'day' : 'days'}
                 </span>

@@ -189,6 +189,7 @@ export function EscalationLadder() {
                 <span className="tl-mono hidden text-[13px] font-bold text-ink sm:block">{i + 1}</span>
                 <div>
                   <p className="text-[14px] font-semibold text-ink">
+                    <span className="tl-mono mr-1.5 text-[12px] sm:hidden">{i + 1}.</span>
                     {top && conduct ? 'Manager or HR, the same day' : r.title}
                   </p>
                   <p className="text-[13px] leading-snug text-ink-2">
