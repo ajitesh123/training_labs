@@ -24,7 +24,11 @@ export function ScopeSection() {
       </p>
       <p>
         That is useful if you are about to hire. Ask every candidate the same thing: “Tell me about something you trained that did not show
-        up on calls. How did you find out?” Someone with a good answer will save you more than someone with a beautiful playbook.
+        up on calls. How did you find out?” Someone with a good answer will save you more than someone with a beautiful playbook. Our{' '}
+        <Link href="/blog/sales-enablement-manager-job-description" className={LINK}>
+          sales enablement manager job description
+        </Link>{' '}
+        turns that question into a full interview loop.
       </p>
     </Section>
   )
