@@ -10,6 +10,26 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: 'how-to-say-no-to-a-raise-request',
+    title: 'How to Say No to a Raise Request: What to Say, What to Show, and What Must Come With the No',
+    excerpt:
+      'Which no it is, where their pay sits in the range, the answer in the first minute, four things that must come with the no, what the law lets them ask, and replies to five pushback lines.',
+    category: 'Skills Guide',
+    readTime: '12 min read',
+    date: 'January 2, 2027',
+    featured: false,
+  },
+  {
+    slug: 'sales-enablement-manager-job-description',
+    title: 'Sales Enablement Manager Job Description: A Template With Measures and Pay, and Interview Questions That Test for Results',
+    excerpt:
+      'A copyable template with measures, limits and authority, the measures teams use, pay from three sources, why years of experience predict little, a question per line and a work sample.',
+    category: 'Buying Guide',
+    readTime: '12 min read',
+    date: 'January 2, 2027',
+    featured: false,
+  },
+  {
     slug: 'medical-receptionist-training',
     title: 'Medical Receptionist Training: The Calls Courses Skip, With Scripts and a Two-Week Plan',
     excerpt:

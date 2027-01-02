@@ -68,7 +68,11 @@ export function ExercisesSection() {
       />
       <p>
         If you only have time for three, do the late report, the no to a raise and the quiet sentence. The first two teach managers to say
-        it. The third teaches them to notice.
+        it. The third teaches them to notice. For the whole no-to-a-raise conversation, with the pay numbers to show, see{' '}
+        <Link href="/blog/how-to-say-no-to-a-raise-request" className={LINK}>
+          how to say no to a raise request
+        </Link>
+        .
       </p>
       <p>
         Do not skip the bad news. VirtualSpeech looked at 199 manager role plays built on its platform and found that promotions, pay and
