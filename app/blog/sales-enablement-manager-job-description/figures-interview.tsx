@@ -82,16 +82,16 @@ export function LineToQuestion() {
         <p className="tl-mono mb-2 mt-5 text-[10.5px] font-semibold text-ink-2">A strong answer has</p>
         <ul className="space-y-2">
           {p.strong.map((s, i) => (
-            <li key={`${key}-${i}`} className="flex flex-wrap items-center gap-2">
-              <span className="tl-stamp px-1.5 py-0.5 text-[9.5px] text-stamp-green" style={stampStyle(step > 2 + i, 0.05, i % 2 ? '4deg' : '-4deg')}>
+            <li key={`${key}-${i}`} className="grid grid-cols-[52px_minmax(0,1fr)] items-start gap-2">
+              <span className="tl-stamp justify-self-start px-1.5 py-0.5 text-[9.5px] text-stamp-green" style={stampStyle(step > 2 + i, 0.05, i % 2 ? '4deg' : '-4deg')}>
                 Yes
               </span>
               <span className={`text-[13.5px] text-ink transition-opacity duration-300 ${step > 2 + i ? 'opacity-100' : 'opacity-0'}`}>{s}</span>
             </li>
           ))}
         </ul>
-        <div key={`${key}-flag`} className="mt-4 flex flex-wrap items-center gap-2 border-t-2 border-dashed border-ink pt-3">
-          <span className="tl-stamp px-1.5 py-0.5 text-[9.5px] text-stamp-red" style={stampStyle(step > 5, 0.05, '-5deg')}>
+        <div key={`${key}-flag`} className="mt-4 grid grid-cols-[88px_minmax(0,1fr)] items-start gap-2 border-t-2 border-dashed border-ink pt-3">
+          <span className="tl-stamp justify-self-start px-1.5 py-0.5 text-[9.5px] text-stamp-red" style={stampStyle(step > 5, 0.05, '-5deg')}>
             Red flag
           </span>
           <span className={`text-[13.5px] text-ink-2 transition-opacity duration-300 ${step > 5 ? 'opacity-100' : 'opacity-0'}`}>{p.flag}</span>

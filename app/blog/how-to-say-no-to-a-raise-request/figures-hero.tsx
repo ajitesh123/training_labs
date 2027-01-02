@@ -70,7 +70,7 @@ export function RaiseNoHero() {
         />
       </div>
 
-      <div className="mt-4 grid gap-4 sm:grid-cols-[minmax(0,1fr)_170px]">
+      <div className="mt-4 grid gap-4 sm:grid-cols-[minmax(0,1fr)_196px]">
         <div className="space-y-2">
           {turns.map((t, i) => {
             const you = t.who === 'You'
@@ -99,7 +99,7 @@ export function RaiseNoHero() {
               const lost = mode === 'soft' && done
               return (
                 <div key={`${mode}-${run}-${s.key}`} className="flex min-h-[44px] items-center justify-between gap-2 border-2 border-dashed border-ink/40 bg-paper px-2 py-1">
-                  <span className="text-[12px] text-ink-2">{s.label}</span>
+                  <span className="whitespace-nowrap text-[12px] text-ink-2">{s.label}</span>
                   <span
                     className={`tl-stamp px-1.5 py-1 text-[9.5px] ${got ? 'text-stamp-green' : 'text-stamp-red'}`}
                     style={stampStyle(got || lost, lost ? 0.15 * i : 0.6, i % 2 ? '5deg' : '-5deg')}
